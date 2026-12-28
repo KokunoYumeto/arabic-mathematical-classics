@@ -12,7 +12,7 @@ Take four straight lines of which every two cut each other. They make a figure w
 
 The book in two languages also has his main theorems in today's notation, all 280 figures drawn anew, a glossary of his words, what the old Arabic books say about 21 of them, a list of the 406 places where the print was corrected, and an account of how the English was made.
 
-Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) and [al-battani](https://github.com/KokunoYumeto/al-battani). The next book here will be al-Bīrūnī's *al-Qānūn al-Masʿūdī* (1030).
+Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) and [al-battani](https://github.com/KokunoYumeto/al-battani). The next book here will be al-Bīrūnī's *al-Qānūn al-Masʿūdī* (1030); its Arabic text, 1,480 pages, is here already [as a draft](biruni-masudi-canon/).
 
 **Have you found a mistake, or do you know a better word? Write an [issue](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues), in Arabic or in English.**
 

@@ -14,7 +14,7 @@
 
 وفي النشرة العربية الإنكليزية أيضا أهم نظريات الكتاب بالرموز الحديثة، وأشكاله كلها، وعددها ٢٨٠، مرسومة من جديد، وألفاظ الطوسي وما يقابلها، وما قاله القدماء في ٢١ لفظا منها، وقائمة بالمواضع التي صُحّح فيها المطبوع، وعددها ٤٠٦، وبيان كيف صُنعت الترجمة.
 
-وللخوارزمي والبتاني مستودعان مستقلان: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) و[al-battani](https://github.com/KokunoYumeto/al-battani). والكتاب التالي هنا هو القانون المسعودي للبيروني (٤٢١ للهجرة، ١٠٣٠ للميلاد).
+وللخوارزمي والبتاني مستودعان مستقلان: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) و[al-battani](https://github.com/KokunoYumeto/al-battani). والكتاب التالي هنا هو القانون المسعودي للبيروني (٤٢١ للهجرة، ١٠٣٠ للميلاد)، ونصه العربي في ١٤٨٠ صفحة موجود هنا [مسودةً](biruni-masudi-canon/).
 
 **هل وجدت خطأ، أو عندك لفظ أحسن؟ اكتب إلينا في [صفحة الملاحظات](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues)، بالعربية أو بالإنكليزية.**
 

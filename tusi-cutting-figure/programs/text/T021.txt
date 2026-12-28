@@ -1,0 +1,23 @@
+¶ برهانه نخرج من نقطة [ا] خطا موازيا لخط [ج ه] الى ان يصل الى خط
+[ب ء] وهو خط [ا ح] ويكون نسبة خط [ا ح] الى خط [ج ر] كنسبة
+خط [ا ء] الى خط [ء ج] من جهة تشابه مثلثى [ء ا ح] [ء] [ج] [ر] ونسبة خط
+[ا ح] الى خط [ر ه] التى هى مؤلفة من نسبة خط [ا ء] الى خط [ء ج] ومن نسبة
+[ج ر] الى خط [ه ر] كنسبة خط [ا ب] الى خط [ب ه] من تشابه مثلى [ا ب ح]
+[ه ب ر] فاذن نسبة خط [ا ب] الى خط [ب ه] مؤلفة من نسبة خط [ا ء]
+الى خط [ء ج] وحسن نسبة خط [ج ر] الى خط [ر ه] وذلك مااردناه وتصير
+الاشكال بزيادة الخط الموازى هكذا
+# ( انواع الصورة الاولى )
+F: ١, quadrilateral figure with the added parallel | ر ح ء ه ا ج ب
+F: ٢, quadrilateral figure with the added parallel | ه ء ا ب ح ج ر
+F: ٣, quadrilateral figure with the added parallel, the top point without a letter | ح ا ب ه ج ر
+F: ٤, quadrilateral figure with the added parallel | ء ا ح ب ج ر ه
+# ( انواع الصورة الثانية )
+F: ٥, quadrilateral figure with the added parallel | ه ا ر ء ح ج ب
+F: ٦, quadrilateral figure with the added parallel | ا ه ر ب ء ح ج
+F: ٧, quadrilateral figure with the added parallel | ح ا ء ب ج ه ر
+F: ٨, quadrilateral figure with the added parallel | ا ح ب ء ر ج ه
+# ( انواع الصورة الثالثة )
+F: ٩, quadrilateral figure with the added parallel | ه ا ج ب ر ح ء
+F: ١٠, quadrilateral figure with the added parallel | ا ج ه ء ر ب ح
+F: ١١, quadrilateral figure with the added parallel | ا ه ج ح ر ء ب
+F: ١٢, quadrilateral figure with the added parallel | ح ا ب ر ه ج ء

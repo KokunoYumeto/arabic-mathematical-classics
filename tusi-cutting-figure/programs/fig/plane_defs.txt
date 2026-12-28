@@ -1,0 +1,149 @@
+# The figures of al-Tusi's book that are drawn in the plane: letters, constructions, strokes. Read from the print by Claude Opus 5.6 at effort max, 28 December 2026
+# KEY |unit| points | strokes | changes against the print
+# points: A3 = node 3 of the traced figure, A2,5 = mean of two nodes, A@x,y = page pixels, A=... construction (functions in build.py); small letters have no letter in the figure, a to m are open ends of lines
+# strokes: AZED line, ~ADB arc, oABG circle, ~ED@G arc about G, * thick (black lines added to the original, as the print says)
+# --- Book II, the three and the four lines
+T018.1 |95| A2 B0 D1 G8 c3 d4 e5 f6 g7 | cDBd eABf gDAG |
+T018.2 |96| A2 B0 D1 G7 c5 d6 e3 f4 g8 | cABd eDBf gADG |
+T018.3 |97| A2 B0 D1 G=at(A,D,.5) c5 d6 e4 f3 g7 h8 | cABd eDBf gAGDh |
+T019.1 |100| A4 B3 G0 D2 E1 c5 d6 e7 f8 g9 h10 i11 j12 | cEGd eDBf gDAGh iEABj |
+T019.2 |101| A1 B3 G2 D0 E=X(A,B,G,n(4)) a6 b5 c9 d10 e11 f12 g8 h7 | aGADb cAEBd eGEf gDBh |
+T019.3 |102| A2 B0 G5 D4 E1 c6 d=at(A,E,1.8) e11 f12 g7 h8 i10 j9 | cABEd eGADf gDBh iGEj |
+T019.4 |104| A3 B5 G0 D4 E1 c=at(A,E,1.4) d9 e7 f8 g=at(G,E,1.2) h6 i10 j=at(D,B,1.7) | cEABd eADGf gEGh iDBj |
+T019.5 |105| A1 B2 D0 E4 G=X(A,D,E,n(3)) c9 d10 e5 f8 g7 | cAEBd eADG fDBg EG |
+T019.6 |106| A4 B3 G0 D2 E1 c11 d=at(A,E,1.6) e9 f10 g7 h8 i5 j6 | cABEd eADGf gDBh iGEj |
+T019.7 |108| A4 B2 G3 D0 E5 c12 d11 e8 f9 g10 p=X(E,G,D,B) i7 j6 | cEABd eAGDf gEGp iDBj |
+T019.8 |109| A2 B1 G3 D0 E4 c8 d9 e7 f=at(A,D,1.15) g10 h11 i5 j6 | cAEBd eAGDf gGEh iDBj |
+T019.9 |110| A2 B4 G1 D0 E5 c12 d11 e7 f6 g8 h9 i10 | cABEd eAGDf gDBh GEi |
+T022.1 |147| A0 B2 G1 K4 L3 M8 N7 T5 H6 | HBAT KGAL MGBN |
+T022.2 |148| A0 B2 G1 K4 L3 M8 N7 T5 H6 | HBAT KAGL MBGN | G: the print has ه
+T022.3 |149| A0 B1 G2 K6 L5 M7 N8 T3 H4 | HABT KAGL MBGN |
+T022.4 |150| A0 B2 G1 K4 L3 M8 N7 T6 H5 | HABT KGAL MGBN | G: the print has ه
+T023.1 |152| A1 B2 D0 E3 Z4 G5 T6 H7 O8 S9 K10 L11 N12 M13 | HDBAT KEGAL MZGBN SZEDO | G: the print has ه
+T023.2 |153| A5 B3 D1 E2 Z0 G4 T11 H10 O7 S6 K13 L12 N8 M9 | HDBAT KEGAL MGBZN SEDZO | G is missing in the print
+T023.3 |154| A4 B5 D2 E0 Z1 G3 T13 H12 O7 S6 K9 L8 N10 M11 | HDBAT KGEAL MGZBN SEZDO | B and E are missing in the print
+T023.4 |155| A4 B3 D0 E2 Z1 G5 T9 H8 O6 S7 K12 L13 N11 M10 | HDBAT KGAEL MGBZN SDZEO | E and Z are missing in the print
+T023.6 |157| A5 B4 D2 E1 Z0 G3 T12 H13 O7 S6 K11 L10 N9 M8 | HBDAT KEGAL MGZBN SEZDO | the print has the figures of (آ) and (ب) in the second row the other way round
+T023.5 |158| A3 B0 D2 E4 G1 T8 H7 O9 S13 K12 L11 N5 M6 Z=X(M,N,S,O) | HBDAT KGEAL MZGBN SZEDO | B is missing in the print
+T024.1 |159| A3 B0 D4 E5 Z2 G1 T9 H8 O13 S12 K11 L10 N6 M7 | HBDAT KGEAL MGBZN SEDZO |
+T024.2 |160| A2 B1 D0 E4 Z3 G5 T6 H7 O9 S8 K12 L13 N10 M11 | HBDAT KGAEL MGZBN SZDEO |
+T024.3 |162| A0 B4 D3 E1 Z5 G2 T9 H8 O11 S10 K7 L6 N13 M12 | HBADT KEGAL MZGBN SEZDO |
+T024.4 |163| A1 B5 D3 E0 Z4 G2 T11 H10 O9 S8 K7 L6 N13 M12 | HBADT KGEAL MGZBN SZEDO |
+T024.5 |164| A5 B1 D3 E4 Z0 G2 T10 H11 O8 S9 K13 L12 N6 M7 | HBADT KGAEL MZGBN SZDEO | N is missing in the print
+T024.6 |165| A1 B5 D3 E0 Z4 G2 T11 H10 O9 S8 K7 L6 N13 M12 | HBADT KGAEL MGBZN SDEZO |
+# --- Book II, the twelve figures with the parallel (page 21)
+T021.1 |131| Z0 D3 E2 A6 G1 B4 H=X(A,A+E-G,B,D) | BAE GAD GEZ BDZH AH |
+T021.2 |132| E1 D4 A0 B2 G3 Z=X(E,G,D,B) H=X(A,A+E-G,B,D) | BAE GAD EGZ DBZH AH |
+T021.3 |133| D2 A1 E3 G0 Z4 B5 H=X(A,A+E-G,B,D) | AEB DAG GEZ BZDH AH | D is missing in the print
+T021.4 |134| D1 A3 G0 E2 Z=at(G,E,.44) B=X(A,E,D,Z) H=X(A,A+E-G,D,B) | ABE DAG GZE DBZH AH |
+T021.5 |136| E2 G3 Z0 D1 B=X(E,n(5),Z,D) A=X(G,D,E,B) H=X(A,A+E-G,D,B) | EAB GDA GZE ZDBH AH |
+T021.6 |137| A0 E2 B3 Z6 D5 G4 H=X(A,A+E-G,D,B) | AEB ADG GZE BZDH AH |
+T021.7 |138| A0 D4 B5 E3 Z2 G=X(A,D,E,Z) H=X(A,A+E-G,D,B) | ABE ADG GEZ DBZH AH |
+T021.8 |139| A0 B3 D6 Z4 G5 E2 H=X(A,A+E-G,D,B) | ABE ADG ZGE ZDBH AH |
+T021.9 |141| E1 A2 G6 B0 Z3 D4 H=X(A,A+E-G,D,B) | BAE EGZ DGA DZBH AH |
+T021.10 |142| A4,7 G6 E5 D2 B1 Z3 H=X(A,A+E-G,D,B) | AGD AEB GEZ DBZH AH | A H is not parallel to G E in the print
+T021.11 |143| A1,12 E13 G14 Z4 D3 B2 H=X(A,A+E-G,D,B) | AEB AGD EGZ ZDBH AH |
+T021.12=T021.11 |144| A6 B10 E11 G7 D5 Z9 H=X(A,A+E-G,D,B) | ABE AGD GZE DZBH AH | E and G stand exchanged in the print
+# --- Book III
+T048.1 |298| A3 B1 G0 D=opp(A,B,G) E=X(A,D,B,G) Z=foot(B,A,D) H=foot(G,A,D) | oABGD AZEHD BEG BZ GH | A is missing in the print
+T049.1 |300| z=big()[0] A=onc(2) D=2*z-A B=turn(z,A,70) G=turn(z,A,155) E=X(A,D,B,G) Z=foot(B,A,D) H=foot(G,A,D) | oABGD EDHZA EGB BZ GH | A is missing in the print
+T049.2 |301| z=big()[0] A=onc(1) D=2*z-A B=turn(z,A,25) G=turn(z,A,110) E=X(A,D,B,G) Z=foot(B,A,D) H=foot(G,A,D) | oABGD EAZHD EBG BZ GH |
+T049.3 |302| A3 D4 z=mid(A,D) q0,8 B=circ(z,A,q) G=refl(B,z,z+rot(D-A)) Z=foot(B,A,D) H=foot(G,A,D) | oABGD AZHD BG BZ GH | D is missing in the print
+T050.1 |304| z=big()[0] A=onc(0) D=2*z-A G=turn(z,D,22) B=turn(z,D,122) E=X(A,D,B,G) Z=foot(B,A,D) H=foot(G,A,D) | oABGD AZHDE BGE BZ GH |
+T050.2 |305| A2 B7 G1,4 D=opp(A,B,G) E=X(A,D,B,G) Z=foot(B,A,D) H=foot(G,A,D) p=refl(G,A,D) | oABGD AZEHD BEG BZ GHp |
+T052.1 |314| z=big()[0] A=onc(3) G=2*z-A B=onc(1) | oABG AG AB BG |
+T053.1 |319| A0 B1 G2 D=foot(B,A,G) | AB BG GDA BD |
+T053.2 |320| A1 B3 G2 D=foot(A,B,G) | AB AG AD DBG |
+T053.3 |321| A0 B1 G3 D=foot(A,B,G) | AB AG AD BDG |
+T053.4 |322| A1 B0 G2 D=foot(A,B,G) | AB AG AD BGD |
+T054.1 |324| A1 B9 G2 q3 D=ray(G,B,dist(G,q)) E=ray(G,A,dist(G,D)) H=ray(B,G,dist(G,D)) T=ray(B,A,dist(G,D)) Z=foot(E,G,D) K=foot(T,B,G) L=foot(A,B,G) | HKGLBZD GAE BAT EZ TK AL ~DE@G ~HT@B |
+T054.2 |325| G10,11 q1 r=dist(G,q) D=G+vec(r,0) B=G+vec(.15*r,0) A=G+vec(.2517*r,-.1017*r) E=ray(G,A,r) H=B+vec(r,0) T=ray(B,A,r) Z=foot(E,G,D) K=foot(T,B,G) L=foot(A,B,G) | GBLKZDH GAE BAT EZ TK AL ~DE@G ~HT@B | H: the print has ر; the angles are drawn larger than there, so that Z, K and D stand apart
+T055.1 |327| A4 B5 G7 D=foot(A,B,G) q6 E=ray(A,B,dist(A,q)) Z=ray(A,G,dist(A,q)) H=ray(A,D,dist(A,q)) T=foot(E,A,H) K=foot(Z,A,H) r10 p=ray(A,r,dist(A,q)) | ABE AGZ ADKTH BDG ET ZK ~ZHEp@A |
+T055.2 |328| A6,12 B9 G7 D=foot(A,B,G) s0 E=ray(A,B,dist(A,s)) Z=ray(A,G,dist(A,s)) H=ray(A,D,dist(A,s)) T=foot(E,A,H) K=foot(Z,A,H) r10 p=ray(A,r,dist(A,s)) t11 q=ray(A,t,dist(A,s)) | ABE AGZ ADKTH DBG ET ZK ~qZEHp@A |
+T056.2 |336| Z=big()[0] A=onc(1) B=turn(Z,A,-46) G=turn(Z,A,86) D=2*Z-A E=X(A,D,B,G) H=foot(Z,B,G) | oABGD AEZD BEHG ZH ZB | D: the print has د
+T056.1=T056.2 |335| T@1095,2015 L@1095,2390 K=at(T,L,ratio('T056.2','BE','BG')) | TKL |
+T057.1 |340| A=onc(4) B=onc(0) G=onc(2) Z=big()[0] D=2*Z-A E=X(A,D,B,G) H=foot(Z,B,G) | oABGD EGHB EAZD ZG ZH |
+T057.2=T057.1 |339| T9 L8 K=at(L,T,ratio('T057.1','EG','EB')) | TKL |
+T060.1 |347| A0 B8,14 G1 Z=ctr(A,B,G) D=foot(B,A,G) K=mid(A,B) E=circ(Z,A,K) H=2*Z-E T=circ(Z,A,Z-rot(E-Z)) | oABG DAG DB BG AKB *ZA *ZB *EKZH *ZT | T is missing in the print
+T060.2 |348| B4 G3 Z=mid(B,G) q8 A=circ(Z,B,q) K=mid(A,B) E=circ(Z,A,K) H=2*Z-E T=circ(Z,A,Z-rot(E-Z)) D=1*A | oABG BKA AG BZG *EKZH *ZT |
+T060.3 |349| A0 B8,10 G12 Z=ctr(A,B,G) D=foot(B,A,G) T=2*Z-A E=circ(Z,A,Z+rot(T-Z)) H=2*Z-E L=circ(Z,A,2*Z-mid(A,B)) | oABG AB ADG BD BG *EZH *AZT *ZB |
+T060.4 |350| A0 B1 z=mid(A,B) q2 G=circ(z,A,q) D=1*G | oABG AB BG GA |
+T060.5 |351| B0 A4 G3 Z=ctr(A,B,G) D=foot(B,A,G) E=2*Z-G K=X(E,G,A,B) q=foot(Z,E,A) T=circ(Z,A,q) H=circ(Z,A,Z+vec(0,1)) | oABG AGD BD BG AKB *EA *EB *EZKG *ZA *Zq | A and B stand exchanged in the print; T is the point of the circle to which Z q points
+# --- Book IV
+T063.1 |362| A4 B11 G6 D10 E8 Z0 H1,16 T7,14 K5 L9,13 M2,15 N3,12 | oZNMBGH oZEABLK oNDAGTK oHEDMLT |
+T064.1 |364| E3,4 H2 A1 G0 T5 B6,7 | ~TGA ~HGB ~EAB ~THE |
+T069.1 |371| A@648,613 E@488,608 G@333,812 M@787,820 L=on(G,M,1025,822) H=on(G,M,562,815) B@712,885 O=foot(E,G,M) N=foot(A,G,M) T=ony(A,B,778) K=X(T,L,B,E) Z=rc(H,K,cir(G,vec(558,710),M)) D=rc(H,T,cir(G,vec(558,710),M)) S@555,740 F@550,798 | GOHNML EA AL EO AN EKB ATB HKZ HTD KTL TS TF ~GEAM ~GZDM ~EZB ~ADB | Z is missing in the print
+T070.1 |377| A5 D2 Z3 B4 G0 E1 H=other(B,A,D,E,Z) | ~HADB ~HEZB ~AEG ~DZG |
+T071.2 |380| A0 G1 E2 q6 D=rc(n(4),q,crc(1)) H=foot(E,A,G) Z=foot(D,A,G) K5 T=Z+(K-H)*(dist(D,Z)/dist(E,H)) B=mid(A,G)+rot(G-A)*.5 | oABG AHZG EH EK HK DZ DT ZT ~AEDG | Z and D: the print has د both times; G: the print has ح
+T072.1 |382| A0,5 N2 D8 E3 Z7 B9 S4 G1 O6,10 | oANSOGE ~GZDN ~EZBS ~ADBO |
+T079.2 |401| B@945,2230 D@922,2117 Z@867,2130 H@763,2240 T=on(B,D,865,1825) K=on(B,Z,678,1870) L=on(Z,D,505,2185) A=rc(H,T,fit(20,15,11,23,7,19)) E=rc(H,K,fit(20,15,11,23,7,19)) G=rc(H,L,fit(20,15,11,23,7,19)) M@775,1785 N@765,1890 | BDT BZK TK KL LZD LGH HAT HEK TM TN ~AEG ~ADB ~BZE ~DZG |
+T086.1 |421| A2 D4 E1 Z3 B5 G0 H=other(B,A,D,E,Z) | ~HADB ~HEZB ~AEG ~DZG |
+# --- Book V, chapters 1 and 2
+T090.1 |433| Z2 A4 B1 D0 E3 G5 | oBEDZ oABGD oAEGZ |
+T091.1 |437| Z2 A4 D1 G0 B3 E5 | oDBGZ oEGAD oBEZA |
+T093.1 |441| A0 G1 B2,3,4,5 | ~AB ~AG ~BG |
+T094.1 |442| A0 G1 D4 E3 B=st(1,2,2) | ~AG ~AB ~DGBE |
+T094.2 |443| A2 G1 B0 D=arcat(G,B,.34) E=arcat(G,B,.68) | ~AB ~AG ~GDEB |
+T095.1 |446| D1 B2 E0 G3 Z5 A=st(4,3,7) | ~DAB ~BGE ~DE ~EA ~AZG EZ | Z is missing in the print
+T095.2 |447| Z4 H3 D6 A5 E2 G1 B0 | ~BGE ~BHZ ~BAD ~GAH ~EDZ |
+T096.1 |448| A0,3 D4 G2 B1 | ~AB ~AG ~BGD ~DA |
+T096.2 |450| A3 G1 D2 B0 | ~GBD ~GAD ~AB |
+T097.1 |452| G1 A2 D0 B=st(2,1,4) | ~DGA ~DBA ~GB |
+T097.2 |454| A5 Z1 E6 e3 e:E D2,10 G0 B4,7 p8 q9 | ~GDZ ~De ~BDq EDp ~GeB ~AZEB ~GpqA |
+T098.1 |463| A2 Z4 G1 E0 D3 B=st(1,4,5) | ~AGED ~AZBD ~GB ~BE ~ZG |
+T100.1 |467| A0 B1 Z4 D2 G3 E8,5,7 | ~ABE ~AD ~BDG ~GZA ~EDZ |
+T100.2 |469| A4 B3 Z2 H1 G5 E6,7 | ~EHZ ~BH ~ABE ~BG ~AH ~AZG |
+T100.3 |470| G2 A0 D1 B3 | ~ABD ~AGD ~BG |
+T101.1 |475| D0,1 B6 A7 E2,3 G5,4 | ~ABD ~GD ~AGE ~ED ~BG ~EB |
+T101.2 |477| A1 G3 B2 D0 | ~ABD ~AGD ~BG |
+T102.1 |479| D0 E3 A5 Z1 G4 B2 H6 | ~DEG ~DZB ~EAB ~GAZ ~GB ~DAH |
+T102.2 |481| A1 G3 B2 D0 | ~ABD ~AGD ~BG |
+T103.1 |483| A0 G2 B3 D1 | ~ABD ~AGD ~BG |
+T103.2 |485| A4 G8,0 B3,5 | ~AB/1 ~AG/2 ~BG/0 |
+T104.1 |488| A1 D0 G=st(2,1,2) B=st(2,0,3) | ~ABD ~AGD ~BG |
+# --- Book V, chapters 3 to 7, what is drawn in the plane
+T109.1 |506| G1 Z0 D2 E3 A6 B5 | AZEB GD GE GZ DZ DE |
+T109.2 |508| G0 Z1 D2 H3 A10 B9 E=mid(Z,H) | AZEHB GD GZ GE GH DZ DE DH |
+T119.1 |542| A2 B4 D5 G0 E1 Z3 | ~ABD ~AGE ~DEZ ~BGZ |
+T120.1 |546| A0 D1 G3 B2 | ~AB ~AG ~AD ~GDB |
+T120.2 |547| A0 B1 G2 D3 | ~AB ~AG ~AD ~GBD |
+T123.1 |556| A4 B0 D2 G1 E3 Z5,6 | ~ABD ~AGE ~DEZ ~BGZ |
+T124.1 |561| A5,7 Z3,4 B1 E=st(0,3,6) D0 G2 | ~ABD ~AGE ~DEZ ~BGZ |
+T126.1 |571| E7 q6 r=dist(E,q) A=E+vec(r,0) G=E-vec(r,0) T=E-vec(0,r) p=E+vec(0,r) B=E+vec(r*cosd(40),-r*sind(40)) D=2*E-B Z=E+vec(r,-r*tand(40)) K=E+vec(r/tand(40),-r) H=foot(B,A,G) L=foot(B,T,E) | oABTGD GEHA TLEp DEBZK AZ TK BH BL | Z is missing in the print; there A Z and T K do not reach the line E B in the right points
+T129.1 |576| A5 G4 E2 D0 Z1 B6 | AEZB GD GE GZ DE DZ |
+T130.1 |579| A10 G1 H0 Z3 D2 B9 E=mid(H,Z) | AHEZB GD GH GE GZ DH DE DZ |
+T136.1 |600| A5,6 Z3 D0 B1 E2 G4 | ~ABD ~AGE ~DEZ ~BGZ | A and Z stand exchanged in the print
+T137.1 |604| A0 G3 B2 D1 | ~AB ~AG ~AD ~GDB |
+T137.2 |605| A0,2 G1 B4,5 D3 | ~AB ~AG ~AD ~GBD |
+T138.1 |609| D1 B=st(0,2,2) E=st(1,3,5) G0 A4,6 Z3,7 | ~ABD ~AGE ~DEZ ~BGZ |
+T139.1 |619| D4 E3 B2 G1 A5 Z0 | ~ABD ~AGE ~DEZ ~BGZ |
+T145.1 |646| A2 G0 B1 | ~AB ~AG ~BG |
+T147.1 |650| B0 G2 D1 A3 | ~BG ~BA ~BD ~GDA |
+T147.2 |651| B0 D3 G1 A2 | ~BD ~BG ~BA ~DGA |
+T147.3 |652| B0 G1 A4 D3 | ~BG/0 ~BA/2 ~BD/1 ~GAD |
+T147.4 |653| D0 E1 B2 A3 G4 Z5,6 | ~GBD ~GAE ~DEZ ~BAZ |
+T148.1 |657| E2 D1 G4 B3 A5 Z0 | ~ABD ~AGE ~EDZ ~GBZ |
+T149.1 |659| B0,1 G2 D3 A4 | ~BG ~BA ~BD ~GDA |
+T149.2 |660| B0 G3 A2 D1 | ~BG ~BA ~BD ~GAD |
+T149.3 |661| B0 D1 G3 A2 | ~BD ~BG ~BA ~DGA |
+T149.4 |663| B2 G5 A1 Z3 E4 D0 | ~BAD ~BGE ~GAZ ~EDZ |
+T150.1 |666| D3 Z4 E0 B5 A2 G1 | ~GBD ~GAE ~ABZ ~EDZ |
+T151.1 |669| A0 G2 D1 B=st(2,3,3) | ~AG ~AB ~AD ~GDB |
+T151.2 |670| A0 D3 G1 B2 | ~AD ~AG ~AB ~DGB |
+T151.3 |671| A1,4 G3 B2 D0 | ~AG ~AB ~AD ~GBD |
+T151.4 |672| G0 B2 D1 A3 | ~GB ~GD ~GA ~BDA |
+T151.5 |673| G0 D1 B2 A3 | ~GD ~GB ~GA ~DBA |
+T151.6 |674| G1 B3 A2 D0 | ~GB ~GA ~GD ~BAD |
+T151.7 |676| G3 A4 B2 Z5,6 E1 D0 | ~GBD ~GAE ~ABZ ~EDZ |
+T152.1 |678| A5 B3 Z0 G4 D1 E2 | ~ABD ~AGE ~EDZ ~GBZ |
+T152.2 |679| A5 Z0 D3 E4 B1 G2 | ~ADB ~AEG ~GBZ ~EDZ |
+T152.3 |680| A3 B4 E1 Z2 D0 G5 | ~ABD ~AEG ~DZE ~BZG |
+T152.4 |681| A1 G0 D3 B2 | ~AG ~GB ~ADB ~GD |
+T152.5 |682| A1 G0 B3 D2 | ~AG ~GD ~ABD ~GB |
+T153.1 |684| L4 T7 Z6 A9 K=st(4,3,11) B10 G8 M2 D3 E1 N0 H5 | ~NEDM ~LZHN ~LTKM ~ZABD ~TAGE ~KBGH | H is missing in the print
+T153.2 |685| Z9 A10,4 K1 L7 M0 B11 N5 G3 D6 H8 T=1*A E=1*G | ~LAKM ~ZABD ~ZLNH ~NGDM ~AG ~KBGH |
+T153.3 |686| Z14 A3 T1 K8 L10 M4 B11 N7 E0 D6 G2 H12 | ~LTKM ~ZABD ~ZLNH ~NEDM ~GETA ~KBGH |
+T155.1 |693| A0 G1 Z2 c=ctr(A,Z,G) q3 E=circ(c,A,q) m=mid(A,G) W=ray(c,2*c-m,dist(c,A)) b=refl(c,A,G) B=ray(b,2*b-m,dist(c,A)) D=ray(b,m,dist(c,A)) L6 T=foot(Z,A,G) H=foot(E,A,G) K=E+(L-Z)*(dist(E,H)/dist(Z,T)) | oABGD oAEZGW GTHA ZT ZL LT EH EK KH |
+T156.1 |696| B0 E2 D3 W5 A1 G4 Z6 T=W+(Z-A)*1 H=E+(Z-A)*.6 | ~BEA ~BDG ~DWA ~EWG AZ WT EH |
+T156.2 |698| B3 E1 D2 W0 G5,7 A4,6 Z8 H=B-(Z-A)*.55 T=D-(Z-A)*.45 | ~BEA ~BDG ~DWA ~EWG AZ BH DT |
+T154.1 |690| a3 b1 g@446,2313 d@928,2348 e5 h6 t7 z0 v@870,2111 | ~aeg ~gzhb ~ahtd ~eztv ~bvd |

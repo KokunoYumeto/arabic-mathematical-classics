@@ -1,0 +1,696 @@
+passage	kind	Arabic words	English words or formula	remark
+P0004	slip	فساً لنى	asked me	Read فسألني; the verb has been misdivided.
+P0006	slip	يشتمل	deals with	Read تشتمل, agreeing with المقالة.
+P0006	term	احكامها	their properties	The mathematical results that hold for compound ratios.
+P0014	term	الكمية المنفصلة	discrete quantity	Quantity considered as a number of separate units.
+P0014	term	الكمية المتصلة	continuous quantity	Quantity considered as magnitude divisible without end.
+P0014	term	تقدير	measure	Determining a quantity by reference to a unit.
+P0014	slip	لا تتم	cannot fully measure	Read لا يتم, agreeing with تقدير.
+P0014	slip	بعص	some	Read بعض.
+P0014	slip	فمّا يتعلق	is a matter outside this science	Read فممّا يتعلق; one mīm is missing.
+P0016	slip	لا وقليدس	Euclid	Read لأوقليدس; the name has been misdivided.
+P0016	term	ضوعفت بعضها ببعض	multiplied by one another	Scaling by another magnitude, not necessarily doubling.
+P0020	term	من جنس واحد	of the same kind	Homogeneous magnitudes, between which a ratio can be taken.
+P0020	formula	فنسبة كل واحد منها الى اخر مؤلفة من نسبة ذلك الواحد الى ثالثها ومن نسبة ثالثها الى ذلك الاخر المذكور	\frac{A}{B}=\frac{A}{G}\cdot\frac{G}{B}	Splitting a ratio through a third magnitude.
+P0022	slip	نلك	that	Read تلك.
+P0022	term	العدد السمى للنسبة	the number that shares the ratio’s name	With the unit made antecedent, this number is the consequent.
+P0025	formula	الفت نسبة الاول منها الى الثانى بنسبة الثانى الى الثالث كان الحاصل هو نسبة الاول الى الثالث	\frac{A}{B}=\frac{1}{E},\quad \frac{B}{G}=\frac{1}{Z},\quad H=E\cdot Z\ \Longrightarrow\ \frac{A}{G}=\frac{1}{H}	The converse: compounding successive ratios gives the ratio of the extremes.
+P0025	slip	ق[H]	[H]	The stray ق before the label is not part of the claim.
+P0027	term	يعد	measures	Indicates how many times the first magnitude is taken to make the second.
+P0027	term	المضروب فيه مثل ما يعد المضروب	the multiplier in the same way that the multiplicand measures	The factors distinguished by their roles in multiplication.
+P0027	slip	فنسبته	so the ratio	Read فنسبة.
+P0027	slip	كنسة	is the ratio of	Read كنسبة.
+P0027	slip	فقدار	Therefore the size	Read فمقدار.
+P0030	slip	لحكم	property	Read الحكم.
+P0030	slip	فنسبته	the ratio	Read فنسبة.
+P0030	formula	فنسبته [A] الى [D] مؤلفة من نسبة [A] الى [B] ومن نسبة [B] الى [G] ومن نسبة [G] الى [D]	\frac{A}{D}=\frac{A}{B}\cdot\frac{B}{G}\cdot\frac{G}{D}	Compounding or splitting along a longer chain.
+P0031	term	المقادير مشتركة	the magnitudes are shared between successive ratios	The consequent of one ratio is the antecedent of the next.
+P0034	formula	فكل نسبة تساويها تكون ايضاً مؤلفة من نسب مساوية لتلك النسب بالعدد والمقدار	\frac{D}{E}=\frac{A}{B}\ \Longrightarrow\ \exists Z\ \left(\frac{D}{Z}=\frac{A}{G}\ \land\ \frac{Z}{E}=\frac{G}{B}\right)	An equal ratio admits a matching split.
+P0035	slip	حديهما	its two terms	Read حديها; the inserted magnitude belongs between the terms of one ratio.
+P0035	formula	كانت نسبة ذلك المقدار الى الحد الاخر كالنسبة الباقية من تلك النسبتين	\frac{D}{E}=\frac{A}{B},\quad \frac{D}{Z}=\frac{A}{G}\ \Longrightarrow\ \frac{Z}{E}=\frac{G}{B}	Matching one part of the split determines the other.
+P0035	term	نقصان نسبة عن اخرى	subtracting one ratio from another	Subtracting a ratio removes a factor, not an arithmetic difference.
+P0035	formula	اذا نقصنا نسبة [D] [Z] من نسبة [D] [E] بقيت نسبة [Z] [E]	\frac{D/E}{D/Z}=\frac{Z}{E}=\frac{G}{B}	The quotient after removing a simple ratio.
+P0035	slip	القا	take one ratio away from another	Read إلقاء; the final hamza is missing.
+P0038	slip	يكون مؤلفة	is also compounded	Read تكون مؤلفة, agreeing with النسبة.
+P0038	slip	كانت يخالفها	even if their terms differ	Read كانت تخالفها.
+P0038	formula	فتلك النسبة ايضاً يكون مؤلفة من كل نسب يساوى تلك النسب	\frac{D}{E}=\frac{A}{G},\quad \frac{Z}{H}=\frac{G}{B}\ \Longrightarrow\ \frac{A}{B}=\frac{D}{E}\cdot\frac{Z}{H}	Equal ratios can replace the factors of a compound ratio.
+P0039	formula	نسبة سطح [T] الى سطح [K] مؤلفة من نسبة [D] الى [E] ومن نسبة [Z] الى [H]	\frac{D\cdot Z}{E\cdot H}=\frac{D}{E}\cdot\frac{Z}{H}	Ratios of rectangles, the rectangular case of Elements VI.23.
+P0042	formula	فهى مساوية لكل نسبة يتالف منها على غير ذلك الترتيب	\frac{A}{B}=\frac{D}{E}\cdot\frac{Z}{H}=\frac{Z}{H}\cdot\frac{D}{E}=\frac{T}{K}	Compounding is independent of order.
+P0042	slip	على هذا لترتيب	in that order	Read على هذا الترتيب in both occurrences.
+P0043	slip	نسبة [L] [Z]	the ratio of [L] to [Z]	Read [L] [B] in both occurrences; [B] is the end of the chain beginning at [A].
+P0043	slip	نسبة [A] [Z]	the ratio of [A] to [Z]	Read [A] [B], as in the claim and the second proof.
+P0046	slip	خلا فيهما	their inverses	Read خلافيهما; the word has been misdivided.
+P0046	formula	فخلافها مؤلف من خلا فيهما	\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{Z}\ \Longrightarrow\ \frac{B}{A}=\frac{Z}{E}\cdot\frac{D}{G}	Inverting a compound ratio inverts its factors.
+P0046	slip	اقول فنسبة [A] [B]	I say that the ratio of [A] to [B]	Read [B] [A] in the conclusion; the ratio has been inverted.
+P0047	slip	كنسبة [H] [D]	be the ratio of [H] to [D]	Read [G] [D]; this must be the first simple ratio.
+P0050	slip	تآلى	consequent	Read تالى.
+P0050	formula	فهى ايضاً مولفة من نسبة مقدم النسبة الاولى منهما الى تالى النسبة الثانية ومن نسبة مقدم النسبة الثانية الى تآلى النسبة الاولى	\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{Z}=\frac{G}{Z}\cdot\frac{E}{D}	Exchanging the consequents leaves the compound ratio unchanged.
+P0051	slip	و [T] مسطح [D] فى [L]	[T] the rectangle with sides [D] and [L]	Read [Z] for [L]; the proof uses the rectangle of [D] and [Z].
+P0051	slip	ومن نسبة [T] [K]	and the ratio of [T] to [K]	Read [K] [T]; that is the ratio of [E] to [Z].
+P0051	slip	كما كانت مؤلفة من نسبتى [G] [Z] [E] [D]	was compounded of the ratios of [G] to [Z] and [E] to [D]	Read [G] [D] and [E] [Z] in the first pair; the second pair gives the exchanged terms.
+P0051	term	تبادل حدود النسبة	exchanging the terms of the ratio	The two simple ratios keep their antecedents and exchange their consequents.
+P0054	formula	فمجسم [A] فى [D] فى [Z] مساو لمجسم [B] فى [G] فى [E]	\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{Z}\ \Longrightarrow\ A\cdot D\cdot Z=B\cdot G\cdot E	Cross-multiplication for a compound ratio.
+P0056	slip	ونسبه	and their ratios	Read ونسبها, referring to the magnitudes.
+P0056	slip	القادير	magnitudes	Read المقادير.
+P0056	formula	يستخرج المجهول من القادير الاربعة المتناسبة بالضرب والقسمة	\frac{A}{B}=\frac{T}{K}\ \Longrightarrow\ A=\frac{BT}{K}	Finding a missing term of a proportion, shown with the preceding labels.
+P0056	term	على وجه التركيب	the composite method	Works directly with products of terms from the two sides of the tablet.
+P0056	term	على وجه البسيط	the simple method	Works with the individual ratios or with proportions among their terms.
+P0058	formula	ويقسم مجسم الحيز الاخر على مسطح الباقيتين من حيز المجهول	A=\frac{BGE}{DW},\qquad B=\frac{ADW}{GE}	Divide the opposite solid by the product of the other two terms on the unknown’s side; W is the second consequent in the examples.
+P0058	term	النظير على النظير	taking corresponding terms in the two divisions	Use the same orientation for both quotients.
+P0058	slip	مقدار اها	the two sizes	Read مقداراهما, the sizes of the two ratios.
+P0058	formula	يؤخذ مسطح المقدارين فما كان فهو مقدار المؤلفة	T=L\cdot H,\qquad L=\frac{T}{H},\qquad H=\frac{T}{L}	Multiply to find the compound size; divide to find a simple size.
+P0058	slip	الجذر الاخر	the other term	Read الحدّ الاخر; the reference is to the other term of the ratio, not to a root.
+P0058	formula	يكون نسبة الواحد الى ذلك المقدار كنسبة نظير الواحد من حدى النسبة التى فيها المجهول الى الجذر الاخر	\frac{1}{T}=\frac{A}{B}\ \Longrightarrow\ A=\frac{B}{T},\qquad B=A\cdot T	Recover either term from the size and the known term.
+P0058	formula	فان فى الضرب نسبة الواحد الى المضروب كنسبة المضروب فيه الى الحاصل	T=L\cdot H\ \Longrightarrow\ \frac{1}{L}=\frac{H}{T}	Multiplication expressed as a proportion.
+P0058	formula	وفى القسمة نسبة الواحد الى الحاصل كنسبة المقسوم عليه الى المقسوم	L=\frac{D}{G}\ \Longrightarrow\ \frac{1}{L}=\frac{G}{D}	Division expressed as a proportion.
+P0058	slip	قسمتا	you divide	Read قسمتَ.
+P0058	formula	وان قسمتا [G] على [D] و [E] على [W] فيصير الواحد فى المؤلفة نظير [B]	L=\frac{G}{D},\quad H=\frac{E}{W},\quad T=L\cdot H=\frac{A}{B}	Normalizing the consequents instead of the antecedents to the unit.
+P0060	term	وسط	middle term	A term inserted into the ratio chain, not necessarily a mean.
+P0060	formula	يطلب وسط بين حدّى المؤلفة	\frac{A}{Z}=\frac{G}{D},\qquad \frac{Z}{B}=\frac{E}{W}	Insert a middle term between the compound ratio’s terms.
+P0060	slip	من مقادير [B] [E] [Z]	from the magnitudes [B], [E], and [Z]	Read [B] [E] [W]; [Z] is what is being found.
+P0062	formula	ويضرب على هذا	A=\frac{(BE/W)G}{D},\quad B=\frac{(AD/G)W}{E},\quad G=\frac{AD}{BE/W},\quad D=\frac{(BE/W)G}{A},\quad E=\frac{(AD/G)W}{B},\quad W=\frac{BE}{AD/G}	The six calculations using the inserted middle term, in row order.
+P0063	slip	الضربان القسمتان	the two multiplications and the two divisions	Read الضربان والقسمتان; the conjunction is missing.
+P0064	formula	يطلب للنسبة الاولى ثالث متأخر عن حدّيه	\frac{D}{DW/E}=\frac{E}{W},\qquad \frac{G}{DW/E}=\frac{A}{B}	Extend the first ratio by appending the term DW/E.
+P0065	formula	يطلب للنسبة الثانية مقدار مقدم على حديه	\frac{GE/D}{E}=\frac{G}{D},\qquad \frac{GE/D}{W}=\frac{A}{B}	Extend the second ratio by putting the term GE/D before it.
+P0066	slip	يضرب هذ	Multiply this	Read يضرب هذا in the second heading.
+P0066	formula	ويضرب الخارج على هذا ويقسم على هذا	A=\frac{(BG/D)E}{W},\quad G=\frac{(AW/E)D}{B},\quad W=\frac{(BG/D)E}{A}	The first table’s new operation orders; the other three repeat P0062.
+P0066	formula	ويضرب الخارج على هذا ويقسم على هذا	A=\frac{(GE/W)B}{D},\quad B=\frac{(DW/E)A}{G},\quad G=\frac{(AW/B)D}{E},\quad D=\frac{(BE/A)G}{W},\quad E=\frac{(AD/B)W}{G},\quad W=\frac{(BG/A)E}{D}	The six operation orders of the second table.
+P0069	slip	مقدما هما	the two antecedents	Read مقدماهما as one word.
+P0069	slip	تاليا هما	the two consequents	Read تالياهما as one word.
+P0069	slip	كل واحد مقادير	each of the magnitudes	Read كل واحد من مقادير.
+P0069	formula	نسبة [A] الى [G] مؤلفة اما من نسبتى [B] [D] [E] [W] او من نسبتى [B] [W] [E] [D]	\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{W}\ \Longrightarrow\ \frac{A}{G}=\frac{B}{D}\cdot\frac{E}{W}=\frac{B}{W}\cdot\frac{E}{D}	For any cross-side pair, compound the remaining terms with the sides reversed, in either pairing.
+P0070	doubt	الشكلين الرابع والخامس بعد الثلثين	the thirty-fourth and thirty-fifth propositions	The result is XI.34 in the usual numbering; the further reference may reflect a different division of the material.
+P0070	formula	فى المجسّمات المتساوية نسبة الارتفاعات الى الارتفاعات كنسبة القواعد الى القواعد بالتكافى	A\cdot D\cdot W=B\cdot G\cdot E\ \Longrightarrow\ \frac{A}{G}=\frac{BE}{DW}	Equal solids have heights reciprocally proportional to their bases.
+P0070	slip	تسبة	ratio	Read نسبة.
+P0070	slip	الصفين المذكورتين	the two pairs just mentioned	Read المذكورين, agreeing with الصفين.
+P0070	slip	نسبة مقادير التى	ratios of magnitudes	Read نسب المقادير التى; the sentence counts ratios.
+P0072	slip	النسبة المتلازمة	the ratios that go together	Read النسب المتلازمة; the count refers to the ratios collectively.
+P0074	formula	اذا تساوى مقدران من حيزين	\left(\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{W},\ A=G\right)\Longrightarrow\left(\frac{B}{D}=\frac{W}{E},\ \frac{B}{W}=\frac{D}{E}\right)	Cancelling equals on opposite sides gives reciprocal proportions; this is case (2).
+P0074	slip	من لحيز الثانى	on the second side	Read من الحيز الثانى.
+P0074	slip	الحيز لاول	the first side	Read الحيز الاول.
+P0075	slip	الشكل الثالث والثلثين من المقالة الحادية عشرة	the thirty-third proposition of the eleventh book	The proposition cited is Elements XI.32, not XI.33.
+P0075	slip	نسبة الارتفاع الى الارتفاع كنسبة القاعدة الى القاعدة	the ratio of height to height is the ratio of base to base	The cited proposition gives the ratio of solid to solid, not height to height.
+P0077	formula	T: (1) | [A] | [B] | [G] | [D] | [W] | [E]	\left(ADW=BGE,\ A=B\right)\Longrightarrow\frac{G}{D}=\frac{W}{E}	Cancellation across the two sides, case (1).
+P0077	formula	T: (3) | [A] | [E] | [B] | [D] | [W] | [G]	\left(ADW=BGE,\ A=E\right)\Longrightarrow\frac{B}{D}=\frac{W}{G}	Cancellation across the two sides, case (3).
+P0077	formula	T: (4) | [D] | [B] | [A] | [G] | [E] | [W]	\left(ADW=BGE,\ D=B\right)\Longrightarrow\frac{A}{G}=\frac{E}{W}	Cancellation across the two sides, case (4).
+P0077	formula	T: (5) | [D] | [G] | [A] | [E] | [B] | [W]	\left(ADW=BGE,\ D=G\right)\Longrightarrow\frac{A}{E}=\frac{B}{W}	Cancellation across the two sides, case (5).
+P0077	formula	T: (6) | [D] | [E] | [A] | [B] | [G] | [W]	\left(ADW=BGE,\ D=E\right)\Longrightarrow\frac{A}{B}=\frac{G}{W}	Cancellation across the two sides, case (6).
+P0077	formula	T: (7) | [W] | [B] | [A] | [G] | [E] | [D]	\left(ADW=BGE,\ W=B\right)\Longrightarrow\frac{A}{G}=\frac{E}{D}	Cancellation across the two sides, case (7).
+P0077	formula	T: (8) | [W] | [G] | [A] | [B] | [E] | [D]	\left(ADW=BGE,\ W=G\right)\Longrightarrow\frac{A}{B}=\frac{E}{D}	Cancellation across the two sides, case (8).
+P0077	formula	T: (9) | [W] | [E] | [A] | [B] | [G] | [D]	\left(ADW=BGE,\ W=E\right)\Longrightarrow\frac{A}{B}=\frac{G}{D}	Cancellation across the two sides, case (9).
+P0079	formula	اذا كان المقداران المتساويان من حيز واحد فلا تستلزم نسباً بسيطة	\left(ADW=BGE,\ A=D\right)\nRightarrow\left(BG=EW\ \lor\ BE=GW\ \lor\ BW=GE\right)	Same-side equality, exemplified by A=D, forces no proportion among the other four magnitudes.
+P0079	slip	مساويا لث	equal to B	Read مساويا لـ[B]; the equal antecedents give equal consequents.
+P0079	slip	ونسبة [Z] الى [D] وكانت نسبة [Z] الى [D]	As for the ratio of [Z] to [D], the ratio of [Z] to [D] was	The first occurrence lacks a predicate; the missing words likely equated this ratio to [B] to [D].
+P0079	slip	كسبة	as	Read كنسبة.
+P0081	slip	ان فرضنا [B] مساويا ل[Z]	suppose [B] equals [Z]	Read [D] for [Z]; equality with [D] is used below.
+P0081	slip	فيكون ايضاً [A] مساويا ل[G]	so [A] in turn equals [G]	Read [H] for [G]; this follows from the preceding proportion.
+P0083	term	نسبة المثل	the ratio of equality	The ratio of two equal magnitudes, with size one.
+P0083	formula	كل نسبة بسيطة فهى مؤلفة من نسبتين	\frac{A}{B}=\frac{A}{B}\cdot1	A simple ratio written as a compound ratio.
+P0084	formula	وبالعكس كل نسبة مؤلفة من نسبة مفروضة ومن نسبة المثل	\left(\frac{A}{B}=\frac{G}{D}\cdot1\right)\Longrightarrow\frac{A}{B}=\frac{G}{D}	A unit factor leaves the given ratio unchanged.
+P0084	formula	نسبة المثل مؤلفة من نسب مساوية لها	1=1\cdot1\cdots1	Compounding ratios of equality.
+P0087	formula	نسبة المثل مؤلفة من اى نسبة اتفقت ومن خلافها	\left(\frac{A}{B}=1,\ \frac{W}{E}=\frac{G}{D}\right)\Longrightarrow\frac{A}{B}=\frac{G}{D}\cdot\frac{E}{W}	A ratio compounded with its inverse.
+P0087	slip	نسبتى [G] [D] ....	the two ratios [G] to [D] ....	The second ratio, [E] to [W], is missing here and appears in the proof.
+P0091	slip	اجد عشر	eleven	Read احد عشر.
+P0094	slip	قيدّ نا	We qualify it	Read قيّدنا.
+P0094	slip	نقتطى	the two points	Read نقطتى.
+P0098	slip	خارجة عما بين [AB] الى ما يلى [A] او تقع خارجة الى ما يلى [B]	outside the interval [AB] on the [A] side or outside it on the [B] side	The middle alternative, او تقع بينهما, is missing; three kinds per form are counted immediately afterward.
+P0107	slip	الصورت	form	Read الصورة.
+P0111	slip	ففى النوع الثانى من الصورة الثانية	the second kind of the second form	Read وفى النوع الثانى من الصورة الثالثة. The second kind of the second form has a fixed intersection, as the next sentence says.
+P0127	slip	ضورة	forms	Read صورة.
+P0128	slip	فقالو	They say	Read فقالوا.
+P0128	formula	نسبة خط [AB] الى خط [BE] مؤلفة من نسبة خط [AD] الى خط [DG] ومن نسبة خط [GZ] الى خط [ZE]	\frac{AB}{BE}=\frac{AD}{DG}\cdot\frac{GZ}{ZE}	Menelaus’s theorem for all twelve forms, with the lines labeled as in Chapter One.
+P0129	slip	مثلى	triangles	Read مثلثى.
+P0129	slip	وحسن	and	Read ومن.
+P0129	slip	مااردناه	what we wanted	Read ما اردناه.
+P0146	doubt	نسبا منها	indicated by	The wording is garbled, perhaps for تسامتها; the ends of the two lines mark the four directions.
+P0146	term	السَمْك	depth	The third dimension, beyond the directions in the plane.
+P0146	slip	واما خط [KL] فعلى نقطة [H]	and line [KL] at point [H]	Read [G] for [H], as in the division of [KL] in the next paragraph.
+P0151	term	المثنى	a double case	A pair of figures with the same placements of the first two intersections and different placements of the third.
+P0151	slip	نفطة	point	Read نقطة.
+P0151	slip	من خط [KN]	of line [KN]	Read [KL]; [GA] is a section of that line.
+P0151	slip	وقوع [D] فى قسم [GB]	when [D] lies in section [GB]	Read [HB], the section of [HT] being considered.
+P0161	slip	ويحدث اربعة اشكال اخرى	This gives four more figures	The fourth case is missing: if [E] is in [GA], then [Z] lies in [BG].
+P0166	slip	رسمنا ها	we drew	Read رسمناها.
+P0221	slip	ووسطيه	and middle fingers	Read ووسطييهما, the middle fingers of the two hands.
+P0221	slip	بين حد النسبة المؤلفة	the terms of the compound ratio	Read بين حدّى النسبة المؤلفة; a partnership is between two terms.
+P0225	slip	اللنسب	ratios	Read النسب.
+P0225	slip	زاوية المثلث من زوايا المعطل	one of the angles of the idle triangle	Read زاوية من زوايا المثلث المعطل, as in the description of the second ratio.
+P0225	slip	مسامتاله	lies in one straight line with it	Read مسامتا له.
+P0225	slip	الحطوط	lines	Read الخطوط.
+P0225	slip	الاؤلى	first	Read الاولى.
+P0225	formula	نسبة [BD] الى [DA] تكون مؤلفة من نسبة [BZ] الى [ZE] ومن نسبة [EG] الى [GA]	\frac{BD}{DA}=\frac{BZ}{ZE}\cdot\frac{EG}{GA}	Menelaus’s theorem: the first claim in order, by separation.
+P0225	slip	وعليها نقطة [Z] [D] [G]	and the points on it are [Z], [D], and [G]	Read نقط for نقطة; three points are listed.
+P0225	slip	الذى منه حدها	whose term comes from it	Read حداها for حدها; both terms of the first ratio come from this pillar.
+P0225	slip	من نقطتى [DG]	the two points [DG]	Read [DZ]; these are the points where the two antecedents meet the idle pillar.
+P0225	slip	الى نقطة [A] وهى زاوية الثانى منه	at point [A], which is its second angle	The two antecedents meet at [B], the first angle, not at [A], the second.
+P0225	slip	يبتدئان من نقطتى [DG] من الركن المعطل وينتهيان	start at the two points [DG] on the idle pillar and end	The direction is reversed from the preceding account: the antecedents start at the angle and end at the idle pillar.
+P0227	formula	واما عكس النسبتين فظاهر	\frac{BD}{DA}=\frac{EG}{GA}\cdot\frac{BZ}{ZE}	The first claim by separation, with the factors reversed.
+P0227	formula	نسبة [BD] الى [DA] مؤلفة من نسبة [EG] الى [EZ] ومن نسبة [BZ] الى [AG]	\frac{BD}{DA}=\frac{EG}{EZ}\cdot\frac{BZ}{AG}	The first claim by separation, jumbled.
+P0227	formula	وبعكس النسبتين	\frac{BD}{DA}=\frac{BZ}{AG}\cdot\frac{EG}{EZ}	The jumbled claim with the factors reversed.
+P0227	formula	نسبة [AB] الى [BD] مثلا مؤلفة من نسبة [AE] الى [EG] ومن نسبة [GZ] الى [ZD]	\frac{AB}{BD}=\frac{AE}{EG}\cdot\frac{GZ}{ZD}	The first claim by composition, with [B] as the common end.
+P0227	formula	نسبة [BA] الى [AD] مؤلفة من نسبة [BE] الى [EZ] ومن نسبة [ZG] الى [GD]	\frac{BA}{AD}=\frac{BE}{EZ}\cdot\frac{ZG}{GD}	The first claim by composition, with [A] as the common end.
+P0230	slip	بنيهما	those two terms	Read بينهما.
+P0230	formula	نسبة [AB] الى [BE] مؤلفة من نسبة [AD] [DG] ومن نسبة [GZ] الى [ZE]	\frac{AB}{BE}=\frac{AD}{DG}\cdot\frac{GZ}{ZE}	The second claim in order; with this labeling, each pair of terms encloses an angle.
+P0234	slip	وبين مقدمى المؤلفة وتالى المؤلفة والاؤلى	the antecedents of the compound and second ratios and the consequents of the compound and first ratios	Read وبين مقدمى المؤلفة والثانية وتاليى المؤلفة والاولى; the second ratio has dropped out of the antecedent pair.
+P0234	slip	المشاركة من حدى النسبة الاولى	the terms of the first ratio are partners	Read المشاركة بين حدى النسبة الاولى; the partnership is between the two terms.
+P0234	formula	نسبة [BA] الى [ZG] مؤلفة من نسبة [BE] الى [DG] المحصورين بين [BA] [AG] ومن نسبة [DA] [DE]	\frac{BA}{ZG}=\frac{BE}{DG}\cdot\frac{DA}{DE}	Third claim with [AG] idle, as printed.
+P0234	slip	[DE]	[DE]	Read [ZE]; this term starts at the angle of the consequent, [Z].
+P0234	slip	ركنى [BE]	pillar [BE]	Read ركن [BE]; only one pillar is meant.
+P0234	formula	نسبة [AB] الى [GZ] المحصورين بين الركنين المذكورين مؤلفة من نسبة [AE] الى [DZ] المحصورين بين [AB] [BE] ومن نسبة [DB] [GE]	\frac{AB}{GZ}=\frac{AE}{DZ}\cdot\frac{DB}{GE}	Third claim with [BE] idle.
+P0234	slip	ركن المعطل	the idle pillar	Read الركن المعطل.
+P0234	slip	هذا لمعنى	This	Read هذا المعنى; the article is broken in the print.
+P0234	term	فى قوة خطين	can count as two lines	One partner allows two distinct compoundings.
+P0238	slip	منحصرة قى اثنى عشرة صورة	limited to twelve forms	Read فى for قى.
+P0255	slip	المثلت؛ مثلت	Triangle; triangle	Read المثلث and مثلث.
+P0256	term	التقاطع الحادث	the new intersection	The point at which the drawn parallel meets a pillar.
+P0256	term	تتميم النسبة	the completion of the ratio	The author's name for the parallel when it ends on the idle pillar.
+P0256	slip	بهذا لاعتبار	In this role	Read بهذا الاعتبار in both occurrences.
+P0256	term	سابقا عليهما	a preceding term	The completing line placed before the two terms.
+P0256	term	متوسطا بينهما	an intermediate term	The completing line placed between the two terms.
+P0256	slip	متأخرا بينهما	after both terms	Read متأخرا عنهما; the consequent comes before the completing line in this case.
+P0256	term	لاحقا بهما	a following term	The completing line placed after the two terms.
+P0260	slip	وبينه بين تاليها	and a ratio of the completing line to their consequent	Read وبينه وبين تاليها; a conjunction is missing.
+P0260	formula	نسبة [BD] الى [DA] مؤلفة من نسبة [BZ] الى [ZE] ومن نسبة [EG] الى [GA]	\frac{BD}{DA}=\frac{BZ}{ZE}\cdot\frac{EG}{GA}	Ptolemy’s separation.
+P0260	slip	مختلفة من	compounded of	Read مؤلفة من; this is compounding, not differing.
+P0268	formula	نسبة [BD] الى [DA] مؤلفة من نسبة [BZ] الى [AG] ومن نسبة [GE] الى [EZ]	\frac{BD}{DA}=\frac{BZ}{AG}\cdot\frac{GE}{EZ}	The first claim in its jumbled mood.
+P0268	slip	كنسبة الاولى الثانية	the second ratio	Read كالنسبة الثانية; the first ratio is the one to which the completing line is appended.
+P0268	slip	[ZE] التالى [AG] تالى الاولى [DA] تالى المؤلفة	[ZE], the consequent; [AG], the consequent of the first ratio; [DA], the consequent of the compound ratio	The second sequence has lost [BD] مقدم المؤلفة and [BZ] مقدم الاولى before [AG].
+P0268	slip	ونسبة [AG] الى [DA] كنسبة [GE] الى [DH] لتشابه مثلثى [BDZ] [BHE]	The ratio of [AG] to [DA] is the ratio of [GE] to [DH], by the similarity of triangles [BDZ] and [BHE].	A duplicated step with the wrong triangles; the next clause gives the correct pair, [AHE] and [ADG].
+P0268	slip	كما كان فى الأولى الثانية	as in the first case	Read كما كان فى الأولى; the placement is unchanged from the claim in order.
+P0268	slip	لاحقا بحدى الاولى الثانية	after the terms of the second ratio	Read لاحقا بحدى الثانية; reversal makes the second ratio the one used here.
+P0271	slip	الاولى والثانية من هذه الثلث	the first and second of these three	Read الاولى والاخيرة; the middle ratio is the first ratio itself, left unchanged.
+P0274	slip	جلعنا	put; make	Read جعلنا in both occurrences.
+P0274	slip	هاتين النستين وتبين	these two ratios and two of the three	Read هاتين النسبتين واثنتين; one pair comes from splitting a ratio and the other from the ends of the three-ratio sequence.
+P0274	formula	نسبة [BE] الى [EG] مؤلفة من نسبتى [AE] [DZ] و [BZ] [AG]	\frac{BE}{EG}=\frac{AE}{DZ}\cdot\frac{BZ}{AG}	Third claim with [AB] idle, as printed.
+P0274	slip	نسبة [BE] الى [EG]	the ratio of [BE] to [EG]	Read [DG] for [EG] in both versions of the claim, as the proof confirms.
+P0274	formula	او من نسبتى [AD] [EZ] ومن [AB] [ZG]	\frac{BE}{EG}=\frac{AD}{EZ}\cdot\frac{AB}{ZG}	Third claim with [AG] idle, as printed.
+P0274	slip	[AD] [EZ]	of [AD] to [EZ]	Read the ratio of [EZ] to [AD]; the factor is inverted in the print.
+P0276	term	حالة الاستوآء	the unreversed case	The case before the two component ratios are reversed.
+P0284	slip	ونسبتها	their ratios	Read ونسبها; the chapter counts the ratios of the claims.
+P0285	slip	جد ولا يثبت فيه	a table recording	Join جد ولا as جدولا: جدولا يثبت فيه.
+P0285	term	بالفعل	in actuality	The count of distinct compound ratios, as opposed to the count allowing both compoundings.
+P0285	slip	جمع بسيطتها	together with its two simple ratios	Read مع بسيطتيها; each count here includes the compound ratio and both factors as one claim.
+P0286	formula	نسبة [BA] الى [AD] مؤلفة من نسبتى [BE] الى [EZ] و [ZG] الى [GD]	\frac{BA}{AD}=\frac{BE}{EZ}\cdot\frac{ZG}{GD}	Ptolemy’s composition.
+P0286	formula	نسبة [ZE] الى [EB] مؤلفة من نسبتى [ZG] الى [GD] و [DB] الى [AB]	\frac{ZE}{EB}=\frac{ZG}{GD}\cdot\frac{DB}{AB}	Application from the Almagest, as printed.
+P0286	slip	[DB] الى [AB]	[DB] to [AB]	Read [DA] for [DB]; the resulting equality follows from Ptolemy’s composition above.
+P0286	formula	نسبة [AB] الى [BD] من نسبة [AE] الى [EG] ونسبة [GZ] الى [ZD]	\frac{AB}{BD}=\frac{AE}{EG}\cdot\frac{GZ}{ZD}	Application from the Almagest with [EB] idle.
+P0290	formula	النسب البسيطة تقع فى هذا الشكل بشرط تساوى حدين من حيزين فى النسبة المؤلفة	A\cdot D\cdot W=B\cdot G\cdot E,\quad X\in\{A,D,W\},\quad Y\in\{B,G,E\},\quad X=Y\ \Longrightarrow\ \frac{A\cdot D\cdot W}{X}=\frac{B\cdot G\cdot E}{Y}	Cancellation of equal terms from opposite sides.
+P0291	formula	1 | [AB] | [AE] | [BD] | [DZ] | [EG] | [ZG]	AB=AE\ \Longrightarrow\ \frac{BD}{DZ}=\frac{EG}{ZG}	Simple proportion.
+P0291	formula	2 | [AB] | [BE] | [AD] | [DG] | [ZE] | [ZG]	AB=BE\ \Longrightarrow\ \frac{AD}{DG}=\frac{ZE}{ZG}	Simple proportion.
+P0291	formula	3 | [AB] | [ZG] | [AD] | [ZE] | [DG] | [BE]	AB=ZG\ \Longrightarrow\ \frac{AD}{ZE}=\frac{DG}{BE}	Simple proportion.
+P0291	formula	4 | - | - | [DB] | [EG] | [DZ] | [AE]	AB=ZG\ \Longrightarrow\ \frac{DB}{EG}=\frac{DZ}{AE}	Same equality as in row 3.
+P0291	formula	5 | [AD] | [DB] | [AG] | [GE] | [ZB] | [EZ]	AD=DB\ \Longrightarrow\ \frac{AG}{GE}=\frac{ZB}{EZ}	Simple proportion.
+P0291	formula	6 | [AD] | [AG] | [DB] | [BZ] | [EG] | [EZ]	AD=AG\ \Longrightarrow\ \frac{DB}{BZ}=\frac{EG}{EZ}	Simple proportion.
+P0291	formula	7 | [AD] | [DG] | [AB] | [BE] | [ZG] | [EZ]	AD=DG\ \Longrightarrow\ \frac{AB}{BE}=\frac{ZG}{EZ}	Simple proportion.
+P0291	formula	8 | [AD] | [EZ] | [AB] | [ZG] | [EB] | [DG]	AD=EZ\ \Longrightarrow\ \frac{AB}{ZG}=\frac{EB}{DG}	Simple proportion.
+P0291	formula	9 | - | - | [DB] | [EG] | [BZ] | [AG]	AD=EZ\ \Longrightarrow\ \frac{DB}{EG}=\frac{BZ}{AG}	Same equality as in row 8.
+P0291	formula	10 | [DB] | [DZ] | [BA] | [AE] | [ZG] | [EG]	DB=DZ\ \Longrightarrow\ \frac{BA}{AE}=\frac{ZG}{EG}	Simple proportion.
+P0291	formula	11 | [DB] | [BZ] | [DA] | [AG] | [EZ] | [GE]	DB=BZ\ \Longrightarrow\ \frac{DA}{AG}=\frac{EZ}{GE}	Simple proportion.
+P0291	formula	12 | [DB] | [EG] | [BA] | [ZG] | [AE] | [DZ]	DB=EG\ \Longrightarrow\ \frac{BA}{ZG}=\frac{AE}{DZ}	Simple proportion.
+P0291	formula	13 | - | - | [DA] | [EZ] | [AG] | [BZ]	DB=EG\ \Longrightarrow\ \frac{DA}{EZ}=\frac{AG}{BZ}	Same equality as in row 12.
+P0291	formula	14 | [AG] | [DG] | [AE] | [EB] | [DZ] | [BZ]	AG=DG\ \Longrightarrow\ \frac{AE}{EB}=\frac{DZ}{BZ}	Simple proportion.
+P0291	formula	15 | [AG] | [BZ] | [AE] | [DZ] | [BE] | [DG]	AG=BZ\ \Longrightarrow\ \frac{AE}{DZ}=\frac{BE}{DG}	Simple proportion.
+P0291	formula	16 | - | - | [EG] | [DB] | [ZE] | [DA]	AG=BZ\ \Longrightarrow\ \frac{EG}{DB}=\frac{ZE}{DA}	Same equality as in row 15.
+P0291	formula	17 | [AE] | [EG] | [AB] | [BD] | [ZG] | [DZ]	AE=EG\ \Longrightarrow\ \frac{AB}{BD}=\frac{ZG}{DZ}	Simple proportion.
+P0291	formula	18 | [AE] | [EB] | [AG] | [GD] | [BZ] | [DZ]	AE=EB\ \Longrightarrow\ \frac{AG}{GD}=\frac{BZ}{DZ}	Simple proportion.
+P0291	formula	19 | [AE] | [DZ] | [AG] | [BZ] | [DG] | [BE]	AE=DZ\ \Longrightarrow\ \frac{AG}{BZ}=\frac{DG}{BE}	Simple proportion.
+P0291	formula	20 | - | - | [EG] | [DB] | [ZG] | [AB]	AE=DZ\ \Longrightarrow\ \frac{EG}{DB}=\frac{ZG}{AB}	Same equality as in row 19.
+P0291	formula	21 | [EG] | [EZ] | [GA] | [DA] | [BZ] | [DB]	EG=EZ\ \Longrightarrow\ \frac{GA}{DA}=\frac{BZ}{DB}	Simple proportion.
+P0291	formula	22 | [EG] | [ZG] | [EA] | [AB] | [DZ] | [BD]	EG=ZG\ \Longrightarrow\ \frac{EA}{AB}=\frac{DZ}{BD}	Simple proportion.
+P0291	formula	23 | [BE] | [DG] | [BZ] | [AG] | [DZ] | [AE]	BE=DG\ \Longrightarrow\ \frac{BZ}{AG}=\frac{DZ}{AE}	Simple proportion.
+P0291	formula	24 | - | - | [EZ] | [DA] | [ZG] | [BA]	BE=DG\ \Longrightarrow\ \frac{EZ}{DA}=\frac{ZG}{BA}	Same equality as in row 23.
+P0291	formula	25 | [BZ] | [ZE] | [BD] | [DA] | [GE] | [GA]	BZ=ZE\ \Longrightarrow\ \frac{BD}{DA}=\frac{GE}{GA}	Simple proportion.
+P0291	formula	26 | [BZ] | [DZ] | [BE] | [EA] | [GD] | [GA]	BZ=DZ\ \Longrightarrow\ \frac{BE}{EA}=\frac{GD}{GA}	Simple proportion.
+P0291	formula	27 | [ZE] | [ZG] | [EB] | [BA] | [DG] | [DA]	ZE=ZG\ \Longrightarrow\ \frac{EB}{BA}=\frac{DG}{DA}	Simple proportion.
+P0291	formula	28 | [DZ] | [ZG] | [DB] | [BA] | [GE] | [EA]	DZ=ZG\ \Longrightarrow\ \frac{DB}{BA}=\frac{GE}{EA}	Simple proportion.
+P0293	slip	بالقظاع	the cutting figure	Read بالقطاع.
+P0296	formula	فنسبة [BE] الى [EG] كنسبة جيب قوس [BA] الى جيب قوس [AG]	\frac{BE}{EG}=\frac{\sin BA}{\sin AG}	chord division in separation
+P0297	term	زاويتى [E] المتقابلتين	their angles at [E] are equal because they are vertical angles	the opposite angles at the crossing
+P0297	slip	وبين الوتر	and the chord	Read وبين ملتقى الوتر والقطر: the distances are to the intersection, not to the chord on which the ends already lie.
+P0297	formula	نسبة [BE] الى [GE] كنسبة جيب قوس [AB] الى جيب قوس [AG]	\frac{BE}{GE}=\frac{\sin AB}{\sin AG}	chord division on the extended line in composition
+P0299	slip	[BZGH]	[BZGH]	The two perpendiculars are [BZ] and [GH].
+P0299	term	السطوح المتوازية الاضلاع	parallelograms	plane figures with opposite sides parallel
+P0299	formula	اذا كان وتر الفضل موازيا للقطر كان جيبا القوسين اعنى عمودى [BZ] [GH] متساويين	BG\parallel AD\ \Longrightarrow\ BZ=GH\ \Longrightarrow\ AB+AG=180^\circ	the parallel case for unequal overlapping arcs
+P0299	slip	نصف الوتر	half the chord	Read نصف الدور: it is a half circle that has a diameter as its chord.
+P0299	formula	فان وتر المجموع حينئذ يكون ايضا قطرا	BA+AG=180^\circ\ \Longrightarrow\ BG\text{ is a diameter}	the corresponding case in separation
+P0299	formula	اذا تساويا فى الشكل الاول انطبق جيباهما على الوتر وفى الشكل الثانى انطبق الجيب على الجيب	AB=AG\ \Longrightarrow\ \begin{cases}BZ,GH\subseteq BG&\text{in separation},\\BZ=GH\ \text{as segments}&\text{in composition}.\end{cases}	the two configurations with equal arcs
+P0299	slip	دآئرة [ABG] [BG]	circle [ABG] [BG]	The second label is stray; the circle is [ABG].
+P0299	slip	الى جيب ..........	to the sine of ..........	The missing words are قوس [AG].
+P0306	formula	الدعوى مطلقة صحيحة اذا كان للقوسين جيب	\frac{BE}{EG}=\frac{|\sin AB|}{|\sin AG|}\quad(E\text{ a finite intersection},\ \sin AB\,\sin AG\ne0)	extension to major arcs, with sines taken as lengths
+P0306	slip	او كان	if	Read اذا كان, as in the preceding case.
+P0309	term	مقدار الزاوية	the measure of the angle	In the chord method this is the intercepted arc, twice the measure used in the sine method.
+P0309	formula	الزوايا فى التناسب كالقسى التى تقع عليها تلك الزوايا	\frac{G}{B}=\frac{AB}{AG}	inscribed angles in proportion to their intercepted arcs
+P0309	formula	محيط الدآئرة كله يكون مقدار ثلث زوايا من كل مثلث تحيط به تلك الدآئرة	BG+GA+AB=360^\circ	sum of the three intercepted arcs
+P0309	slip	نقسمة	the others' division	Read لقسمة after موافقة بالعدد.
+P0310	formula	تكون تمام المعلومة من نصف الدور	G=90^\circ-A\quad(B=90^\circ)	finding the other acute angle, in modern angle measure
+P0311	formula	واما القائمة فمقدارها نصف الدور ايضا	2B=180^\circ\quad(B\text{ a right angle})	the right angle measured by its intercepted arc
+P0311	slip	الزاويا	its angles	Read الزوايا.
+P0312	formula	يؤخذ جذر مجموع مربعيهما ان كان الثالث وتر القائمة او جذر فضل مربع احدهما على الاخر ان لم يكن	AG=\sqrt{AB^2+BG^2},\qquad AB=\sqrt{AG^2-BG^2}	finding the third side of a right triangle
+P0312	formula	فنسبة [AG] وتر القائمة الى [AB] بالمقدار المعلوم كنسبة مائة وعشرين جميع القطر الى [AB] بالمقدار الذى به القطر مائة وعشرين	\operatorname{crd}_{120}(2G)=120\,\frac{AB}{AG}	normalizing a leg to the chord-table diameter
+P0313	slip	كنسبة وتر الزاوية التى يوترها الضلع الاخر	is the ratio of the chord of the angle that the other side subtends	The first term of the chord ratio is missing: وتر الزاوية التى يوترها الضلع المعلوم الى.
+P0313	formula	فبذلك يصير الضلع الاخر معلوماً وكذلك فى الضلع الثالث	BG=AB\,\frac{\operatorname{crd}_{120}(2A)}{\operatorname{crd}_{120}(2G)},\qquad AG=AB\,\frac{120}{\operatorname{crd}_{120}(2G)}	scaling the chord-table sides to one known side in a right triangle
+P0315	formula	تكون تمام مجموعهما من الدور	A=180^\circ-(B+G)	finding the third angle; the full circle is in intercepted-arc measure
+P0316	formula	نسبة وتر الزاوية التى يوترها الضلع المعلوم الى وتر زاوية اخرى	\frac{\operatorname{crd}_{120}(2B)}{\operatorname{crd}_{120}(2G)}=\frac{AG}{AB}	finding an unknown side from the chords of known angles
+P0316	slip	الزواية الاخرى	the other angle	Read الزاوية الاخرى.
+P0317	formula	فيصير وتر الزاوية الاخرى ثم قوسها	2G\in\operatorname{crd}_{120}^{-1}\!\left(\frac{AB}{AG}\operatorname{crd}_{120}(2B)\right)	recovering an intercepted arc when a known side subtends the known angle
+P0317	slip	ثم قوسها	then its arc	The chord can give two supplementary angles; the data do not always determine a unique triangle.
+P0317	term	متحللة	lies between	the included angle of the given sides
+P0317	formula	ويعرف من [BD] [DG] ضلع [BG] وزاوية [G]	BD=AB\sin A,\quad DG=|AG-AB\cos A|,\quad BG=\sqrt{BD^2+DG^2},\quad \cos G=\frac{AG-AB\cos A}{BG}	altitude method for two sides and the included angle
+P0318	slip	المثلت	the triangle	Read المثلث.
+P0318	slip	لاخذ	Take	Read فنأخذ to continue the calculation.
+P0318	slip	فضل مربع [AB] عليه	the excess of the square of [AB] over it	Read على مربعه: the square of the quotient is needed.
+P0318	formula	فيستخرج اولا عموده على عادة الحساب	BD=\left|\frac{BA^2+BG^2-AG^2}{2BG}\right|,\qquad AD=\sqrt{AB^2-BD^2}	finding the altitude from three sides; D denotes the foot
+P0318	formula	نسبة كل ضلع من مثلث الى ضلع اخر منه كنسبة جيب الزاوية التى يوترها الضلع الاول الى جيب الزاوية التى يوترها الضلع الثانى	\frac{AB}{AG}=\frac{\sin G}{\sin B}	plane sine theorem
+P0318	slip	كنسبة زاوية [AGB] الى زاوية [ABG]	is the ratio of angle [AGB] to angle [ABG]	Read جيب before each زاوية, as the lemma and the proof require.
+P0326	slip	لان جيب تمام [EH] من الربع	So the sine of the complement of arc [EH] to the quarter circle	The causal clause is unfinished in the print; the following خط [TA] supplies the line meant.
+P0329	term	الزاويا المحيطية	inscribed angles	angles with vertices on the circumference
+P0329	term	الزاويا المركزية	central angles	angles with vertices at the center
+P0329	formula	الزاويا المحيطية انصاف الزاويا المركزية اذا كانتا على قوس واحدة	Z=2G\quad(\text{both angles stand on }AB)	inscribed-angle theorem
+P0329	formula	تكون قوس المحيطية ضعف قوس المركزية عند تساويهما	\operatorname{arc}_{\mathrm{inscribed}}(G)=2\operatorname{arc}_{\mathrm{central}}(G)	the two arc measures of equal angles
+P0329	formula	مقدار القائمة الكائنة على المركز ربع الدور	90^\circ=\frac{360^\circ}{4}	arc measure of a central right angle
+P0329	formula	مقدار جميع زاويا المثلث نصف الدور	A+B+G=180^\circ	triangle angle sum in central measure
+P0329	formula	كانت نسبة وتر القائمة الى ضلع آخر كنسبة نصف القطر الى جيب الزاوية التى يوترها ذلك الضلع الاخر	\frac{AG}{AB}=\frac{1}{\sin G}\quad(B=90^\circ)	right-triangle sine ratio
+P0329	doubt	الا على ان	Suppose, then, that	The connector is obscure in the print; what follows assumes two known sides.
+P0329	formula	فتصير الاضلاع معلومة	AB=AG\,\frac{\sin G}{\sin B},\qquad BG=AG\,\frac{\sin A}{\sin B}	finding the sides by sines once the angles and one side are known
+P0330	formula	ان لم تكن الزاوية بينهما	\sin G=\frac{AB}{AG}\sin B	finding the sine of the other angle when the known angle is not included
+P0333	formula	كان كل واحدة منهما معلومة	\left(AB+AG,\frac{\sin AB}{\sin AG}\right)\longmapsto(AB,AG)\quad(AB,AG>0,\ AB+AG<180^\circ,\ AB\ne AG)	determination from the sum and sine ratio
+P0337	formula	كانت كل واحدة منهما معلومة	\left(AB-AG,\frac{\sin AB}{\sin AG}\right)\longmapsto(AB,AG)\quad(0<AG<AB<180^\circ)	determination from the difference and sine ratio
+P0338	formula	كان الالتقآء فى جهة [A]	\begin{cases}E\text{ on the }A\text{ side}&\sin AB>\sin AG,\\E\text{ on the }D\text{ side}&\sin AB<\sin AG,\\BG\parallel AD&\sin AB=\sin AG.\end{cases}	position of the intersection from the sine comparison
+P0342	slip	خط [EG] الخارج من القسمة	line [EG] obtained from the division	In the drawing [EG] is twice the quotient, not the quotient itself.
+P0342	slip	ممابقى	what remains	Read فما بقى.
+P0342	slip	قوس [AH]	arc [AH]	Read [AG] in this drawing; [H] is the foot on the chord.
+P0342	formula	ونزيد تلك القوس زاوية [EZH] على نصف مجموع القوسين	BA,AG=\frac{BAG}{2}\ \pm\ \arctan\!\left(\frac{TK-KL}{TK+KL}\tan\frac{BAG}{2}\right)\quad(BAG<180^\circ)	sum procedure, with signs paired in order
+P0342	slip	القوس الكبرى قوس [BG]	the larger arc, arc [BG]	Read [BD], the complement of [BA] on the semicircle through [B].
+P0342	formula	نقصنا كل واحدة منهما من نصف الدور	BD=180^\circ-BA,\qquad GD=180^\circ-AG,\qquad BA+AG=360^\circ-BDG,\qquad \frac{\sin BD}{\sin GD}=\frac{\sin BA}{\sin AG}	reduction by complements when the sum exceeds a half circle
+P0342	formula	وان كان مجموع القوسين نصف الدور او الدور كله لم يمكن معرفة القوسين بهذا الوجه	BA+AG\in\{180^\circ,360^\circ\}\ \Longrightarrow\ |\sin BA|=|\sin AG|	the sine ratio supplies no further information
+P0344	slip	جيب التفاضل بين القوسين	the sine of the difference between the arcs	Read جيب نصف التفاضل: [HG] is half the chord of the difference.
+P0344	slip	ستين نصف الخط	sixty, half the line	Read نصف القطر: sixty is the radius.
+P0344	slip	قوس [BEZ]	arc [BEZ]	The larger arc here is [BA]; [E] and [Z] are not ends of an arc on the circle.
+P0344	formula	ونزيد على ماخرج نصف التفاضل بين القوسين	AB,AG=\arctan\!\left(\frac{TL+KL}{TL-KL}\tan\frac{BG}{2}\right)\ \pm\ \frac{BG}{2}\quad(TL>KL,\ AB>AG)	difference procedure when the larger arc has the larger sine
+P0344	formula	اخذنا تمامهما من نصف الدور	(AB,AG)\longmapsto(180^\circ-AG,180^\circ-AB)	complement and reorder to keep the difference and reverse the sine ratio
+P0344	formula	اخذنا نصف تمام التفاضل من نصف الدور	AG=\frac{180^\circ-BG}{2},\qquad AB=\frac{180^\circ+BG}{2}	difference procedure when the sines are equal
+P0346	slip	او وتر فضل احديهما على الاخرى	or the chord of their difference	Read وتر ضعف فضل احديهما على الاخرى, as the doubled-arc construction requires.
+P0346	slip	التقديران	either construction	Read التقديرين after على.
+P0346	slip	فى مثلث [BDG] القائم الزاوية	in the right triangle [BDG]	This triangle collapses when [BD] lies along [BG]; the fourth case is handled separately in the procedure.
+P0346	slip	زاوية [BGD] منه اعنى [BGA]	angle [BGD], I mean [BGA]	When the foot lies beyond [G], the two angles are supplementary, not equal.
+P0346	formula	فيصير [BG] بالاعتبار الذى به [AB] وتر معلوم معلومة	BG=\frac{AB}{\sqrt{1+(AG/BG)^2-2(AG/BG)\cos G}}	recovering the chord from one known chord and the ratio of the other two
+P0352	formula	[GD] جيب تمام مجموع القوسين	\left.GD\right|_{BG=60}=60\left|\cos\frac{AGZ}{2}\right|	the projection on the scale of the procedure
+P0354	term	حاصل التالى	the scaled consequent	the consequent put on the scale where the antecedent is sixty
+P0354	doubt	قطر خط [AG]	the diameter of line [AG]	The gloss says قطر, but the construction uses the side [AG] as a chord; the same wording recurs in the other glosses.
+P0354	doubt	قطر خط [GZ]	the diameter of line [GZ]	The antecedent corresponds to [BG] in the preceding construction; [GZ] may be lettering from another drawing.
+P0354	doubt	خط [AG] على [AB] [H] ستون	line [AG] with [AB] [H] at sixty	The labels in the gloss do not yield a clear reading; the operative scale has [BG] at sixty.
+P0354	formula	يضرب (قطر خط [AG]) تالى النسبة المعلومة فى ستين	AG=60\,\frac{KL}{TK}\quad(BG=60)	scaling the consequent, with the ratio terms as in the first problem
+P0354	slip	مجموع (قوس [AGZ] القوسين)	the sum of the two arcs (arc [AGZ])	Read نصف قوس [AGZ], as in the preceding case.
+P0354	slip	بين حاصل الثانى على جيب	between the result for the second term and the sine	Read وجيب in place of على جيب after بين.
+P0354	formula	فما حصل فهو المحفوظ (خط [AD])	AD=\begin{cases}AG+GD&AGZ<180^\circ,\\|AG-GD|&AGZ>180^\circ.\end{cases}	finding the number kept on either side of a quarter circle
+P0354	slip	على ا [BG] ستون	with [BG] at sixty	Read على ان [BG] ستون.
+P0354	slip	جيب (خط [AB]) مجموع القوسين (خط [BA] على ا [BG] ستون)	sine (line [AB]) of the sum of the arcs (line [BA] with [BG] at sixty)	The sine on this scale is [DB], as the next gloss indicates; [AB] and [BA] name the hypotenuse.
+P0354	doubt	[AB] على [AZ] نصف القطر	[AB] with [AZ] as radius	The gloss does not identify [AZ] clearly; the calculation uses [DB] divided by [AB].
+P0354	formula	فما خرج نقوسه فى جدول الجيب (جيب زاوية [A])	DB=60\sin\frac{AGZ}{2},\qquad \sin A=\frac{DB}{\sqrt{AD^2+DB^2}}	finding the entry for the sine table
+P0354	slip	ان كان الفضل الحاصل التالى	If the scaled consequent has the excess	Read ان كان الفضل لحاصل التالى, as in the wording of the next case.
+P0354	slip	كان (نصف قوس [BAG]) تلك القوس هى المطلوبة	that arc (half of arc [BAG]) is the one we want	In the third case the required half-arc is half of [BG] not through [A].
+P0354	formula	وان تساويا كما فى الوجه الثانى كانت القوس المطلوبة التى هى نظير للمقدم ربعا للدور	\frac{BG}{2}=\begin{cases}\arcsin(DB/AB)&AG>GD,\\180^\circ-\arcsin(DB/AB)&AG<GD,\\90^\circ&AG=GD\end{cases}\quad(AGZ>180^\circ)	choosing the inverse-sine branch in the third, first, and second cases
+P0354	slip	مجموع القوسين (قوس [AGB])	the sum of the two arcs (arc [AGB])	Read نصف قوس [AGB]; in the fourth case the doubled sum is a half circle.
+P0354	formula	ناخذ جذر مجموع مربعى (قطر [GB]) المقدم والتالى (قطر [AG])	\frac{BG}{2}=\arcsin\!\left(\frac{TK}{\sqrt{TK^2+KL^2}}\right)\quad(AGB=180^\circ)	the fourth case, when the sum is a quarter circle
+P0356	term	قطر	chord	Here the diagram labels name chords used as sides of triangles, not diameters of the circle.
+P0356	term	حاصل التالى	the scaled consequent	The consequent after the antecedent has been scaled to sixty.
+P0356	slip	[AG] على [AZBG] ستون	[AG] with [AZBG] taken as sixty	Read [BG] for [AZBG]; the chord corresponding to the antecedent is the one set to sixty.
+P0356	formula	نضرب تالى قطر خط [AG] النسبة المعلومة	q=60\,\frac{AG}{GB}	Scaling the consequent to an antecedent of sixty.
+P0356	slip	تفاضل (نصف قوس [AB]) القوس	the difference between the arcs (half of arc [AB])	Read القوسين for القوس; the difference is between the two arcs.
+P0356	formula	ثم ان كان تفاضل (نصف قوس [AB]) القوس اكثر من الربع	AD=\begin{cases}q+60\sin(\delta-90^\circ)&\delta>90^\circ,\\ |q-60\cos\delta|&\delta<90^\circ,\end{cases}\qquad \delta=\tfrac12 AB	Finding the number kept.
+P0356	slip	زاية	angle	Read زاوية; a letter has dropped out.
+P0356	formula	ثم ناخذ جذر مجموع مربع (خط [AD]) المحفوظ	60\sin A=\frac{60\,DB}{\sqrt{AD^2+DB^2}},\qquad DB=60\sin(\tfrac12 AB)	Finding the sine in parts.
+P0356	slip	نصف قوس [BD]	half of arc [BD]	Read [BG]; [BD] is the perpendicular used in the calculation, not the arc that corresponds to the antecedent.
+P0356	formula	نقوسه فهو اما القوس	\beta=\arcsin\!\left(\frac{DB}{\sqrt{AD^2+DB^2}}\right),\qquad \tfrac12 BG=\begin{cases}\beta&q>60\cos\delta,\\90^\circ&q=60\cos\delta,\\180^\circ-\beta&q<60\cos\delta,\end{cases}\quad \delta<90^\circ	Choosing the arc in the first three cases.
+P0356	formula	وان كان (نصف قوس [AB]) تفاضل القوسين ربعا للدور	\tfrac12 AB=90^\circ\ \Longrightarrow\ 60\sin(\tfrac12 BG)=\frac{60\,GZ}{\sqrt{GZ^2+AG^2}}	The fourth case, with a quarter-circle difference.
+P0356	term	بالتركيب	by composition	Here composition means adding corresponding terms of a proportion, not multiplying ratios.
+P0356	formula	ونسبة جذر مجموع مربعى مقدم وتال	\frac{GZ}{AG}=\frac{\sin\theta}{\cos\theta}\ \Longrightarrow\ \frac{\sqrt{GZ^2+AG^2}}{GZ}=\frac{1}{\sin\theta},\quad \frac{\sqrt{GZ^2+AG^2}}{AG}=\frac{1}{\cos\theta}	The alternative rule when the sum or difference is a quarter circle.
+P0356	slip	تبيين جيب يكون	The use of these calculations becomes clear when	Read تتبين حيث يكون; the sentence gives the conditions under which the calculations are useful.
+P0361	slip	نسب قسى	six arcs	Read ست قسى; each circle has six points of intersection and six arcs between them.
+P0361	term	مربعات	quadrilaterals	The regions have four sides, but their sides and angles need not be equal.
+P0361	slip	مربع [BL] [TG]	[BL] [TG]	Read [BLTG] as one label for the quadrilateral.
+P0361	slip	مثلث [LNK]	[LNK]	Read [ZNK]; its sides are [ZN], [NK], and [KZ].
+P0361	slip	مربع [ABDM]	quadrilateral [ABDM]	Read [ABMD]; the sides follow the order listed earlier as [ADMB] in reverse.
+P0363	slip	مثلثى [ABGGHT]	the two triangles [ABGGHT]	Read [ABG] and [GHT] as separate labels.
+P0363	doubt	مطلقا	the cutting figure just shown	The print says “without qualification” where the sequence calls for the first of the four figures.
+P0363	slip	ركن [HGZ] من القطاع الثانى	pillar [HGZ] of the second	Read [HGB], the remainder of the second semicircle.
+P0363	formula	لوجوب تناصف كل عظيمتين تقعان على بسيط كرة	MNZH=ZHGB=180^\circ	Theodosius’s theorem: great circles bisect one another.
+P0363	slip	يبقى ركن [MDE]	the remaining pillar [MDE]	Read [MNZ]; it remains after [ZH] is removed from [MNZH].
+P0363	formula	كل قطاع نظيرا ومساويا لاخر	MNZ=HGB,\quad MDE=HTL,\quad AEZ=KLB,\quad ADN=KTG;\qquad \angle M=\angle H,\quad \angle N=\angle G,\quad \angle Z=\angle B,\quad \angle D=\angle T,\quad \angle E=\angle L,\quad \angle A=\angle K	Antipodal cutting figures have equal corresponding arcs and angles.
+P0367	formula	الفصل المشترك بين كل سطحين مستويين انما يكون خطا مستقيما	\operatorname{plane}(BAE)\cap\operatorname{plane}(DZG)=TKL	Euclid’s straight-line intersection of two planes, here applied to the two planes of the construction.
+P0367	slip	المذكوة	just mentioned	Read المذكورة; the ر has dropped out.
+P0367	term	نسبة المساواة	a ratio of equality	A ratio whose two terms are equal.
+P0367	slip	من نسبة جيب قوس [EG] الى قوس [GA]	the ratio of the sine of arc [EG] to arc [GA]	Read الى جيب قوس [GA]; the conclusion gives the missing sine.
+P0367	slip	خطوط [HDHZHG]	the lines [HDHZHG]	Read [HD], [HZ], and [HG] as three separate labels.
+P0367	slip	على نقط ل	at point L	Read على نقطة ل; this is one point.
+P0367	slip	جمعيا	all	Read جميعا; the letters are transposed.
+P0367	slip	جيب قوس [HA]	the sine of arc [HA]	Read [GA]; [H] is the center of the sphere.
+P0367	formula	نسبة جيب قوس [BD] الى جيب قوس [DA] مؤلفة	\frac{\sin BD}{\sin DA}=\frac{\sin BZ}{\sin ZE}\cdot\frac{\sin EG}{\sin GA}	Ptolemy’s separation, a form of spherical Menelaus’s theorem.
+P0367	slip	القظاعات	the cutting figures	Read القطاعات; the ظ is a misprint for ط.
+P0367	slip	قوسى [GEAGZD]	both arcs [GEAGZD]	Read [GEA] and [GZD] as separate labels.
+P0367	slip	قوسى [GEMGZM]	the two arcs [GEMGZM]	Read [GEM] and [GZM] as separate labels.
+P0367	slip	وتره [A]	the chord [A]	Read [AE], the chord met by the extended radius.
+P0367	slip	قطاع [BLEALT] السطحى	the plane cutting figure [BLEALT]	Read [BKEALT]; the first L should be K, on chord [BE].
+P0367	slip	نسبة [ZT] الى [TA]	the ratio of [ZT] to [TA]	Read [BT] for [ZT]; [T] divides chord [BA].
+P0367	slip	نسبة [BL] الى [LE]	the ratio of [BL] to [LE]	Read [BK] to [KE]; [K] divides chord [BE].
+P0367	slip	المفروض لاَ هو	the given cutting figure is	Delete the stray لاَ; the sentence identifies the given figure.
+P0367	slip	وهو التى	its complement	Read وهى التى; the reference is to an arc.
+P0367	formula	وجيب قوس [EM] هو جيب قوس [EG]	EM+EG=180^\circ\ \Longrightarrow\ \sin EM=\sin EG	Arcs that complete a half circle have equal sines.
+P0370	formula	اما ان كان وتر [AE] موازيا لنصف القطر الذى عليه [HG]	AE\parallel HG\ \Longrightarrow\ \frac{\sin BD}{\sin DA}=\frac{\sin BZ}{\sin ZE},\qquad \frac{\sin GE}{\sin GA}=1	The parallel case of separation.
+P0370	slip	وحنيئذ	then	Read وحينئذ; the letters are transposed.
+P0370	slip	خطا [EAGM]	the two lines [EAGM]	Read [EA] and [GM] as separate labels.
+P0370	slip	كنسبة [BT] الى [KE]	as [BT] is to [KE]	Read [BK] for this occurrence of [BT]; it is the segment of [BE] paired with [KE].
+P0370	slip	عمود و [AN] جيب	the perpendicular [AN], and the sine	Read عمود [AN] وجيب; the conjunction belongs after [AN].
+P0375	formula	ودعوى التركيب فيه	\frac{\sin BA}{\sin AD}=\frac{\sin BE}{\sin EZ}\cdot\frac{\sin ZG}{\sin GD}	Ptolemy’s composition.
+P0378	slip	وقطر [HA]	and diameter [HA]	Read ونصف قطر [HA]; [H] is the center, and the line is called a radius earlier in the paragraph.
+P0378	formula	تلاقى وتر [BD] وقطر [HA]	\begin{cases}\sin AB>\sin AD&\Longrightarrow BD\text{ meets }HA\text{ on the side of }A,\\ \sin AB<\sin AD&\Longrightarrow BD\text{ meets }HA\text{ on the side of }B,\\ \sin AB=\sin AD&\Longrightarrow BD\parallel HA.\end{cases}	The sine comparison determines whether and where the extended lines meet.
+P0378	doubt	دائرة [AB]	circle [AB]	The same circle is named [ABG] at the end of the lemma; [AB] may be a shortened label.
+P0378	formula	فبعد نقطة [D] عن سطح دائرة [ABG] يكون اعظم من بعد [E] عنها	\sin AD>\sin AE\ \Longrightarrow\ d(D,\operatorname{plane}(ABG))>d(E,\operatorname{plane}(ABG))	Lemma comparing distances from the plane of a great circle.
+P0381	slip	الوجوه الثلثة من السبعة والعشرين	the three cases out of the twenty-seven	Read الوجوه الممكنة; it is the possible cases that number thirteen.
+P0381	formula	فى جهة النقطة التى يكون بعدها اصغر	d(D,\operatorname{plane}(AGN))<d(B,\operatorname{plane}(AGN))\ \Longrightarrow\ BD\text{ meets its paired radius beyond }D	The chord meets its paired radius toward the nearer point.
+P0381	slip	الثلثة المخالفة	the third point, which differs	Read الثالثة المخالفة; only one point lies outside the equal pair.
+P0383	slip	[AB]....	[AB]....	The incomplete label is [ABGZ], as stated in P0387.
+P0384	slip	وهكذا كان بعد [Z]	Likewise, if the distance of [Z]	Read وهكذا ان كان; this is the next conditional case.
+P0384	slip	فى الصفحة السابقة	on the preceding page	The table for this class is on the following page, not the preceding one.
+P0385	slip	[GTSB]	[GTSB]	Read [GDSB], as in the other table entries for this order.
+P0386	slip	وليشغل ثنتان واحد	Let us now take up the proof of one	Read ولنشتغل ببيان واحد; the garbled phrase introduces the proof of the first kind.
+P0388	slip	ان نقطة [B] من دائرة [GEA] المعطل اعظم	the distance of point [B] from circle [GEA] of the idle pillar is greater	Read ان بعد نقطة [B]; the comparison is between distances.
+P0388	slip	نقطة [AEG]	the points [AEG]	Read نقط [AEG]; three points are named.
+P0388	slip	انصاف اقطار [HL] [GE] [HG]	the radii [HL], [GE], and [HG]	Read [HA] and [HE] for the first two labels; the three radii run from [H] to [A], [E], and [G].
+P0388	slip	جيب قوس [LG]	the sine of arc [LG]	Read [ZG]; [L] is the intersection on the chord, not the end of the spherical arc.
+P0390	slip	واوسطها [L]	[L] is in the middle	Read [Z], as in case (2) of the table.
+P0390	slip	قطاع [ABG] المفروض	the given cutting figure [ABG]	Read [ABGZ], the label of the given figure.
+P0392	slip	ر ابعد النقط	Z is farthest	Read ز for ر; the missing dot changes the label, and the table gives Z.
+P0392	slip	جيب قوس [ZS] الى جيب قوس [SZ]	the sine of arc [ZS] to the sine of arc [SZ]	Read [BS] for the first arc; the ratio compares the arcs from [B] and [Z] to [S].
+P0392	slip	[LS] تمام [ZE]	[LS] is the complement of [ZE]	Read [ZS] for [LS]; [S] is opposite [E] on the great circle through [Z].
+P0394	slip	[SD] تمام [ZE]	[SD] of [ZE]	The complement of [ZE] to a half circle is [SZ].
+P0394	slip	جيب قوس [EL]	that of arc [EL]	The denominator arc is [EZ].
+P0396	slip	[LD] [ZG]	to [LD], that is, of the sine of arc [ZG]	The words اعنى نسبة جيب قوس have dropped out between the labels.
+P0396	formula	نسبة جيب قوس [BA] الى جيب قوس [AD] مؤلفة من نسبة جيب قوس [BE] الى جيب [EZ] ومن نسبة جيب قوس [ZG] الى جيب قوس [GD]	\frac{\sin BA}{\sin AD}=\frac{\sin BE}{\sin EZ}\cdot\frac{\sin ZG}{\sin GD}	Ptolemy’s composition, a form of spherical Menelaus.
+P0398	slip	[GDSZ]	the cutting figure [GDSZ]	The intended figure is [GDSB]; [G], [D], and [Z] lie on one pillar.
+P0398	slip	نسبة [LG] جيب قوس [ZG]	of [LG], the sine of arc [ZG]	[LG] is stray; the numerator is simply جيب قوس [ZG].
+P0399	slip	نقطتى [Z] [N]	the two equally distant points [Z] and [N]	The second point is [D], as the proof about the chord [DZ] shows.
+P0399	slip	نقط [D] [Z] [L] فى سطحى المثلث والدائرة المعطلين	the three points [D], [Z], and [L] lie in the planes of both the idle triangle and the idle circle	The second plane here is that of circle [DZG], not that of the idle circle [AEG].
+P0399	slip	الموازى ل[TD]	which is parallel to [TD]	The line just drawn parallel to [HG] is [TN].
+P0399	term	نسبة المثل	the ratio of equality	A ratio of equal magnitudes, whose size is one.
+P0403	slip	وقطاع [OEDZ]	the cutting figure chosen for the proof is [OEDZ]	Read قطاع [OEDZ] without the intrusive و.
+P0403	slip	[ABGL]	the given cutting figure [ABGL]	The given figure is [ABGZ].
+P0403	slip	وتر [BL]	the chord [BL]	Both occurrences refer to the chord [BZ].
+P0403	slip	جيب [LG]	the sine of [LG]	The arc corresponding to [ZK] is [ZG].
+P0403	slip	جيب قوس [ELA]	the sine of arc [ELA]	[EZ] is meant: its sine equals that of [EB] in this case.
+P0403	slip	[OEDL]	[OEDL]	The cutting figure named above is [OEDZ].
+P0403	slip	الى [EL]	to that of [EL]	The denominator arc is [EZ].
+P0403	slip	جيب قوس [LG]	the sine of arc [LG]	The numerator arc is [ZG].
+P0403	slip	[SZ] تمام [LD]	[SZ] of [LD]	The complement of [SZ] to a half circle is [ZE].
+P0406	slip	نصفى قطرى [HS] [GN]	the two radii [HS] and [GN]	The second radius is [HN].
+P0406	slip	قطاع [NO] [BZ]	the cutting figure [NO] [BZ]	The split label refers to the cutting figure [NOZB] named above.
+P0406	slip	قطاع [SAD]	the cutting figure [SAD]	The full label is [SZAD].
+P0406	slip	[SZ] تمام [ZK]	[SZ] of [ZK]	The complement of [SZ] to a half circle is [ZE].
+P0406	slip	جيب قوس [BE] الى جيب قوس [BZ]	the sine of arc [BE] to that of arc [BZ]	The denominator in the conclusion is [EZ].
+P0409	slip	قطاع [GD] [SB]	[GD] [SB]	The single label [GDSB] has been split in two.
+P0409	slip	فيكون لتشابه مثلثى [DZB] [BTK] يكون	By the similarity of triangles [DZB] and [BTK]	The second يكون is redundant.
+P0409	slip	جيب قوس [SL]	the sine of arc [SL]	The arc is [SZ].
+P0412	slip	الزوايا الاولى	the first angle	Read الزاوية الاولى, singular.
+P0412	slip	وترى [BD] [BZ]	the chords [BD] and [BZ]	The second chord here is [DZ], which the radius [HN] meets at [K].
+P0412	slip	جيب قوس [S]	the sine of arc [S]	The arc is [BS].
+P0412	slip	ولكون نسبة [BS]	Since [BS]	Read ولكون [BS]; نسبة is intrusive.
+P0415	slip	جيب قوس [DG] الى جيب قوس [GD]	the sine of arc [DG] to that of arc [GD]	The denominator corresponding to [KZ] is [GZ].
+P0415	slip	وفيه وفى الثانى جميعا	in both the first figure and the second	Read فيه وفى الثانى جميعا, without the initial و.
+P0418	slip	نقطة الركن المعطل	the points on the idle pillar	Read نقط الركن المعطل; the radii go to different points.
+P0418	slip	[BD] ل[HE]	[BD] to [HE]	The chord paired with [HE] is [BZ].
+P0420	doubt	الاول	—the first—	I read this as الاولى, qualifying الدعوى across the page break.
+P0420	slip	حتى يكون كل ضرب منهما برهانين	so that each mood has two proofs	Read حتى يكون لكل ضرب منهما برهانان.
+P0420	doubt	[AGHE]	the cutting figure [AGHE]	[A], [G], and [E] lie on one pillar. [AGHZ] is a possible reading for the four corners.
+P0420	slip	نسبة قوس [HD] الى جيب قوس [DA]	the ratio of arc [HD] to the sine of arc [DA]	Composition requires نسبة جيب قوس [HD], the ratio with the sine of arc [HD] as its first term.
+P0420	slip	ومن نصف الدور	to a half circle	Read من نصف الدور, qualifying تمام without the extra و.
+P0420	formula	نسبة جيب قوس [BD] الى جيب قوس [DA] مؤلفة من نسبة جيب قوس [BZ] الى جيب قوس [ZE] ومن نسبة جيب قوس [EG] الى جيب قوس [GA]	\frac{\sin BD}{\sin DA}=\frac{\sin BZ}{\sin ZE}\cdot\frac{\sin EG}{\sin GA}	Ptolemy’s separation, a form of spherical Menelaus.
+P0424	slip	ضروب الدعاوى الاولى	the moods of the first claim	Read ضروب الدعوى الاولى; there is one first claim.
+P0424	formula	تأليف نسبة جيب قوس [BD] الى جيب قوس [BZ] من نسبة جيب قوس [DB] الى جيب قوس [GA] ومن نسبة جيب قوس [GE] الى جيب قوس [EZ]	\frac{\sin BD}{\sin BZ}=\frac{\sin DB}{\sin GA}\cdot\frac{\sin GE}{\sin EZ}	Second claim in order, as printed.
+P0424	slip	جيب قوس [DB] الى جيب قوس [GA]	the sine of arc [DB] to that of arc [GA]	The numerator should be [DA], the arc paired with [GA] at [A].
+P0424	formula	تأليف نسبة جيب قوس [DA] الى جيب قوس [EG] من نسبة جيب قوس [DA] الى جيب قوس [EZ] ومن نسبة جيب قوس [BZ] الى جيب قوس [GA]	\frac{\sin DA}{\sin EG}=\frac{\sin DA}{\sin EZ}\cdot\frac{\sin BZ}{\sin GA}	Third claim in order, as printed.
+P0424	slip	جيب قوس [DA] الى جيب قوس [EG]	the sine of arc [DA] to that of arc [EG]	The numerator should be [BD]; the two factors on the right then give this ratio by separation.
+P0427	slip	بعضها يتوسط البعض الاخر	some of the arcs … by means of the others	Read بعضها بتوسط البعض الاخر.
+P0427	slip	فلنحاشيهم	to spare themselves	Read فلتحاشيهم; it is the moderns who avoid the trouble.
+P0427	slip	الكافة	the labor	Read الكلفة.
+P0432	formula	ومقداره من الاجزآء الثلثمائة والستين التى تكون اجزآء جميع المنطقة هو مقدار كل واحد من الزاويتين المتقابلتين	\angle A_{BE}=\angle G_{BE}=BE,\quad \angle A_{ED}=\angle G_{ED}=ED,\quad \angle A_{DZ}=\angle G_{DZ}=DZ,\quad \angle A_{ZB}=\angle G_{ZB}=ZB	The belt arc measures the corresponding angle at each pole.
+P0432	formula	وعند نقطتى [BE] غاية تباعد بين قوسى [ABG] [AEG]	BE=\max_{\substack{P\in ABG,\ Q\in AEG\\ AP=AQ}}PQ	The sides are farthest apart at corresponding points on the belt.
+P0432	formula	كان كل قسم من الاقسام الاربعة التى للمنطقة ربع الدور	ABGD\perp AEGZ\ \Longrightarrow\ BE=ED=DZ=ZB=90^\circ	The belt at a perpendicular intersection.
+P0432	slip	الحادة والمنفرجة للمنفرجة	the acute to the acute and the obtuse to the obtuse	للحادة has dropped out after الحادة.
+P0432	slip	[DZA]	[DZA]	The angle at [A] is [DAZ].
+P0432	slip	لدآئرة [AEGD]	circle [AEGD]	The second great circle is [AEGZ].
+P0432	slip	نصف الدور منهما متساويتان	is a half circle, so the two are equal	Read فهما for منهما.
+P0432	formula	اربعة حادات متساويات واربعة منفرجات متساويات وان كل حادة ومنفرجة معاً متساويتان لقائمتين	\angle A_{BE}=\angle A_{DZ},\quad \angle A_{ED}=\angle A_{ZB},\quad \angle A_{BE}+\angle A_{ED}=180^\circ	Vertical angles are equal; adjacent angles are supplementary.
+P0436	formula	المثلثات الاربعة الواقعة فى نصف من السطح شبيهة ومساوية للاربعة التى تقع فى النصف الاخر	\triangle AGZ\cong\triangle EDB	Antipodal triangles are congruent, with the vertices in corresponding order.
+P0436	slip	صلع [DB]	side [DB]	Read ضلع [DB].
+P0436	slip	المقابلة ل[ZAB]	the opposite angle [ZAB]	The vertical angle opposite [ZAG] is [DAB].
+P0436	formula	موافق كل اثنين منها فى زاوية وضلع وتكون كل واحدة من الضلعين والزاويتين الباقية تماما لنظيره	AB=EZ,\quad \angle G_{ABG}=\angle G_{GEZ},\quad BG+GZ=AG+GE=180^\circ,\quad \angle A+\angle E=\angle B+\angle Z=180^\circ	Two triangles in one hemisphere agree in one side and one angle; the other pairs are supplementary.
+P0436	slip	[T]	[T]	The letter-number ط is the list marker (9), not a point label.
+P0436	slip	اثنين من كل نوع منهما	two triangles of each kind	In one hemisphere there are three triangles of the ninth side-kind and one of the tenth.
+P0436	slip	[G]	[G]	The letter-number ج is the list marker (3).
+P0436	slip	[D]	[D]	The letter-number د is the list marker (4).
+P0436	slip	[B]	[B]	The letter-number ب is the list marker (2).
+P0440	slip	يقدر ضلع المربع	is the length of the side of the square	Read بقدر ضلع المربع: the distance equals the side of the square.
+P0440	slip	كانت الزاوية المتقابلة لها قوائم	the angles opposite them are right	Read الزوايا المتقابلة, in agreement with the plural قوائم.
+P0444	formula	كل زاوية قائمة او حادة كان ضلعاها اصغر من الربع فوترها ايضا اصغر من الربع	B\le 90^\circ,\quad AB<90^\circ,\quad BG<90^\circ\quad\Longrightarrow\quad AG<90^\circ	Lemma on the side opposite a right or acute angle.
+P0445	slip	الى ان يصير عند نقطتى [D] [E]	until they reach points [D] and [E]	The construction requires الى ان يصيرا ربعين عند نقطتى [D] [E]: both extended arcs must be quarters.
+P0445	slip	كان [GE] اصغر من الربع	[GE] is smaller than a quarter	Read [GH], the arc from G to the point where the extension leaves the triangle.
+P0453	slip	واقنا	we erected	Read واقمنا.
+P0453	slip	زاويا	angles	Read زوايا; this transposition recurs in the print.
+P0456	term	اوجه	forms	The possible patterns of angles or sides within a kind.
+P0461	slip	من الاضلاع مثلث	of the sides of triangle	Read من اضلاع مثلث.
+P0461	slip	مثلت	triangle	Read مثلث, here and in P0487.
+P0471	formula	وهذا المثلث يكون ثمن سطح الكرة سوآء	A=B=G=90^\circ\quad\Longrightarrow\quad \frac{\operatorname{Area}(ABG)}{\operatorname{Area}(\text{sphere})}=\frac{1}{8}	Area of the spherical octant.
+P0474	slip	يكون ضلع منه اصغر من الربع	has a side smaller than a quarter	The proof establishes كل ضلع منه: every side is smaller than a quarter.
+P0484	slip	وضلعان منه اصغر	or if two of its sides were smaller	Read او ضلعان منه اصغر, introducing the next alternative.
+P0484	doubt	والثالث كيف كان خارجا	whatever the third turns out to be	The force of خارجا is uncertain; the preceding statement leaves the third side unrestricted.
+P0487	slip	وان كان [BG] اعظم من الربع كان على الوجه الثالث	If [BG] is greater than a quarter, they fit the third form.	This conclusion also requires both [BD] and [GD] to be greater than a quarter; otherwise the fourth or fifth form applies.
+P0491	formula	واحكام الاقطاب اجمالا	B=G=90^\circ\Rightarrow\operatorname{pole}(BG)=A;\quad B=90^\circ,\ G\ne90^\circ\Rightarrow\operatorname{pole}(BG)\in\operatorname{gc}(AB),\ \bigl(\operatorname{pole}(BG)\in AB\iff AB>90^\circ\bigr);\quad \min(B,G)>90^\circ\Rightarrow\operatorname{pole}(BG)\in\operatorname{int}(\triangle ABG);\quad \min(B,G)<90^\circ\Rightarrow\operatorname{pole}(BG)\notin\triangle ABG	Position of a side’s pole from its endpoint angles; \(\operatorname{gc}(AB)\) is the great circle through A and B.
+P0496	slip	وزواية	and an angle	Read وزاوية.
+P0496	formula	ويبقى ضلع وزواية مقدارهما شئ واحد	B=G=90^\circ\quad\Longrightarrow\quad BG=A	The remaining side and angle have the same angular measure.
+P0497	slip	وتاليه	and the third	Read والثالثة: the angle remaining after the two acute angles.
+P0499	formula	واذا عرفت مقادير ثلثة من هذه الستة أىّ ثلثة كانت عرفت الباقية	X=(AB,AG,BG,A,B,G),\qquad I\subseteq\{1,\ldots,6\},\quad |I|=3:\qquad (X_i)_{i\in I}\ \text{determines}\ X	The stated rule for solving a triangle from three data.
+P0499	slip	أىّ ثلثة كانت	whichever three they are	The claim needs qualification: two sides and an angle not between them can give two different spherical triangles.
+P0499	term	المقادير الاربعة المتناسبة	four proportional magnitudes	Four magnitudes in two equal ratios; the familiar procedure finds the fourth from the other three.
+P0499	slip	المثلث القائم الزوايا تكون الزوايا القائمة	a triangle with right angles, the right angles	Read القائم الزاوية and الزاوية القائمة: here there is one right angle, already known.
+P0502	formula	ان نسب جيوب اضلاع المثلثات الحادثة من تقاطع القسى العظام فى سطح الكرة كنسب جيوب الزوايا الموترة بها	\frac{\sin AB}{\sin G}=\frac{\sin AG}{\sin B}=\frac{\sin BG}{\sin A}	The spherical sine theorem, using the triangle named in P0544.
+P0502	slip	بعض تلك الطريق	some of these methods	Read بعض تلك الطرق.
+P0502	slip	الأمير أبى نصر على بن عراق	the emir Abū Naṣr ʿAlī ibn ʿIrāq	His name is usually given as Abū Naṣr Manṣūr ibn ʿAlī ibn ʿIrāq.
+P0504	formula	كان ذلك الخط ايضا عمودا على الفصل المشترك	\bigl(\operatorname{plane}(ABG)\not\perp\operatorname{plane}(ABD),\ GD\perp\operatorname{plane}(ABD),\ E\in AB,\ GE\perp AB\bigr)\Longrightarrow DE\perp AB	Projection lemma for two intersecting planes.
+P0505	slip	ومربع [GE] مساو لمربعى [GE] [DE]	The square on [GE] equals the sum of the squares on [GE] and [DE].	The second [GE] should be [GD], the other leg of the right triangle.
+P0505	slip	لمربعات [GD] [DE] [DZ]	to the sum of the squares on [GD], [DE], and [DZ]	Read [EZ] for the last [DZ].
+P0509	formula	نسبة جيب ضلع [AG] وتر القائمة الى جيب [GB] وتر زاوية [A] كنسبة الجيب الاعظم اعنى نصف القطر وهو جيب القائمة الى جيب زاوية [A]	B=90^\circ\ \Longrightarrow\ \frac{\sin AG}{\sin GB}=\frac{\sin B}{\sin A}	The sine theorem for a right spherical triangle.
+P0510	slip	من نقطتى [G] [E] عمودى [ET] [GK]	From points [G] and [E] draw the perpendiculars [ET] and [GK]	The points should be [E] [G], in that order.
+P0510	slip	لخط	by the line	Read بخط.
+P0510	slip	جيب [EZ]	the sine of [EZ]	Read [ED], the arc that measures angle [A].
+P0510	slip	لجيب يقوم	to meet	Read بحيث تقوم: it is the arc that meets the circle at right angles.
+P0510	formula	كانت نسبة جيب قوس [LM] الى جيب قوس [LA] كنسبة جيب قوس [BG] الى جيب قوس [GA]	\frac{\sin LM}{\sin LA}=\frac{\sin BG}{\sin GA}	The ratio of the sine of a declination to the sine of its arc is constant along the inclined great circle.
+P0510	formula	وان لم ينطبق مثلث [ABG] على مثلث [AED] وتساوت زاوية [A] فيهما وكانت زاويتا [B] [D] قائمتين كان الحكم ثابتا	\frac{\sin BG}{\sin GA}=\frac{\sin DE}{\sin EA}	The ratio is the same for separate right triangles with an equal angle at [A].
+P0517	slip	فى سطح دائرة [A]	in the plane of circle [A]	Read [AE], the great circle through [A] and [E].
+P0523	term	متشابهتين	similar	Similar arcs occupy the same fraction of their respective circles.
+P0523	formula	نسب جيوب القسى المتشابهة من الدوائر المختلفة الى انصاف اقطارها متساوية	\frac{ET}{EL}=\frac{GK}{GH}=\sin EM=\sin GN	Sines of similar arcs, taken as lengths, scale with their circles’ radii.
+P0526	slip	دائرتى [HD] [HB]	circles [HD] and [HB]	Read [GB] for [HB], the great circle through [G] perpendicular to the base circle.
+P0526	slip	فهما يتلاقيان	they meet	The name of the intersection, [T], is missing.
+P0526	slip	وخطا [HG] [TK] الكائنين فى سطح [EG] على [K]	The two lines [HG] and [TK], lying in the plane of [EG], at [K]	A duplicated passage interrupts the sentence. After the first [HG] [TK], resume at الكائنين فى سطح واحد لا يتلاقيان.
+P0530	slip	ميل	such as	Read مثل: declinations and ascensions are examples of the problems.
+P0530	term	المطالع	ascensions	Arcs of the equator that rise with corresponding arcs of the ecliptic.
+P0530	term	الكرة المستقيمة	the right sphere	The celestial sphere as seen from the equator, where the celestial equator meets the horizon at right angles.
+P0530	slip	قطعنا	cut	Read قطعتا, referring to the two circles.
+P0532	slip	فاذن [GS] [TZ] متوازيان	Therefore [GS] and [TZ] are parallel.	The intended conclusion is that [GS] and [HN] are parallel.
+P0532	slip	[NE]	[NE]	Read [LE], the perpendicular drawn from [E].
+P0532	slip	الى ضلع [AG]	to side [AG]	The last term should be the sine of side [AG].
+P0534	slip	قائم الزاويا	with right angles	Read قائم الزوايا in both occurrences.
+P0534	slip	[HNE]	[HNE]	Read [HNZ], as in the preceding proof.
+P0537	slip	نعيد مثلث [ABH]	Take triangle [ABH] again	Read [ABG]; [H] is the new point.
+P0537	slip	عمودى [HM] [HT]	the perpendiculars [HM] and [HT]	Read [GM] for [HM].
+P0537	slip	بين دائرة بين سطح دائرة	the line the plane of circle	Delete the duplicated بين دائرة; read بين سطح دائرة.
+P0537	slip	سطح دائرة [ZE]	the plane of circle [ZE]	Read [DE]; this is the plane that contains [DZ] and [LM].
+P0541	slip	نفس [GB]	[GB] itself	The result is the sine of arc [GB], not the arc itself.
+P0545	slip	ولتكن دائرة [BG] على [D] على قوائم	and let it meet circle [BG] at [D] at right angles	A word such as قاطعة is missing after ولتكن.
+P0545	slip	وان كانت احديهما منفرجة وقعت خارج المثلث	If one of them is obtuse, it lies outside the triangle	These two configurations do not cover the case of two obtuse base angles.
+P0545	slip	جيب قوس [AGB]	the sine of arc [AGB]	Read [AG], the side of triangle [AGD] that subtends the right angle.
+P0550	slip	حادّ الزاويا	with all its angles acute	Read حادّ الزوايا.
+P0550	slip	ونخرج [BG]	Extend [BG]	The extensions of [BA] and [GA], on which [BD] and [GE] are taken, are not mentioned.
+P0550	formula	وتمام قدر [B] المنفرجة من نصف الدور ان كانت منفرجة وعلى التقديرين يكون جيباهما جيبى زاويتى [G] [B]	\sin TE=\sin G,\qquad \sin KD=\sin B=\sin(180^\circ-B)	An angle and its complement to the half circle have the same sine.
+P0550	slip	كل واحد منهما	Each	Read كل واحد منها: five radii have just been named, not two.
+P0550	slip	لقطر [EL]	to the diameter line [EL]	Read [EZ], the line parallel to [AL].
+P0550	slip	عمود [AN] فى سطح دائرة [TBG]	the perpendicular [AN], in the plane of circle [TBG]	Read على سطح: [AN] is perpendicular to the plane, not in it.
+P0550	slip	ضلغى	the sides	Read ضلعى.
+P0554	formula	فنسبة جيب تمام ضلع [BG] الى جيب تمام ضلع [AG]	\frac{\cos BG}{\cos AG}=\frac{\sin B}{\cos AB}	First branch: the three sides of a spherical right triangle.
+P0555	slip	[ZB] الجيب الاعظم	[ZB] is the greatest sine	Read جيب [ZB]: the sine of the quarter, not the quarter itself, is the radius.
+P0557	term	المطالع	ascensions	Equatorial arcs that rise with corresponding arcs on another celestial circle.
+P0557	slip	قائم الزاويا	right-angled	Read قائم الزوايا.
+P0557	slip	زاوية [L]	angle [L]	Read [N], the right angle of triangle [SNZ].
+P0559	formula	فنسبة جيب تمام زاوية [A] الى جيب تمام ضلع [BG]	\frac{\cos A}{\cos BG}=\frac{\sin G}{\sin B}	Second branch: the two non-right angles and a side.
+P0560	slip	الى زاوية [E] القائمة	to the right angle [E]	Read الى جيب زاوية [E] القائمة: the denominator is the sine of the right angle.
+P0562	formula	تمام ميل تمام وترها	\delta_G(90^\circ-BG)=90^\circ-A	Declination with maximum G; the same relation read in either direction.
+P0563	doubt	وهذا المغنى	This version of the figure that suffices	Possibly وهذا المعنى, “This observation”; the reference is to the restatement in terms of declination.
+P0564	slip	الى وتر الزاوية القائمة	to the side that subtends the right angle	Read الى جيب وتر الزاوية القائمة, as in the statement with letters that follows.
+P0564	formula	نسبة جيب تمام زاوية [A] الى جيب تمام قوس [BG]	\frac{\cos A}{\cos BG}=\frac{\sin BA}{\sin AG}	Branch using the two subtending sides instead of the sines of the angles.
+P0565	term	قانون الهيئة	the rule of astronomy	Here الهيئة is mathematical astronomy, the study of the configuration of the heavens.
+P0565	term	الكيا	Kiyā	An Iranian honorific, roughly “lord.”
+P0566	doubt	واما انا فاذكر ههنا	As for me, I set out here	Read as Abū Naṣr’s words resuming after al-Ṭūsī’s aside; the print does not mark them as a quotation.
+P0569	formula	كنسبة ظل الضلع الآخر من ضلعى القائمة الى ظل الزاوية الموترة به	\frac{\sin AB}{\sin B}=\frac{\tan BG}{\tan A}	The shadow figure, with the letters of its explicit statement below.
+P0570	slip	ونخرح قطرين	Draw the two diameters	Read ونخرج قطرين.
+P0570	slip	وهما ظل قوس [AB] وجيبه	these are the shadow and sine of arc [AB]	Read ظل تمام قوس [AB] وجيبه: the two lines belong to arc [TB], the complement of [AB].
+P0570	term	قوس الارتفاع	arc of altitude	The arc measuring elevation above the horizon.
+P0570	doubt	القطر	the diameter	The stated shadow scales normally specify the radius that serves as the gnomon.
+P0570	formula	فالظل الاول لكل قوس هو الظل الثانى لتمامها وبالعكس	\tan AB=\cot TB,\quad \cot AB=\tan TB	First and second shadows interchange on taking complements.
+P0570	formula	ونسبة الظل الى نصف القطر كنسبة جيب القوس الى جيب تمامها	\frac{AZ}{AE}=\tan AB=\frac{\sin AB}{\cos AB}	Shadow divided by radius.
+P0570	formula	ونسبة الظل الى قطر الظل كنسبة الجيب الى نصف القطر	\frac{AZ}{ZE}=\frac{BH}{AE}=\sin AB	Shadow divided by its hypotenuse.
+P0570	slip	لتوازى [AE] [ET]	[AE] and [ET] are parallel	Read [AZ] and [ET]; [AE] and [ET] are perpendicular.
+P0570	term	فى النسبة وسطا	a mean proportional	The middle term in a continued proportion, or geometric mean.
+P0570	formula	فيكون نصف القطر فى النسبة وسطا بين ظل القوس وظل تمامها	\frac{ZA}{AE}=\frac{AE}{TK},\quad \tan AB\cdot\tan TB=1	The shadows of complementary arcs are reciprocal at unit radius.
+P0570	formula	كنسبة ظلى تماميهما على التكافى	\frac{\tan x}{\tan y}=\frac{\tan(90^\circ-y)}{\tan(90^\circ-x)}	Taking complements reverses the shadow ratio.
+P0570	formula	نسبة ظل كل قوس الى ظل تمام قوس آخر	\frac{\tan x}{\tan(90^\circ-y)}=\frac{\tan y}{\tan(90^\circ-x)}	Cross-ratio of shadows and shadows of complements.
+P0570	slip	المضروب منه	the multiplier	Read المضروب فيه, as in the proof: it is the multiplier that is reciprocal to the divisor.
+P0570	formula	كان الحاصل من الضرب والخارج من القسمة عددا واحدا	uv=1\ \Longrightarrow\ nu=\frac{n}{v}	Multiplying and dividing by reciprocal factors give the same result.
+P0570	slip	الخارجه من القسمة	the quotient	Read الخارج من القسمة.
+P0570	formula	كان الحاصل من ضرب كل عدد فرض فى ظل قوس هو الخارج من قسمته على ظل تمام ذلك القوس	n\tan x=\frac{n}{\tan(90^\circ-x)}	At unit radius, multiplication by a shadow is division by the complementary shadow.
+P0570	formula	كان الواحد ايضا وسطا بين حاصل الضرب والخارج من القسمة	uv=1\ \Longrightarrow\ (un)\left(\frac{v}{n}\right)=1	Multiplying one reciprocal and dividing the other by the same number preserves reciprocity.
+P0570	formula	كان الحاصل من الضرب والخارج من القسمة ظلين بتوسط نصف القطر بينهما	p=n\tan x,\quad q=\frac{\tan(90^\circ-x)}{n}\ \Longrightarrow\ pq=1,\quad \arctan p+\arctan q=90^\circ	Scaling complementary shadows in opposite directions gives complementary arcs.
+P0570	formula	وضرب [A] فى [G] فحصل [E] و [B] فى [D] فحصل [Z]	A\cdot B=G\cdot D=1,\quad E=A\cdot G,\quad Z=B\cdot D\ \Longrightarrow\ E\cdot Z=1	Pairwise products of reciprocals.
+P0570	slip	فنسبة [Z] الى [A]	So [Z] is to [A]	Read [E] for the first [Z]; the preceding proportions give E to A as B to Z.
+P0570	formula	ان قسم [A] على [G] فحصل [E] وقسم [B] على [D] فحصل [Z]	A\cdot B=G\cdot D=1,\quad E=\frac{A}{G},\quad Z=\frac{B}{D}\ \Longrightarrow\ E\cdot Z=1	Pairwise quotients of reciprocals.
+P0570	slip	لسطح [E] فى [Z]	is equal to the rectangle of [E] and [Z]	Read مساو لسطح: the word expressing equality has dropped out.
+P0570	formula	كان الحاصلان من الضربين ظلى قوسين احديهما تمام الاخرى	p=\tan x\cdot\tan y,\quad q=\tan(90^\circ-x)\cdot\tan(90^\circ-y)\ \Longrightarrow\ \arctan p+\arctan q=90^\circ	Products of shadows and of their complementary shadows.
+P0570	formula	كان الخارجان من القسمة ظلى قوسين احديهما تمام الاخرى	p=\frac{\tan x}{\tan y},\quad q=\frac{\tan(90^\circ-x)}{\tan(90^\circ-y)}\ \Longrightarrow\ \arctan p+\arctan q=90^\circ	Quotients of shadows and of their complementary shadows.
+P0570	slip	عدد ان	two numbers	Read عددان, one word.
+P0570	slip	فحصل [H]	to get [H]	Read [G], as in the proof and the second table.
+P0570	formula	كان الواحد وسطا فى النسبة بين [G] و [D]	G=\frac{A}{B},\quad D=\frac{B}{A}\ \Longrightarrow\ G\cdot D=1	Quotients taken in reverse order are reciprocal.
+P0570	formula	كان الحاصل من قسمة العدد الثانى على العدد الاول ظل تمام ذلك القوس	\frac{A}{B}=\tan x\ \Longrightarrow\ \frac{B}{A}=\tan(90^\circ-x)	Reversing the quotient gives the shadow of the complement.
+P0575	slip	وبين موقع العمود من الفصل المشترك لخط مستقيم	Join the feet of the perpendiculars by a straight line	The clause giving the second perpendicular and joining the two feet is defective; the construction supplies it.
+P0575	formula	كان الخط الواصل عمودا على الفصل المشترك	AB=\Pi_1\cap\Pi_2,\quad \Pi_1\not\perp\Pi_2,\quad G\in\Pi_1,\quad D\in\Pi_2,\quad E\in AB,\quad GD\perp\Pi_1,\quad GE\perp AB\ \Longrightarrow\ DE\perp AB	Three-perpendiculars lemma.
+P0577	slip	مربعات [GD] [DE] [EZ]	the squares on [GD], [DE], and [EZ]	Read [GE] for [DE] in this list.
+P0578	slip	زاويتا [DGH]	both angles [DGH]	The two angles meant are [DGH] and [DGZ].
+P0582	slip	عمودى [BT] [BK]	perpendiculars [BT] and [BK]	Read [DK] for [BK]; the second perpendicular starts at D.
+P0582	slip	ونخرح من [B]	From [B] draw	Read ونخرج من [B].
+P0582	slip	قطر [ZD]	the diameter [ZD]	Read نصف قطر [ZD]; Z is the center, so this is a radius.
+P0582	slip	وتوازى [ZK] [ZT]	[ZK] and [ZT] are parallel	Read [DK] and [BT], the perpendiculars to the plane of [ABD].
+P0582	slip	نسبة جيب [AL] جيب [AD]	the sine of [AL] is likewise to the sine of [AD]	Read نسبة جيب [AL] الى جيب [AD]; الى has dropped out.
+P0582	formula	فنسبة جيب [AB] الى جيب [AL] كنسبة ظل [BG] الى ظل [LM]	\frac{\sin AB}{\sin AL}=\frac{\tan BG}{\tan LM}	Sines of arcs and shadows of their latitudes at a common acute angle.
+P0582	formula	وبالابدال نسبة جيب كل قوس الى ظل عرضها	\frac{\sin AB}{\tan BG}=\frac{\sin AD}{\tan A}	Constant sine-to-shadow ratio, using the quarter AD.
+P0582	formula	وفى كل مثلثين قائمى الزاوية بتساوى حادتين منهما	\frac{\sin AB}{\sin AD}=\frac{\tan BG}{\tan DE}\qquad(B=D=90^\circ,\ A\text{ equal in both triangles})	The same proportion without superposition.
+P0587	slip	الجيب	draw radii [ZG], [ZB], [ZA], [ZD], and [ZE]	Stray word after the list of radii.
+P0587	slip	فلكون [BH] [TZ]	Since [BH] and [TZ]	Read [HZ] for [BH]; H and T lie in the plane through Z, whereas BH lies in the other plane.
+P0590	slip	دائرة [BE]	circle [BE]	Read [AE], the plane containing T and K in this construction.
+P0590	slip	ظل قوس [DZ]	the shadow of arc [DZ]	Read [DE]; Z is the center, not an endpoint of the arc.
+P0593	slip	نصفى قطرى [ZE] [ZG] ونخرجهما الى ان تلاقيا العمودين على نقطتى [H] [T]	Draw radii [ZE] and [ZG] and extend them to meet the perpendiculars at points [H] and [T]	The radius labels are in reverse order: [ZG] meets [BH] at H, and [ZE] meets [DT] at T.
+P0596	slip	ونخرح [ZG] [ZE]	Extend [ZG] and [ZE]	Read ونخرج [ZG] [ZE].
+P0596	slip	الموازى ل[ZK]	which is parallel to [ZK]	Read [KD] for [ZK]; BT is parallel to KD.
+P0596	slip	قائم الزاويا	right-angled	Read قائم الزوايا.
+P0601	formula	يكون ظل قوس [BG] مساويا لضرب جيب قوس [BA] فى ظل قوس [DE]	\tan BG=\sin BA\cdot\tan DE	Unit-radius multiplication rule for the shadow figure.
+P0603	slip	ان الحكم المبين لهذا الشكل نوعاً	the rule established for this figure has a special tie	Read ان للحكم المبين لهذا الشكل نوعاً; the possessive ل is missing.
+P0603	slip	ولتمر ب[A] قوسا [A] [D]	Through [A] draw the arc from [A] to [D]	Read قوس, the singular subject of تمر.
+P0603	formula	نسبة ظل زاوية [B] الى ظل زاوية [G] كنسبة جيب قوس [GD] الى جيب قوس [BD]	\frac{|\tan B|}{\tan G}=\frac{\sin GD}{\sin BD}	Altitude rule; for obtuse B the shadow is taken on its supplement.
+P0603	formula	وبالابدال نسبة ظل زاوية [BAD] الى ظل زاوية [GAD] كنسبة ظل [BD] الى ظل [GD]	\left|\frac{\tan\angle BAD}{\tan\angle GAD}\right|=\left|\frac{\tan BD}{\tan GD}\right|	Ratio of shadows at the divided vertex.
+P0607	slip	الظل وتر القائمة	is to the shadow of the side subtending the right angle	Read الى ظل وتر القائمة; the ratio marker is garbled.
+P0607	slip	المفروصة	chosen	Read المفروضة.
+P0607	slip	زأوية	angle	Read زاوية.
+P0607	formula	فنسبة جيب تمام زاوية [A] الى الجيب الاعظم	\frac{\cos A}{\sin B}=\frac{\tan(90^\circ-AG)}{\tan(90^\circ-AB)}=\frac{\tan AB}{\tan AG}	First branch of the shadow figure.
+P0613	formula	نسبة جيب تمام [AG] وهو وتر زاوية [B] الى الجيب الاعظم	\frac{\cos AG}{\sin B}=\frac{\tan(90^\circ-A)}{\tan G}=\frac{\tan(90^\circ-G)}{\tan A}	Second branch of the shadow figure.
+P0614	slip	كنسبة ظل زاوية [A] الى ظل زاوية [G]	as the shadow of angle [A] is to the shadow of angle [G]	Read ظل تمام زاوية [A], the shadow of the complement, as in the statement.
+P0616	formula	نسبة ظل تمام زاوية [A] الى ظل [AB] كنسبة جيب تمام [AG] الى جيب [BG]	\frac{\tan(90^\circ-A)}{\tan AB}=\frac{\cos AG}{\sin BG}	Shadow and sine ratios in two right triangles.
+P0618	slip	قائم الزاويا	right triangle	Read قائم الزاوية.
+P0618	formula	تمام عرض تمام وتر الزاوية القائمة	A=90^\circ-\operatorname{lat}_G(90^\circ-AG),\quad AG=90^\circ-\operatorname{lat}_G^{-1}(90^\circ-A),\quad \tan\operatorname{lat}_G(x)=\sin x\,\tan G	The latitude rule and its converse, on the chosen arc.
+P0618	slip	وهى عرض قوس [ZE]	which is the latitude of arc [ZE]	The relation is reversed: [GE] is the arc whose latitude is [ZE].
+P0621	formula	ظل ثمن الدور يساوى نصف القطر	\tan45^\circ=1,\qquad \tan x>1\quad(45^\circ<x<90^\circ)	The eighth-circle threshold, at unit radius.
+P0621	formula	صارت مقادير ما بين سطورها من الاظلال بعد الثمن متزايدة تزايدا فاحشا	\tan(x+2h)-\tan(x+h)>\tan(x+h)-\tan x\quad(h>0,\ 45^\circ<x<x+2h<90^\circ)	Successive shadow differences grow on an equally spaced table.
+P0621	term	تعديل ما بين السطرين	interpolating between the two rows	Estimating a value from adjacent table entries.
+P0621	slip	من جهتيها	and these allow	Read من جهتها; the properties are the means of substitution.
+P0622	slip	اما من ضرب ظل فى ظل	it can only be obtained by multiplying a shadow by a shadow	The alternative او من قسمة ظل على ظل is missing; it is the second form below.
+P0622	slip	او من قسمة ظل على جيب او من قسمة ظل على جيب	dividing a shadow by a sine, dividing a shadow by a sine	The same operation is printed twice.
+P0623	slip	اما ان يكون الظلان كلاهما اصغر من نصف القطر او يكون احدهما اعظم والآخر اصغر	either both shadows are smaller than the radius, or one is greater and the other smaller	The limiting case of a shadow equal to the radius is left out; its value is already known.
+P0623	doubt	اما الاول فالكلام فيه ههنا	The first case is the one we are dealing with here.	The first case already uses only small shadows; فلا كلام فيه ههنا, “there is nothing to discuss here,” may be intended.
+P0623	formula	قسمنا الظل الذى هو اصغر من نصف القطر على ظل تمام القوس التى ظلها اعظم من نصف القطر	\sin z=\tan x\,\tan y=\frac{\tan x}{\tan(90^\circ-y)}\quad(\tan x<1<\tan y)	Product giving a sine, with one large shadow.
+P0623	formula	ضربنا ظل تمام المضروب فى ظل تمام المضروب فيه	\tan z=\tan x\,\tan y\ \Longrightarrow\ \tan(90^\circ-z)=\tan(90^\circ-x)\tan(90^\circ-y)	A product of two large shadows by their complements.
+P0624	slip	الخارج من القسمة يجب ان يكون اصغر من الواحد	the quotient must be smaller than one	A sine can equal one at a quarter circle.
+P0624	formula	قسمنا ظل تمام قوس المقسوم عليه على ظل تمام قوس المقسوم	\sin z=\frac{\tan x}{\tan y}=\frac{\tan(90^\circ-y)}{\tan(90^\circ-x)}	Quotient of two large shadows by reversing their complements.
+P0624	formula	ضربنا المقسوم فى ظل تمام قوس المقسوم عليه	\sin z=\tan x\,\tan(90^\circ-y)\quad(\tan x<1<\tan y)	Quotient giving a sine when only the divisor is large.
+P0625	formula	قسمنا الجيب على ظل تمام قوسه	\tan z=\sin x\,\tan y=\frac{\sin x}{\tan(90^\circ-y)}\qquad \tan y<1\ \Longrightarrow\ \tan z<1	Product giving a shadow, and the bound for a small factor.
+P0625	formula	قسمنا الواحد عليه فما حصل فهو ظل تمام قوس المطلوب	\arctan\!\left(\frac{1}{\tan z}\right)=90^\circ-z\quad(45^\circ<z<90^\circ)	Reverse lookup for a large shadow.
+P0625	slip	نقوس فى الجدول الاول من الثمن	look up its arc in the table for the first eighth of the circle	Read نقوس فى الجدول فى الثمن الاول; it is the arc that lies within the first eighth.
+P0625	slip	كان الظل المضروب فيه من نصف القطر	the shadow we are multiplying by is smaller than the radius	Read اصغر من نصف القطر; the comparison is missing.
+P0626	formula	ضربنا الجيب فى ظل تمام قوس المقسوم عليه	\tan z=\frac{\sin x}{\tan y}=\sin x\,\tan(90^\circ-y)	A sine divided by a large shadow.
+P0627	formula	قسمنا ظل تمام قوس المقسوم على الجيب فما حصل فهو ظل تمام قوس المطلوب	\tan z=\frac{\tan x}{\sin y},\qquad \tan(90^\circ-z)=\frac{\tan(90^\circ-x)}{\sin y}	Fifth form as printed.
+P0627	slip	قسمنا ظل تمام قوس المقسوم على الجيب	divide the shadow of the complement of the dividend’s arc by the sine	Multiply by the sine instead: the reciprocal of a quotient reverses the division.
+P0627	formula	الخارج من قسمة ظل قوس والخارج من قسمته ظل تمامها على مقدار واحد ظلا قوسين احديهما تمام الاخرى	\frac{\tan x}{m}\cdot\frac{\tan(90^\circ-x)}{m}=1	Complementary-quotient claim as printed.
+P0627	slip	ظلا قوسين احديهما تمام الاخرى	the shadows of arcs that are complements of each other	Dividing both shadows gives product 1/m², not one; one shadow must be divided and the other multiplied by the same magnitude.
+P0629	term	المثلثات القوسيّة	spherical triangles	Literally arc-sided triangles; the sides here are arcs of great circles.
+P0632	formula	نقسمه على جيب تمام الضلع المعلوم حتى يحصل جيب تمام الضلع المجهول	\cos BG=\frac{\cos AG}{\cos AB}	Finding the other leg from the hypotenuse and one leg.
+P0632	formula	فما حصل فهو جيب الزاوية المجهولة	\sin A=\frac{\sin BG}{\sin AG},\qquad \sin G=\frac{\sin AB}{\sin AG}	Finding the angles from the sides by the sine theorem.
+P0633	formula	يضرب جيب تمام احدهما فى جيب تمام الآخر	\cos AG=\cos AB\,\cos BG	Spherical right-triangle rule for the two legs.
+P0634	formula	فما يحصل فهو جيب وتر القائمة	\sin AG=\frac{\sin BG}{\sin A}	Finding the sine of the hypotenuse from an angle and its opposite side.
+P0635	slip	وتر الزوايا المعلومة	the side subtending the known angle	Read وتر الزاوية المعلومة; only one nonright angle is given.
+P0635	formula	يضرب جيب الزاوية المعلومة فى جيب وتر القائمة	\sin BG=\sin A\,\sin AG	Finding the side opposite the known angle.
+P0636	formula	فما حصل فهو جيب تمام الزاوية الموترة بالضلع المعلوم	\cos G=\sin A\,\cos AB	Finding the other angle from an angle and its adjacent leg.
+P0637	formula	فما حصل فهو جيب تمام وتر الزاوية الاولى	\cos BG=\frac{\cos A}{\sin G}	Finding a leg from the two nonright angles.
+P0639	slip	وتر ظل تلك الزاوية	the side subtending the shadow of that angle	Read ظل وتر تلك الزاوية, the shadow of the side subtending that angle.
+P0639	slip	الظل الزاوية	the shadow of the known angle	Read ظل الزاوية; the first noun should not have the article.
+P0639	formula	فيحصل ظل الزاوية الباقية	\tan G=\tan A\,\cos AG	Rule for the other angle as printed.
+P0639	slip	ظل الزاوية الباقية	the shadow of the remaining angle	Read ظل تمام الزاوية الباقية; the product gives the shadow of its complement.
+P0640	formula	فما حصل فهو ظل الزاوية الموترة بالضلع الاول	\tan A=\frac{\tan BG}{\sin AB},\qquad \tan G=\frac{\tan AB}{\sin BG}	Finding either angle from the two legs.
+P0640	formula	فما حصل فهو ظل تمام وتر القائمة	\tan(90^\circ-AG)=\cos A\,\tan(90^\circ-AB)	Finding the hypotenuse by the first branch.
+P0641	slip	نصرب	multiply	Read نضرب.
+P0641	formula	فما حصل فهو جيب الضلع الواقع بين الزاوية المعلومة والقائمة	\sin AB=\frac{\tan BG}{\tan A}	Finding the adjacent leg by the shadow figure.
+P0642	formula	فما حصل فهو ظل تمام الضلع الواقع بين الزاوية المعلومة والقائمة	\tan(90^\circ-AB)=\frac{\tan(90^\circ-AG)}{\cos A}	Finding the adjacent leg by the first branch.
+P0643	formula	فما حصل فهو ظل وتر تلك الزاوية	\tan BG=\tan A\,\sin AB	Root of the shadow figure, solved for the opposite leg.
+P0644	formula	فما حصل فهو جيب وتر القائمة	\sin AG=\frac{\tan(90^\circ-A)}{\tan G}	Sixth mood as printed.
+P0644	slip	جيب وتر القائمة	the sine of the side subtending the right angle	Read جيب تمام وتر القائمة; the second branch gives the sine of the complement.
+P0645	formula	من قسمة ظل تمام زاوية [A] على جيب [AB] ظل تمام [BG] ومن قسمة جيب ضلع [AB] على ظل تمام زاوية [A] ظل [BG]	\tan(90^\circ-BG)=\frac{\tan(90^\circ-A)}{\sin AB},\qquad \tan BG=\frac{\sin AB}{\tan(90^\circ-A)}	Alternative operations for finding the opposite leg.
+P0647	formula	من ضرب ظل [BG] فى ظل تمام زاوية [A] او من قسمة ظل تمام زاوية [A] على ظل تمام [BG]	\sin AB=\tan BG\,\tan(90^\circ-A)=\frac{\tan(90^\circ-A)}{\tan(90^\circ-BG)}=\left(\frac{\tan(90^\circ-BG)}{\tan(90^\circ-A)}\right)^{-1}	Alternative operations for the sine of the adjacent leg.
+P0647	slip	او نضرب ظل تمام [BG] فى ظل زاوية [A]	Or multiply the shadow of the complement of [BG] by the shadow of angle [A]	This product also has to be inverted; the text calls only for inverting the quotient.
+P0647	formula	من قسمة جيب تمام زاوية [A] على ظل [AB] ذلك او من قسمة ظل [AB] الى جيب تمام زاوية [A] ظل [AG]	\tan(90^\circ-AG)=\frac{\cos A}{\tan AB},\qquad \tan AG=\frac{\tan AB}{\cos A}	Finding the hypotenuse or its complement.
+P0647	slip	من قسمة ظل تمام [AB] جيب تمام زاوية [A]	dividing the shadow of the complement of [AB] gives the sine of the complement of angle [A]	The dividend is missing; divide the shadow of the complement of [AG] by that of [AB].
+P0647	slip	من ضرب [AB] فى ظل تمام [AG]	multiplying [AB] by the shadow of the complement of [AG]	Read ضرب ظل [AB]; the first factor is a shadow, not an arc.
+P0647	slip	من جيب ظل [AG] فى ظل تمام [AB]	multiplying the shadow of [AG] by the shadow of the complement of [AB]	Read ضرب for جيب; this product gives the reciprocal of the desired sine.
+P0647	doubt	على ظل [AB] [AG] على ظل تمام	by the shadow of [AB]—[AG] by the shadow of the complement	The second fragment does not specify a complete quotient; inverting the preceding complete quotient works.
+P0647	formula	من قسمة ظل [AG] على ظل [AB]	\cos A=\left(\frac{\tan AG}{\tan AB}\right)^{-1}	Finding the angle by inverting the complete quotient.
+P0647	formula	من ضرب ظل زاوية [A] فى جيب تمام [AG] ظل تمام زاوية [G]	\tan(90^\circ-G)=\tan A\,\cos AG=\frac{\cos AG}{\tan(90^\circ-A)}	Two operations for the shadow of the complement of the other angle.
+P0647	formula	ومن قسمة ظل تمام زاوية [A] على جيب تمام [AG] ظل زاوية [A]	\tan A=\frac{\tan(90^\circ-A)}{\cos AG}	Final quotient as printed.
+P0647	slip	ظل زاوية [A]	the shadow of angle [A]	The last [A] should be [G]; the quotient gives the shadow at the other vertex.
+P0648	slip	المثلثاث	triangles	Read المثلثات.
+P0649	formula	ولنرسم قوسا من عظيمة يمر باحدى الزاويتين المجهولتين وبقطب وترها	\angle BDA=\angle BDG=90^\circ	Perpendicular through the pole of the opposite side’s great circle.
+P0649	slip	منفرجيه	whose obtuse angle	Read منفرجته.
+P0654	slip	وجه أخرى	Another way	Read وجه آخر, as in the parallel passages.
+P0654	slip	يلقى [BD] على [Z]	it meets [BD] at [Z]	Read [BA]; [Z] is on the continuation of [BA], whereas [DE] already meets [BD] at [D].
+P0654	formula	ضلع [AE] تمام ضلع [AG]	AE=90^\circ-AG,\qquad ZB=ZA+AB	Complement and recombination in the quarter construction.
+P0654	slip	بافى	remaining	Read باقى.
+P0655	formula	نسبة جيب [Z] [A] الى جيب [AE] كنسبة جيب [ZB] الى جيب [BD]	\frac{\sin ZA}{\sin AE}=\frac{\sin ZB}{\sin BD}	Sine ratios for the triangles sharing the angle at Z.
+P0656	formula	نسبة ظليهما كنسبة جيبى [ZD] [ZE]	\frac{\tan BD}{\tan GE}=\frac{\sin ZD}{\sin ZE}	Shadow ratios in the quarter construction.
+P0656	formula	وقدر [DE] الذى هو قدر زاوية [A]	DE=A	The arc between the quarter points measures the angle at their pole.
+P0656	slip	نعلى ما تبين	It follows from what was shown	Read فعلى ما تبين.
+P0658	formula	نسبة جيب كل زاوية الى جيب اخرى كنسبة جيب وتر الاول الى جيب وتر الاخرى	\frac{\sin A}{\sin G}=\frac{\sin BG}{\sin AB}	Sine theorem with two sides and a nonincluded angle.
+P0658	slip	تصير زاوية [G] معلومة	So angle [G] becomes known.	The ratio determines the sine; the angle can still be ambiguous up to its supplement.
+P0658	slip	ضلعى [BD] [BD]	sides [BD] and [BD]	The second [BD] should be [BG], the known side subtending the right angle.
+P0662	slip	مثلى	declinations of	Read ميلى, the dual of ميل in the construct state.
+P0662	slip	الباقى من [ZG] بقدر [A] المعلوم	what remains of [ZG] after taking away the known amount [A]	Read [ZA]; the amount subtracted is an arc, not the angle at [A].
+P0662	formula	نسبة جيب [AD] الى جيب [GE] المعلومة التى هى كنسبة جيب [ZA] الى جيب [ZG]	\frac{\sin AD}{\sin GE}=\frac{\sin ZA}{\sin ZG}	Sine ratio for two declinations.
+P0662	formula	نسبة ظل [AD] الى ظل [GE] المعلومة التى هى كنسبة جيب [ZD] الى جيب [ZE]	\frac{\tan AD}{\tan GE}=\frac{\sin ZD}{\sin ZE}	Shadow ratio for two latitudes.
+P0664	slip	كما مر فى الضرب الخامس	as in the fifth mood	Read fourth mood; [BG] subtends the right angle at [D].
+P0665	slip	زاوية [D]	angle [D]	Read angle [A]; [D] is not a vertex of [ABG].
+P0667	slip	ضلعى [AB] [BD]	sides [AB] and [BD]	Read [AD] for [AB]; [AD] can be found from the other right triangle.
+P0668	formula	نسبة جيب زاوية [A] الى جيب زاوية [B] كنسبة جيب ضلع [BG] الى ضلع [AG]	\frac{\sin A}{\sin B}=\frac{\sin BG}{AG}	Sine theorem as printed, with a sine missing.
+P0668	slip	الى ضلع [AG]	is to side [AG]	Read الى جيب ضلع [AG], “is to the sine of side [AG].”
+P0675	slip	ويتم لافى الضلع الثالث	meeting the third side	Read وتلاقى الضلع الثالث; the arc meets the third side and closes the figure.
+P0677	slip	نسبة نسبتهما	the ratio of their sines	Read نسبة جيبيهما; the sine ratio, not a ratio of a ratio, is required.
+P0677	formula	فتكون نسبة نسبتهما كنسبة جيبى قوسيهما وهما [ZB] [ZG]	\frac{\sin BD}{\sin GE}=\frac{\sin ZB}{\sin ZG}	Sine ratio of declinations in the three-side construction.
+P0677	slip	لكون [AD] معلومة و [AB] ربعا	Since [AD] is known and [AB] is a quarter	The labels are interchanged: [AB] is the given side and [AD] the quarter.
+P0683	formula	الضرب السادس وليكن المعلوم جميع الزوايا دون الاضلاع والمثلث [ABG]	(A,B,G)\longmapsto(AB,AG,BG)	The three angles determine the three sides of a spherical triangle.
+P0683	slip	[GK] [GT]	[GK] and [GT]	Read [GT] [GK]: the later construction requires [T] on [GA] and [K] on [GB].
+P0683	slip	لقوسى [KH]	of arc [KH]	Read لقوس [KH]; only one arc is named.
+P0687	slip	سطح الدائرة	the surface of the circle	Read سطح الكرة; these triangles lie on the sphere.
+P0687	slip	من المجهولات الى المعلومات	from the unknown quantities to the known ones	Read من المعلومات الى المجهولات; the direction of the calculation is reversed here.
+P0687	slip	تغير بعض زواياه	some of a triangle’s angles are taken into account	Read تعتبر; the angles are what the calculation takes into account.
+P0687	slip	النسب تغير	the ratios are treated	Read تعتبر; the contrast is between treating the ratios as compound and treating them as simple.
+P0688	doubt	م	M	An isolated mīm before the colophon, possibly a mark of completion.
+P0692	slip	لا تحوج براهينه له	It requires neither his proofs of the figure	Read لا يحوج الى براهينه له, in parallel with ولا الى.
+P0694	formula	نسبة جيب قوس [AE] الى جيب قوس [AZ] كنسبة العمود الخارج من [E] الى العمود الخارج من [Z]	\frac{\sin AE}{\sin AZ}=\frac{EK}{ZL}	Perpendicular heights are proportional to the sines.
+P0694	slip	فاما كانا	If these are	Read فان كانا; the next clause gives the contrary case.
+P0694	slip	[EGK]	[EGK]	Read [EHK]; the right angle just identified is at [H].
+P0694	slip	قوسى [AG] [GE]	arcs [AG] and [GE]	Read قوسا [AD] [GE] with فليقطع taken as passive; the proof places [W] on [AD] and [GE].
+P0694	slip	الى [DW]	to the sine of [DW]	Read الى جيب [DW], as in the proof.
+P0694	formula	نسبة جيب [AB] الى جيب [BE] مؤلفة من نسبة جيب [AD] الى [DW] ومن نسبة جيب [GW] الى جيب [GE]	\frac{\sin AB}{\sin BE}=\frac{\sin AD}{\sin DW}\cdot\frac{\sin GW}{\sin GE}	Spherical Menelaus, composition.
+P0695	term	وسطا فى النسبة	the middle term	The shared term in two successive ratios, not a geometric mean.
+P0695	slip	[WH]	[WH]	Read [EH] in this ratio: the sine of [BE] corresponds to the perpendicular from [E].
+P0695	slip	واما نسبة عمود [AZ] الى عمود [WH] فكنسبة جيب [BA] الى جيب [BE] واما نسبة عمود [AZ] الى عمود [EH] فكنسبة جيب [BA] الى جيب [BE]	The perpendicular [AZ] is to the perpendicular [WH] as the sine of [BA] is to the sine of [BE]. The perpendicular [AZ] is to the perpendicular [EH] as the sine of [BA] is to the sine of [BE].	Both clauses duplicate the preceding ratio.
+P0697	formula	نسبة جيب [AE] الى جيب [EB] مؤلفة من نسبة جيب [AW] الى جيب [WD] ومن نسبة جيب [DG] الى جيب [GB]	\frac{\sin AE}{\sin EB}=\frac{\sin AW}{\sin WD}\cdot\frac{\sin DG}{\sin GB}	Spherical Menelaus, separation.

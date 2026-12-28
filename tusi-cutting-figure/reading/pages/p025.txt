@@ -1,0 +1,25 @@
+الاربعة التى حدثت اولا بحسب اعتبار خطوط ثلثة فقط واذا حذفنا اطراف
+الخطوط والحروف الزوائد عن هذه الاشكال صارت على هذه الصورة
+F: complete quadrilateral, headed مثنى (آ) | ك ر ه ج ا ب ء
+F: complete quadrilateral, headed (ب) | ه ج ا ب ء ر
+F: complete quadrilateral, headed (ج) | ج ه ر ا ب ء
+F: complete quadrilateral, headed (ء) | ء ج ر ب ا ه
+F: complete quadrilateral, headed (ه) | ه ج ا ء ب
+F: complete quadrilateral, headed مثنى (ر) | ر ج ه ا ء ب
+F: complete quadrilateral, headed (٧) | ج ه ا ء ب ر
+F: complete quadrilateral, headed (٨) | ج ر ا ء ب ه
+F: complete quadrilateral, headed (٩) | ه ر ج ء ب
+F: complete quadrilateral, headed (١٠) | ج ه ر ء ا ب
+F: complete quadrilateral, headed (١١) | ر ج ب ا ء ه
+F: complete quadrilateral, headed (١٢) | ج ب ا ء ه ر
+¶واذا اعتبرنا فى الشكل الثانى من الاربعة الاولى الخط الرابع مقاطعا لتلك
+الثلثة على حسب ما تقدم حدث اثنا عشر شكلا اخرى كل واحد منها نظير
+لواحد من الاثنى عشر الاولى هكذا
+F: complete quadrilateral, headed (١٣) نظير (ء) | ه ر ا ب ء ج
+F: complete quadrilateral, headed (١٤) نظير (و) | ا ب ء ر ه ج
+F: complete quadrilateral, headed (١٥) نظير (ب) | ر ا ب ء ج ه
+F: complete quadrilateral, headed (١٦) نظير (آ) | ا ب ء ج ه ر
+F: complete quadrilateral, headed (١٧) نظير (ج) | ه ا ء ب ر
+F: complete quadrilateral, headed (١٨) نظير (ر) | ر ا ء ب ه ج
+F: complete quadrilateral, headed (١٩) نظير (و) | ا ء ب ه ج ر
+F: complete quadrilateral, headed (٢٠) نظير (ه) | ا ء ب ر ج ه

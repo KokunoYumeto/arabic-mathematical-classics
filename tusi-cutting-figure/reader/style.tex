@@ -1,0 +1,96 @@
+% al-Tusi, On the Cutting Figure: the look of the book. Two columns, English at the left, Arabic at the right, each with its own numerals, headings and notes.
+\makeatletter
+\definecolor{Ink}{HTML}{14323F}\definecolor{Sea}{HTML}{1F5A75}\definecolor{Ochre}{HTML}{8A5A14}\definecolor{Faint}{HTML}{6B7A80}\definecolor{Hairline}{HTML}{B9C4C8}
+\hypersetup{linkcolor=Sea,urlcolor=Sea,citecolor=Sea}
+% room for a heading and what follows it; the package itself puts a penalty of -100 here, at which nearly every page would end
+\renewcommand{\needspace}[1]{\par\penalty0\begingroup\setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\newif\ifBoth\Bothtrue
+\TeXXeTstate=1
+% letters that the fonts build from parts, with their Unicode values
+\newcommand{\Uni}[2]{\ifmmode\text{\Real{#1}{#2}}\else\Real{#1}{#2}\fi}
+\newcommand{\Real}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newcommand{\DotB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-.52ex}{.}\hss}}#1}
+\newcommand{\BrB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}#1}
+% Arabic inside a Latin line, Latin inside an Arabic line, numbers
+\newcount\Sc@cnt\newdimen\Sc@dim
+\newcommand{\ScaleText}[1]{\Sc@dim=#1\dimexpr\f@size\p@\relax\Sc@dim=2\Sc@dim\Sc@cnt=\numexpr\Sc@dim/65536\relax\Sc@dim=.5\dimexpr\Sc@cnt\p@\relax\fontsize{\strip@pt\Sc@dim}{\f@baselineskip}\selectfont}
+\newcommand{\AR}[1]{\leavevmode{\ScaleText{1.16}\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
+\newcommand{\InL}[1]{\LR{\mbox{\normalfont\ScaleText{.82}#1}}}
+\newcommand{\Over}[1]{\GS@flush\leavevmode\vbox{\hrule\@height.4\p@\kern1.1\p@\hbox{\GS@rtlfalse#1\GS@flush}}}
+\newcommand{\Pt}[1]{\ensuremath{\mathit{#1}}}
+\newcommand{\Sl}{\ensuremath{\langle}}\newcommand{\Sr}{\ensuremath{\rangle}}
+\def\AN@do#1{\ifx#1\AN@end\else\ifcsname AN@#1\endcsname\csname AN@#1\endcsname\GS@flush\else#1\fi\expandafter\AN@do\fi}
+\let\AN@end\relax
+\@namedef{AN@0}{٠}\@namedef{AN@1}{١}\@namedef{AN@2}{٢}\@namedef{AN@3}{٣}\@namedef{AN@4}{٤}\@namedef{AN@5}{٥}\@namedef{AN@6}{٦}\@namedef{AN@7}{٧}\@namedef{AN@8}{٨}\@namedef{AN@9}{٩}
+\newcommand{\AN}[1]{\leavevmode\begingroup\edef\AN@s{#1}\GlyphFace{AR}\GS@rtlfalse\beginL\expandafter\AN@do\AN@s\AN@end\endL\endgroup}
+% links
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{0}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+% paragraphs
+\hyphenation{Ca-ra-thé-o-do-ry}
+\newcommand{\ENset}{\normalfont\fontsize{10}{12.9}\selectfont\parindent=0pt\parskip=0pt\tolerance=700\emergencystretch=1.6em\relax}
+\newcommand{\ARset}{\normalfont\fontsize{13}{19.6}\selectfont\parindent=0pt\parskip=0pt\emergencystretch=2.5em\GlyphFace{AR}\GS@rtltrue\tolerance=2500\relax}
+\newcommand{\ENpar}[1]{{\ENset\noindent\strut#1\strut\par}}
+\newcommand{\ARpar}[1]{{\ARset\noindent\beginR\strut#1\GS@flush\strut\par}}
+\newcommand{\ARcen}[1]{{\ARset\interlinepenalty=10000\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent\beginR\strut#1\GS@flush\strut\par}}
+\newcommand{\ENcen}[1]{{\ENset\interlinepenalty=10000\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent\strut#1\strut\par}}
+\newlength{\RowGap}\setlength{\RowGap}{5pt}
+\newcommand{\Row}[2]{\ENpar{#1}\vskip\RowGap\ifBoth\switchcolumn\ARpar{#2}\vskip\RowGap\switchcolumn*\fi}
+\newcommand{\RowR}[2]{\ENpar{#1}\vskip\RowGap\ifBoth\switchcolumn{\ARset\leftskip=0pt plus 4em\noindent\beginR\strut#2\GS@flush\strut\par}\vskip\RowGap\switchcolumn*\fi}
+\newcommand{\RowC}[2]{#1\vskip\RowGap\ifBoth\switchcolumn #2\vskip\RowGap\switchcolumn*\fi}                       % anything set by itself
+\newcommand{\Wide}[2]{\ifBoth\end{paracol}\vskip 12pt#1\par\vskip 8pt #2\par\vskip 8pt\begin{paracol}{2}\else#1\par\vskip 8pt\fi}
+% headings: {level}{key}{outline}{English}{English title}{Arabic}{Arabic title}
+\newcommand{\HeadB}[7]{\ifBoth\end{paracol}\fi\par\ifdim\pagetotal>.55\textheight\clearpage\else\vskip 26pt\fi\Drop{#2}{0}{#3}\Rule\vskip 9pt\ifBoth\begin{paracol}{2}\fi
+  \RowC{\ENhead{\fontsize{17}{21}\selectfont\color{Ink}#4}\vskip 2pt\ENhead{\fontsize{11}{14}\selectfont\itshape#5}}{\ARhead{\fontsize{22}{31}\selectfont\color{Ink}#6}\ARhead{\fontsize{15}{23}\selectfont#7}}\RowC{\vskip 5pt}{\vskip 5pt}}
+\newcommand{\HeadC}[7]{\HeadGap{12}{8}\RowC{\ENhead{\Drop{#2}{1}{#3}\fontsize{12.5}{15.5}\selectfont\bfseries\color{Ink}#4}\ENhead{\fontsize{10.5}{13.5}\selectfont\itshape#5}\nobreak}{\ARhead{\fontsize{16.5}{24}\selectfont\color{Ink}#6}\ARhead{\fontsize{14}{21}\selectfont#7}\nobreak}}
+\newcommand{\HeadD}[5]{\HeadGap{8}{6}\RowC{\ENhead{\Drop{#1}{2}{#2}\bfseries\color{Ink}#3}\nobreak}{\ARhead{\fontsize{14.5}{21}\selectfont\color{Ink}#4}\nobreak}}
+\newcommand{\HeadE}[2]{\HeadGap{4}{13}\RowC{\ENcen{\itshape#1}\nobreak}{\ARcen{#2}\nobreak}}
+\newcommand{\HeadGap}[2]{\RowC{\vskip #1pt\needspace{#2\baselineskip}}{\vskip #1pt\needspace{#2\baselineskip}}}
+\newcommand{\ENhead}[1]{{\ENset\interlinepenalty=10000\raggedright\hyphenpenalty=10000\noindent\strut#1\strut\par}}
+\newcommand{\ARhead}[1]{{\ARset\interlinepenalty=10000\leftskip=0pt plus 1fil\noindent\beginR\strut#1\GS@flush\strut\par}}
+% the pages of the print in the margin
+\newcommand{\PrEn}[1]{\leavevmode\AtKey{en#1}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\scriptsize\color{Ochre}#1\hskip 2.6mm}\hfil}\kern\dp\strutbox}}}
+\newcommand{\PrAr}[1]{\GS@flush\leavevmode\LR{\hbox{\AtKey{ar#1}}}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 2.6mm\fontsize{10}{11}\selectfont\color{Ochre}\AN{#1}}}\kern\dp\strutbox}}}
+% notes: each column counts its own
+\newcommand{\EnNote}[1]{\footnote{#1}}
+\newcommand{\ArNote}[1]{\GS@flush\begingroup\stepcounter{footnote}\xdef\Ar@n{\arabic{footnote}}\hbox{\raise.75ex\hbox{\fontsize{9}{9}\selectfont\GS@rtlfalse\AN{\Ar@n}}}\insert\footins{\interlinepenalty\interfootnotelinepenalty\splittopskip\footnotesep\splitmaxdepth\dp\strutbox\floatingpenalty\@MM\hsize\columnwidth\@parboxrestore\ARset\fontsize{10.5}{15.5}\selectfont\rule\z@\footnotesep\noindent\beginR\strut\hbox{\AN{\Ar@n}}\ \ #1\GS@flush\strut\par}\endgroup}
+% figures
+\newcommand{\FigE}[1]{\hbox to\hsize{\hss#1\hss}}\newcommand{\FigA}[1]{\hbox to\hsize{\hss#1\hss}}
+\newcommand{\CapE}[2]{\vtop{\offinterlineskip\halign{\hfil##\hfil\cr\strut\footnotesize#1\cr\noalign{\kern 2pt}#2\cr}}}
+\newcommand{\CapA}[2]{\vtop{\offinterlineskip\halign{\hfil##\hfil\cr\strut\fontsize{11.5}{13}\selectfont\AR{#1}\cr\noalign{\kern 2pt}#2\cr}}}
+% cells of tables
+\newcommand{\TC}[2]{\parbox[c]{#1mm}{\centering\hyphenpenalty=10000\strut#2\strut}}
+\newcommand{\TA}[2]{\parbox[c]{#1mm}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\parindent=0pt\GlyphFace{AR}\GS@rtltrue\noindent\beginR\strut#2\GS@flush\strut\par}}
+\newcommand{\TabE}{\normalfont\fontsize{8.4}{10}\selectfont\tabcolsep=0pt\renewcommand{\arraystretch}{1.06}}
+\newcommand{\TabA}{\normalfont\fontsize{11}{14}\selectfont\tabcolsep=0pt\renewcommand{\arraystretch}{1.02}}
+\newcommand{\ImpE}[2]{\hbox to#1mm{\ifdim#1pt>15pt\ {\color{Hairline}\leaders\hrule height 2.6pt depth -2.2pt\hfill}\ \else\hss\fi#2\ifdim#1pt>15pt\ {\color{Hairline}\leaders\hrule height 2.6pt depth -2.2pt\hfill}\ \else\hss\fi}}
+% head and foot
+\newcommand{\Chapters}{}\newcommand{\AddChapter}[3]{\g@addto@macro\Chapters{\Ch@try{#1}{#2}{#3}}}
+\newcommand{\CurEn}{}\newcommand{\CurAr}{}\newcount\Ch@p
+\newcommand{\Ch@try}[3]{\Ch@p=\PageFor{#1}\relax\ifnum\Ch@p>0 \ifnum\Ch@p>\value{page}\else\def\CurEn{#2}\def\CurAr{#3}\fi\fi}
+\newcommand{\ENtitle}{\emph{On the Cutting Figure}}
+\def\ps@tusi{\def\@oddhead{\vbox{\hbox to\textwidth{\normalfont\Chapters\hbox to 0pt{\footnotesize\color{Ink}\Go{contents}{\ENtitle}\ifx\CurEn\@empty\else\enspace\textcolor{Hairline}{/}\enspace\CurEn\fi\hss}\hfil\ifBoth\hbox to 0pt{\hss\fontsize{11}{12}\selectfont\color{Ink}\ifx\CurAr\@empty\else\GlyphFace{AR}\hbox{\GS@rtltrue\beginR\CurAr\GS@flush\endR}\enspace\textcolor{Hairline}{/}\enspace\fi\Go{contents}{\AR{الشكل القطاع}}}\fi}\kern4pt\Rule}}\let\@evenhead\@oddhead\def\@oddfoot{\hbox to\textwidth{\hfil\normalfont\small\color{Ink}\thepage\ifBoth\quad\textcolor{Hairline}{\textperiodcentered}\quad{\fontsize{12}{12}\selectfont\AN{\thepage}}\fi\hfil}}\let\@evenfoot\@oddfoot}
+% front and back pages: every block has an English column and an Arabic one; without the Arabic (\Bothfalse) only the English is set
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Twin}{\ifBoth\begin{paracol}{2}\fi}\newcommand{\EndTwin}{\ifBoth\end{paracol}\fi}
+\newcommand{\Ptitle}[6]{\clearpage\Twin\RowC{\ENhead{\Drop{#1}{0}{#2}\Series{#3}}\vskip 5pt\ENhead{\fontsize{19}{23}\selectfont\color{Ink}#4}}{\ARhead{\fontsize{12}{15}\selectfont\color{Ochre}#5}\ARhead{\fontsize{23}{33}\selectfont\color{Ink}#6}}\EndTwin\vskip 1pt\Rule\vskip 11pt}
+\newcommand{\Sub}[2]{\HeadGap{9}{6}\RowC{\ENhead{\fontsize{11.5}{14.5}\selectfont\bfseries\color{Ink}#1}\nobreak}{\ARhead{\fontsize{15.5}{22}\selectfont\color{Ink}#2}\nobreak}}
+\newcommand{\WideSub}[2]{\par\addvspace{12pt}\needspace{7\baselineskip}\Twin\RowC{\ENhead{\fontsize{11.5}{14.5}\selectfont\bfseries\color{Ink}#1}}{\ARhead{\fontsize{15.5}{22}\selectfont\color{Ink}#2}}\EndTwin}
+\newcommand{\CRow}[5]{\par\vskip #5pt\noindent\hbox to\textwidth{\vtop{\ifBoth\hsize=82mm\fi\ENset\fontsize{9.5}{11.7}\selectfont\leftskip=#2mm\rightskip=9mm plus 1.5em\parfillskip=-9mm\hyphenpenalty=10000\noindent\strut#3\nobreak\hskip 1.2em plus 1fil\Go{#1}{\PageFor{#1}}\strut\par}\ifBoth\hfil\vtop{\hsize=80mm\ARset\fontsize{11.4}{14.9}\selectfont\rightskip=#2mm\leftskip=9mm plus 1.5em\parfillskip=-9mm\noindent\beginR\strut#4\GS@flush\nobreak\hskip 1.2em plus 1fil\LR{\hbox{\Go{#1}{\AN{\PageFor{#1}}}}}\strut\par}\fi}\vskip 1.5pt}
+\newcommand{\Letters}[2]{\RowC{\vskip 3pt\FigE{#1}\vskip 3pt}{\vskip 3pt\FigA{#2}\vskip 3pt}}
+\newcommand{\GRow}[5]{\par\noindent\hbox to\textwidth{\vtop{\hsize=.235\textwidth\ARset\fontsize{12}{17.5}\selectfont\leftskip=0pt plus 1fil\noindent\beginR\strut#1\GS@flush\strut\par}\hfil\vtop{\hsize=.215\textwidth\ENset\fontsize{9}{11.6}\selectfont\raggedright\hyphenpenalty=10000\noindent\strut\emph{#2}\strut\par}\hfil\vtop{\hsize=.215\textwidth\ENset\fontsize{9.6}{11.9}\selectfont\raggedright\hyphenpenalty=10000\noindent\strut#3\strut\par}\hfil\vtop{\hsize=.235\textwidth\ENset\fontsize{8.6}{11}\selectfont\raggedright\noindent\strut#4\strut\par}\hfil\vtop{\hsize=.03\textwidth\ENset\fontsize{8.6}{11}\selectfont\noindent\hfil\strut#5\strut\par}}\vskip 1.5pt{\color{Hairline}\hrule height .25pt}\vskip 1.5pt}
+\newcommand{\ThRow}[4]{\par\noindent\hbox to\textwidth{\ENset\hbox to 9mm{\footnotesize#1\hfil}\ifBoth\vtop{\hsize=52mm\raggedright\hyphenpenalty=10000\noindent\strut#2\strut\par}\hfil\hbox to 62mm{\hfil$\displaystyle#3$\hfil}\hfil\vtop{\hsize=44mm\ARset\fontsize{12.5}{18}\selectfont\leftskip=0pt plus 1fil\noindent\beginR\strut#4\GS@flush\strut\par}\else\vtop{\hsize=58mm\raggedright\hyphenpenalty=10000\noindent\strut#2\strut\par}\hfil\hbox to 66mm{\hfil$\displaystyle#3$\hfil}\fi}\vskip 5pt}
+\newcommand{\ARlist}[1]{{\ARset\fontsize{11.5}{17.8}\selectfont\noindent\beginR\strut#1\GS@flush\strut\par}}
+\definecolor{Dim}{HTML}{4F5D63}\newcommand{\Src}[1]{{\footnotesize\color{Dim}(#1)}}\newcommand{\SrcA}[1]{\GS@flush{\fontsize{10.5}{12}\selectfont)#1\GS@flush(}}
+\newcommand{\Pair}[4]{\par\addvspace{7pt}\noindent\hbox to\textwidth{\vtop{\hsize=.482\textwidth\ENset\fontsize{9.4}{12}\selectfont\noindent\strut{\sffamily\scriptsize\color{Ochre}#1}\par\vskip 2pt\noindent #2\strut\par}\hfil\vtop{\hsize=.482\textwidth\ENset\fontsize{9.4}{12}\selectfont\noindent\strut{\sffamily\scriptsize\color{Ochre}#3}\par\vskip 2pt\noindent #4\strut\par}}\par\addvspace{5pt}}
+\newcommand{\Said}[1]{\par\vskip 3pt{\ENset\fontsize{9.4}{12}\selectfont\leftskip=6mm\rightskip=6mm\noindent\strut#1\strut\par}\vskip 3pt}
+\newcommand{\Lit}[1]{{\ENset\fontsize{9.4}{12}\selectfont\hangindent=5mm\hangafter=1\noindent\strut#1\strut\par}\vskip 1.5pt}
+\newcommand{\ToPage}[3]{\ifBoth\Go{ar#1}{#3}\else\Go{en#2}{#3}\fi}
+\newcommand{\ArLead}[1]{\GS@flush\LR{\hbox{\color{Ochre}\GS@rtltrue\beginR#1\GS@flush\endR}}}
+\newcommand{\ArTint}[2]{\GS@flush\LR{\hbox{\color{#1}#2}}}\newcommand{\ArLine}[1]{\GS@flush\LR{\hbox{\raise.35ex\hbox{\fontsize{7.5}{8}\selectfont\color{Faint}\AN{#1}}}}\nobreak\ }
+\newcommand{\ArrowL}{\GS@flush\ \LR{\hbox{\footnotesize\color{Faint}$\leftarrow$}}\nobreak\ }\newcommand{\ArSep}{\GS@flush\enspace\LR{\hbox{\color{Hairline}\textbullet}}\enspace\penalty0\relax}
+\newcommand{\Full}[1]{{\ENset\noindent\strut#1\strut\par}\vskip\RowGap}
+\makeatother

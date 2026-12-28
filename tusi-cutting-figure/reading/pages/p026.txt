@@ -1,0 +1,18 @@
+F: complete quadrilateral, headed (٢١) نظير (يب) | ء ه ر ا ب ج
+F: complete quadrilateral, headed (٢٢) نظير (يا) | ه ء ر ج ب
+F: complete quadrilateral, headed (٢٣) نظير (ى) | ء ا ه ج ر ب
+F: complete quadrilateral, headed (٢٤) نظير (ط) | ب ا ج ء ر ه
+¶واذا اعتبرنا فى الشكل الثالث من الاربعة الاولى تقاطع الخط الرابع مع الثلثة
+حدث اثنا عشر شكلا كل واحد نظير لواحد من الاثنى عشر الاولى هكذا
+F: complete quadrilateral, headed (٢٥) نظير (ه) | ه ر ج ء ا ب
+F: complete quadrilateral, headed (٢٦) نظير (ى) | ج ه ر ء ا ب
+F: complete quadrilateral, headed (٢٧) نظير (يا) | ر ج ب ا ء ه
+F: complete quadrilateral, headed (٢٨) نظير (ب) | ج ب ا ء ه ر
+F: complete quadrilateral, headed (٢٩) نظير (ه) | ه ج ء ا ب
+F: complete quadrilateral, headed (٣٠) نظير (و) | ر ج ه ب ء ا
+F: complete quadrilateral, headed (٣١) نظير (ر) | ج ه ب ء ا ر
+F: complete quadrilateral, headed (٣١) نظير (ح) | ج ر ب ء ا ه
+F: complete quadrilateral, headed (٣٣) نظير (آ) | ر ه ج ء ب ا
+F: complete quadrilateral, headed (٣٤) نظير (ب) | ه ج ء ب ا ر
+F: complete quadrilateral, headed (٣٥) نظير (ه) | ج ه ر ء ب ا
+F: complete quadrilateral, headed (٣٦) نظير (ء) | ج ا ب ه ر ء

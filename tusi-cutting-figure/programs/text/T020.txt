@@ -1,0 +1,24 @@
+ان يقطع [ج ه] خط [ب ء] قبل قطعه لخط [ا ب] ولذلك لا يختلف فيها وقوع
+هذا التقاطع وقد تبين ان جميع الاشكال بعد اعتبار هذا التقاطع تنحصر فى
+اثنتى عشر وهذه صورتها
+# (انواع الصورة الاولى)
+F: complete quadrilateral, headed الاول | ا ه ب ج ء ر
+F: complete quadrilateral, headed الثانى | ء ا ب ه ج ر
+F: complete quadrilateral, headed اول الثالث | ء ر ا ه ج ب
+F: complete quadrilateral, headed ثانى الثالث; the top corner has no letter | ا ب ج ر ه
+# (انواع الصورة الثانية)
+F: complete quadrilateral, headed اول الاول | ه ا ر ء ج ب
+F: complete quadrilateral, headed ثانى الاول | ا ء ه ب ج ر
+F: complete quadrilateral, headed الثانى | ا ء ب ج ه ر
+F: complete quadrilateral, headed الثالث | ا ب ه ء ج ر
+# (انواع الصورة الثالثة)
+F: complete quadrilateral, headed الاول | ه ا ج ء ر ب
+F: complete quadrilateral, headed اول الثانى | ء ه ر ه ا ب
+F: complete quadrilateral, headed الثانى | ا ه ج ب ء ر
+F: complete quadrilateral, headed الثالث | ء ج ر ه ب ا
+¶وقد غفل حسام الدين على بن فضل الله السالار مع تبريزه فى هذا العلم
+عن اعتبار هذا التقاطع الاخير فقال لهذا الشكل تسع صور لا تزيد عليها ولا تنقص
+ثم قال وذكر اهل هذا العلم ان له اثنتى عشرة ضورة وانا ما ارى له وجها
+¶ثم انهم ربما بينوا نسبة هذه الصور الاثنتى عشر بدعوى واحدة وبرهان
+واحد ينطبق على كل واحدة منها فقالو نسبة خط [ا ب] الى خط [ب ه] مؤلفة
+من نسبة خط [ا ء] الى خط [ء ج] ومن نسبة [خط [ج ر] الى خط [ر ه]]

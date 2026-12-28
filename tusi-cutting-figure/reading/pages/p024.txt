@@ -1,0 +1,12 @@
+F: four lines cutting one another, headed (ج) | ك م ج س ه ب ح ط ا ء ر ع ن ل
+F: four lines cutting one another, headed (ء) | ك م س ج ر ط ا ء ب ح ه ن ع ل
+¶واما ان وقعت نقطة [ء] فى قسم [ط ا] من خط [ح ط] الاول فان وقعت
+نقطة [ه] فى قسم [ك ج] وقعت نقطة [ر] فى قسم [م ج] لا محالة وان وقعت
+فى قسم [ا ل] فنقطة [ر] يمكن ان تقع فى قسم [ج م] ويمكن ان تقع فى قسم
+[ب ن] ويكونان الشكلان مثنى ويحدث اربعة اشكال اخرى هذه صورها
+F: four lines cutting one another, headed (آ) | م ك س ه ر ج ط ء ا ب ح ع ن ل
+F: four lines cutting one another, headed (ب) | ك م ج س ر ه ط ء ا ب ح ن ع ل
+F: four lines cutting one another, headed مثنى (ج) | س ك م ر ج ب ح ا ء ط ه ع ل
+F: four lines cutting one another, headed (ء) | ك م ج س ط ء ا ب ح ه ر ع ن ل
+¶هذه الاشكال الاثنى عشر انما حدثت من اعتبار اختلاف وقوع التقاطع
+بين الخط الرابع مع الخطوط الثلثة التى رسمنا ها فى الشكل الاول من الاشكال

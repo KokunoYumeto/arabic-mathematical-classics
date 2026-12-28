@@ -1,0 +1,16 @@
+TH: الزوج الثالث هو الذى يخرج الخط الموازى فيهما من نقطة ج | الزوج الرابع هو الذى يخرج الخط الموازى فيهما من نقطة ء
+TH: المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل
+TH: مثلثا | ومثلثا | مثلثا | ومثلثا | مثلثا | ومثلثا | مثلثا | ومثلثا
+T: ب ا ه | ه ح ج | ب ء ر | ر ح ج | ا ح ج | ا ب ه | ء ح ج | ء ب ر | ا ب ه | ا ء ح | ج ء ح | ج ر ه | ب ا ه | ب ء ح | ء ح ر | ر ه ج
+F: complete quadrilateral with a parallel from ج to ح on the line ب ه, first figure of the third pair | ح ا ه ء ر ب ج
+F: complete quadrilateral with a parallel from ج to ح on the line ا ب, second figure of the third pair | ا ه ء ر ب ج ح
+F: complete quadrilateral with a parallel from ء to ح on the line ا ج, first figure of the fourth pair | ا ح ه ء ر ج ب
+F: complete quadrilateral with a parallel from ء to ح on the line ب ه, second figure of the fourth pair | ا ء ه ر ح ج ب
+TH: الزوج الخامس هو الذى يخرج الخط الموازى فيهما من نقطة ه | الزوج السادس هو الذى يخرج الخط الموازى فيهما من نقطة ر
+TH: المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل | المثلثات المتشابهة فى هذا الشكل
+TH: مثلثا | ومثلثا | مثلثا | ومثلثا | مثلثا | ومثلثا | مثلثا | ومثلثا
+T: ا ء ج | ا ح ه | ب ح ه | ب ء ر | ر ح ه | ب ء ر | ج ا ء | ج ه ح | ب ا ه | ر ح ه | ج ء ا | ج ر ح | ب ا ه | ب ح ء | ء ح ر | ء ا ج
+F: complete quadrilateral with a parallel from ه to ح on the line ا ب, first figure of the fifth pair | ا ح ء ه ر ج ب
+F: complete quadrilateral with a parallel from ه to ح on the line ج ء, second figure of the fifth pair | ا ه ء ر ح ج ب
+F: complete quadrilateral with a parallel from ر to ح on the line ا ج, first figure of the sixth pair | ا ح ء ه ر ج ب
+F: complete quadrilateral with a parallel from ر to ح on the line ا ب, second figure of the sixth pair | ا ح ه ء ر ج ب

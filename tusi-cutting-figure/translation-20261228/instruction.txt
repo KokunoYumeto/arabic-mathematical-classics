@@ -1,0 +1,198 @@
+Translate these passages from an old Arabic book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the book on the cutting figure (الشكل القطاع) of Naṣīr al-Dīn al-Ṭūsī, astronomer and philosopher, finished in May 1260: the first book in which trigonometry stands by itself, no longer as a chapter of astronomy. He had written it in Persian; friends who were students asked him for it in Arabic. It has five books: compound ratios; the plane cutting figure; what is needed for the spherical one, with the triangles in the plane; the spherical cutting figure; and the rules with which the moderns can do without it, the sine theorem and the rule of tangents, first for right-angled spherical triangles and then for all. At the end stands a page from Thābit ibn Qurra (died 901). He writes for people who are learning. He is orderly and patient, counts cases to the last one, says openly who found what and who was asleep, and now and then he lets fall a dry remark. The text is that of the print of 1891, which has many misprints.
+
+THE GLOSSARY
+What the words say, in Arabic: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+القَطّاع
+  الشكل القطاع بفتح القاف وتشديد الطاء: قطعة من دائرة رأسها إما على مركزها وإما على محيطها (الخوارزمي الكاتب، مفاتيح العلوم، ص 230)
+  كل اربعة خطوط مستقيمة يتقاطع كل اثنين منهما ولا يتقاطع اكثر من اثنين على نقطة واحدة فالشكل الحادث منها هو القطاع السطحى (الطوسي، ص 18)
+
+وما توفيقى الا بالله عليه توكلت
+  وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ (القرآن 11:88)
+  والتوكل: إظهار العجز والاعتماد على غيرك (الجوهري، الصحاح 5، 1845)
+
+مبدع
+  الإبداع: إنشاء صنعة بلا احتذاء واقتداء ... وإذا استعمل في الله تعالى فهو إيجاد الشيء بغير آلة ولا مادة ولا زمان ولا مكان (الراغب الأصفهاني، المفردات 1، 110)
+
+ذلك تقدير العزيز العليم
+  وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ (القرآن 36:38)
+
+ركن؛ اركان
+  والركن: ناحية قوية من جبل أو دار، والجمع: أركان ... وأركان الجمل: قواه في أعضائه، ويقال: قوائمه (الخليل، العين 5، 354)
+  هذا الشكل مؤلف من اربعة خطوط غير متوازية ولا متسامتة ... ونحن سميناها باركان الشكل (الطوسي، ص 28)
+
+معطل
+  والتعطيل: الفراغ، ودار معطلة. وبئر معطلة، أي: لا تورد ولا يستقى منها. وكل شيء ترك ضائعا فهو معطل (الخليل، العين 2، 9)
+  كانت ستة من الخطوط الاثنى عشر حدودها وبقيت الستة الباقية معطلة (الطوسي، ص 29)
+
+ضرب؛ شكل؛ اصل؛ فرع
+  سمي هذا الترتيب: الشكل الأول من أشكال القياس (الخوارزمي الكاتب، مفاتيح العلوم، ص 171)
+  وما اشبه هذه الدعاوى باشكال المنطق فان الشكل الاول كالاصل وما عداه كالفروع له (الطوسي، ص 87)
+
+مشوش
+  والوشوشة: كلام في اختلاط، وكذلك التشويش (الخليل، العين 6، 299)
+
+المغنى
+  الباب الثالث فيما يغنى عن الشكل القطاع (أبو نصر بن عراق، المجسطي الشاهي، عند الطوسي، ص 125)
+  يقوم فى معرفة جميع القسى المجهولة مقام الشكل القطاع ويغنى عن اختلاف دعاويها (الطوسي، ص 107)
+
+الجيب
+  الجيب المستوى هو نصف وتر ضعف القوس التي هو جيبها (الخوارزمي الكاتب، مفاتيح العلوم، ص 228)
+  الهند اذا لم يستعملوا غير انصاف الاوتار اوقعوا اسم الكل على النصف تخفيفا فى اللفظ (البيروني، القانون المسعودي، ص 271)
+
+الوتر
+  والوتر بالتحريك: واحد أوتار القوس (الجوهري، الصحاح 2، 842)
+  كل ضلع من مثلث مستقيم الاضلاع تحيط به دائرة يكون وتر القوس ... ولذلك يعبرون عن ذلك الضلع بانها وتر تلك الزاوية (الطوسي، ص 51)
+
+الظل
+  ويسمى بالظل الأول لابتدائه في أول طلوع النير وبالظل المعكوس والمنكوس أيضا لكونه معكوسا في الوضع رأسه إلى تحت (التهانوي، الكشاف 2، 1149)
+  وقطر الظل عندهم هو الخط الشعاعي الواقع بين رأس المقياس ورأس الظل (التهانوي، الكشاف 2، 1332)
+  المراد ههنا من ظل القوس هو ما يفصله قطران يمران بطرفى تلك القوس من العمود الخارج من احد طرفيها على القطر المار بذلك الطرف (الطوسي، ص 126)
+
+تمام؛ تمام من نصف الدور
+  فلنسم قصور القوس عن ربع الدور تماما لها وقصورها عن نصف الدور تتمة لها (البيروني، القانون المسعودي، ص 326)
+
+قطب
+  قطب الرحى ... والقطب: كوكب بين الجدي والفرقدين يدور عليه الفلك (الجوهري، الصحاح 1، 204)
+  والذي نسميه قطب الدائرة هي النقطة التي تكون كل الخطوط الخارجة منها إلى محيط تلك الدائرة متساوية (ابن الهيثم، مقالة في هيئة العالم)
+
+منطقة
+  منطقة البروج هي نطاق البروج ووسط البروج (الخوارزمي الكاتب، مفاتيح العلوم، ص 243)
+
+النسبة المؤلفة
+  وتأليف النسبة عند المهندسين عبارة عن ضرب قدر نسبة في قدر نسبة أخرى لتحصل النسبة المؤلفة (التهانوي، الكشاف 1، 376)
+
+مثناة بالتكرير
+  والنسبة المثناة هي الحاصلة بضربها في نفسها كنصف النصف (التهانوي، الكشاف 2، 1688)
+
+مؤامرة
+  والمؤامرة: عمل تجمع فيه الأوامر الخارجة في مدة أيام الطمع ويوقع السلطان في آخره بإجازة ذلك (الخوارزمي الكاتب، مفاتيح العلوم، ص 83)
+
+هذا خلف
+  والخلف الرديء من القول؛ يقال: هذا خلف من القول أي رديء. ويقال في مثل: سكت ألفا ونطق خلفا (ابن منظور، لسان العرب 9، 85)
+
+عمود
+  العمود: الخط الذي إذا قام على خط آخر أحاط معه بزاوية قائمة (الخوارزمي الكاتب، مفاتيح العلوم، ص 227)
+  وعمود الخباء من خشب قائم في الوسط (الخليل، العين 2، 56)
+
+برهان
+  البرهان: بيان الحجة وإيضاحها (الخليل، العين 4، 49)
+
+TECHNICAL WORDS
+What the author himself says about them, and the English that our edition uses for them.
+-- The book
+الشكل القطاع -> the cutting figure   (Four straight lines, or four arcs of great circles, that cut one another two by two, six points in all. Greek geometry has it in Menelaus and Ptolemy. In our language it is the complete quadrilateral.)
+القطاع السطحى؛ القطاع الكرى -> the plane cutting figure; the spherical cutting figure
+مقالة؛ فصل؛ شكل -> book; chapter; proposition   (A numbered شكل is a proposition; otherwise شكل is a figure.)
+قاعدة؛ تذكرة؛ مقدمة؛ خاتمة -> foundation; reminder; lemma; conclusion   (مقدمة is a lemma where something is proved ahead, otherwise what goes before.)
+صورة؛ نوع -> form; kind   (صورة is also the drawing itself.)
+دعوى؛ اصل؛ فرع؛ لواحق -> claim; root; branch; what follows from it   (A فرع is what we call a corollary. Say root and branch where he sets the two against each other; a numbered فرع is “the first branch”.)
+  ينقسم الى اصل وفرع والاصل هو الدعوى الاولى مرتبة والباقية فروعها (29)
+ضرب -> mood   (As in logic, where every figure of the syllogism has its moods. With numbers ضرب is multiplication.)
+برهانه؛ فاقول، اقول؛ وذلك ما اردناه -> Proof:; I say that; and that is what we wanted
+هذا خلف -> which is absurd
+مؤامرة -> procedure   (The steps of a calculation without the proof.)
+قانون -> rule
+اهل هذا العلم؛ اهل الصناعة؛ القدماء؛ المتأخرون -> the people of this science; the people of the craft; the ancients; the moderns
+المنجمون -> the astronomers
+-- Ratios
+نسبة ا الى ب كنسبة ج الى د -> the ratio of A to B is the ratio of C to D   (Or: A is to B as C is to D, where the sentence runs better.)
+مؤلفة من -> compounded of   (النسبة المؤلفة the compound ratio, النسبة البسيطة a simple ratio, تأليف compounding.)
+تجزية -> splitting   (A ratio is split into ratios.)
+  ويقال النسب انها تنقسم الى نسب اذا كانت النسب متى جزيت بعضها ببعض احدثت نسبا ما (3)
+مقدم؛ تالى -> antecedent; consequent
+حدّ -> term   (Of a ratio. Of an arc or a line: end.)
+قدر النسبة، مقدار النسبة -> the size of the ratio   (The number that gives it.)
+  والعدد السمى للنسبة هو مقدارها (4)
+الواحد -> the unit; one
+لوح؛ حيز -> tablet; side   (The six magnitudes of a compound ratio stand on a tablet; three belong to the first side and three to the second. The product of the one is the product of the other.)
+  اضلاع المجسم الاول اعنى مقادير ا د و بالحيز الاول وهى تقع على القطر (9)
+مسطح؛ مجسم -> rectangle; solid   (The product of two and of three magnitudes.)
+مثناة، مثلثة، مربعة بالتكرير -> taken twice, three times, four times
+بالمساواة المنتظمة؛ بالمساواة المضطربة -> by equality in order; by disturbed equality   (Euclid V.22 and V.23.)
+بالخلاف؛ بالابدال؛ عكس؛ قلب -> inversely; alternately; converse; conversion
+بالتكافى -> reciprocally
+تركيب؛ تفصيل -> composition; separation   (The two claims that Ptolemy proves: in the one the first two terms lie one upon the other, in the other they lie side by side.)
+  احدهما يعرف بتركيب بطلميوس والاخر يعرف بتفصيله (45)
+لوازم؛ تستلزم؛ متلازمة -> what it brings with it; bring with them; go together
+مرتبة؛ مشوشة؛ منعكسة -> in order; jumbled; reversed   (Of the ratios of a claim.)
+-- The figure
+خط -> line   (Also where we would say segment.)
+ركن -> pillar   (Each of the four lines of the figure.)
+الركن المعطل؛ المثلث المعطل -> the idle pillar; the idle triangle   (The three points of one line and the triangle of the other three points: the six segments on them stay out of the compound ratio.)
+يشارك، مشاركة؛ يباين -> is a partner of, partnership; has nothing to do with   (Two of the twelve segments are partners when they can stand in one ratio: they lie on one line, or enclose an angle of a triangle, or lie between the same two pillars.)
+متسامت -> in one straight line
+الزاوية المشتركة؛ زاوية المقدم؛ زاوية التالى -> the shared angle; the angle of the antecedent; the angle of the consequent
+الموازى؛ المتمم -> the parallel; the completing line   (What he draws for the proofs of Book II; المتمم is the middle term that completes the ratio.)
+فصل مشترك -> the line they have in common   (Of two planes.)
+مسقط، موقع العمود -> the foot of the perpendicular
+جهة -> side, direction
+على استقامة -> straight on
+-- Arcs, sines and shadows
+قوس؛ وتر -> arc; chord
+وتر الزاوية؛ يوتر؛ وتر القائمة -> the side that subtends the angle; subtends; the side that subtends the right angle
+جيب -> sine   (Half the chord of twice the arc: a line, not a number.)
+الجيب الاعظم؛ الجيب كله -> the greatest sine; the whole sine   (The sine of a quarter circle, that is, the radius.)
+جيب تمام -> the sine of the complement   (Never cosine.)
+تمام؛ تمامها من نصف الدور -> complement; its complement to the half circle
+ظل -> shadow   (The tangent. He says in V.6 what he means by it.)
+قطر الظل -> the hypotenuse of the shadow
+الظل الاول، المعكوس؛ الظل الثانى، المستوى -> the first, reversed shadow; the second, level shadow
+اصابع؛ اقدام -> fingers; feet
+الشكل المغنى -> the figure that suffices   (The sine theorem: with it one no longer needs the cutting figure. قانون المغنى: the rule of the figure that suffices.)
+الشكل الظلى -> the shadow figure   (The rule of tangents.)
+نقوّسه فى جدول الجيب -> look up its arc in the table of sines
+المحفوظ -> the number kept
+ميل؛ ميل ثانى؛ عرض -> declination; second declination; latitude
+الدور؛ ثمن الدور -> the full circle; an eighth of the circle
+جزء؛ دقيقة -> part; minute   (The circle has 360 parts, the diameter 120.)
+-- The sphere
+الدوائر العظام؛ قسى عظام -> great circles; arcs of great circles
+قطب؛ منطقة؛ مدار -> pole; belt; parallel circle   (The belt of a pole is the great circle halfway between it and the opposite pole.)
+ربع -> quarter   (Of a great circle.)
+بسيط الكرة، سطح الكرة -> the surface of the sphere
+على ... ببعد ضلع المربع -> about ... at the distance of the side of the square   (The side of the square in a great circle is the chord of a quarter.)
+حادة؛ قائمة؛ منفرجة -> acute; right; obtuse
+نصف قطر الكرة -> the radius of the sphere
+
+Titles: كتاب الاصول: Elements; كتاب الاكر، كتابه فى الاكر: Spherics (of Theodosius); كتاب مانالاوس فى الكرات: Menelaus’s book on spheres; المجسطى: Almagest; المجسطى الشاهى: Royal Almagest; مقاليد علم هيئة ما يحدث فى بسيط الكرة: Keys to the Science of the Shapes That Arise on the Surface of the Sphere
+
+Two examples. Somebody is asking the old Persian minister Buzurjmihr about people who cannot get their words out:
+
+وقيل لبزرجمهر بن البختكان الفارسي: أي شيء أستر للعيي؟ قال: عقل يجمله. قالوا: فإن لم يكن له عقل؟ قال: فمال يستره. قالوا: فإن لم يكن له مال؟ قال: فإخوان يعبرون عنه. قالوا: فإن لم يكن له إخوان يعبرون عنه؟ قال: فيكون عييا صامتا. قالوا: فإن لم يكن ذا صمت؟ قال: فموت وحي خير له من أن يكون في دار الحياة.
+
+Someone asked Buzurjmihr, son of al-Bakhtakān, the Persian, "What hides it best when a man can't get his words out?" "Good sense," he said, "that makes it look like grace." "And if he has no sense?" "Then money, to cover it up." "And if he has no money?" "Then friends who speak for him." "And if he has no friends to speak for him?" "Then let him be tongue-tied and quiet." "And if he won't be quiet?" "Then he'd be better off with a quick death than here in the land of the living."
+
+Ibn al-Haytham, who wrote the great book on optics, looks back at the age of sixty-three:
+
+إني لم أزل منذ عهد الصبا مرتابا في اعتقادات هذه الناس المختلفة وتمسك كل فرقة منهم بما تعتقده من الرأي فكنت متشككا في جميعه موقنا بأن الحق واحد وأن الاختلاف فيه إنما هو من جهة السلوك إليه.
+
+Ever since I was a boy I have had my doubts about all the different things that people believe, and about the way every party holds on to its own opinion. I doubted every one of them. But I was certain that the truth is one, and that where people differ, they differ only over the road that leads to it.
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (كل every, جميع all, بعض some, احد one of, لا محالة necessarily, لا يمكن cannot, انما only, فقط only, اما ... واما either ... or, اعظم greater, اصغر smaller, مساو equal). A word that the printer of 1891 has plainly garbled (وحسن for ومن, مثلى for مثلثى, الكافة for الكلفة) is translated as it was meant and entered in the notes as slip, with the right word. A wrong statement, a wrong number or a wrong letter in brackets is translated as it stands and entered in the notes as slip. Where he says nothing but how to calculate, it is a plain rule in English too, with short imperatives. A proof keeps its pace: where he goes step by step, so does your English, and "and" need not stand where he has و only to join his sentences.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. inshallah stays inshallah, الله is God.
+Letters in square brackets name points, lines, arcs, angles and magnitudes, such as [AB]; they have been put into Latin letters for you (ا A, ب B, ج G, د D, ه E, و W, ز Z, ح H, ط T, ى Y, ك K, ل L, م M, ن N, س S, ع O, ف F). Every bracket of the original stands in your English, with the same letters in the same order, as often as in the original: point [A], arc [BD], angle [ABE], the ratio of [AB] to [BG]. A wrong letter in brackets stays as it is and is entered in the notes as slip, with the letters that are meant; look out for them, there are many. Numbers in round brackets, such as (4), count propositions, kinds and cases and stay as they are.
+Many paragraphs of the print run on for a page. Where a book of today would begin a new paragraph, write ¶ and behind it, in braces, the first four words of the original at that place, copied exactly as they stand in the input, brackets included: ... has been proved. ¶{واما ان كان الوتر} But if the chord ... Do this only inside long paragraphs, at real steps of the thought.
+A heading is translated as a heading. A table comes as lines that begin with TH: (its head) or T: (a row), the cells divided by |. Answer with the same rows and the same number of cells in each, everything on one line, the rows divided by //; the letters stay, words are translated and kept short.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with its place in the book in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle), formula (for every theorem, claim, branch or rule about ratios, lines, arcs, angles, sines or shadows that he states; not for the steps of a proof, not for definitions, counts and classifications, and only once for each: under "what you wrote" its statement in the notation of today, in LaTeX with his letters and one line long, arcs and lines named by their letters alone, an angle by the letter of its vertex, \sin for the sine, \cos for the sine of the complement, \tan for the shadow, for instance \frac{\sin BD}{\sin DA}=\frac{\sin BZ}{\sin ZE}\cdot\frac{\sin EG}{\sin GA}, and as reason in a few words what it is, for instance Menelaus's theorem). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. A name is as long in your English as it is at that place in the original: where he writes only Abū Naṣr, you write Abū Naṣr. Names stand in the form usual in English (Naṣīr al-Dīn al-Ṭūsī; Euclid; Menelaus; Theodosius; Ptolemy; Thābit ibn Qurra; Ḥusām al-Dīn ʿAlī ibn Faḍl Allāh al-Sālār; the emir Abū Naṣr ibn ʿIrāq; Abū al-Rayḥān al-Bīrūnī, whom he calls master; Abū al-Wafāʾ Muḥammad ibn Muḥammad al-Būzjānī; Abū Maḥmūd Ḥāmid ibn al-Khiḍr al-Khujandī; Abū al-Faḍl al-Tabrīzī, as the print has it; Abū Jaʿfar al-Khāzin; Kūshyār ibn Labbān al-Jīlī; the copyist ʿAbd al-Kāfī ibn ʿAbd al-Majīd ibn ʿUbayd Allāh). American spelling.

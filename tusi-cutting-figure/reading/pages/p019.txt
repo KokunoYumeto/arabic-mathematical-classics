@@ -1,0 +1,23 @@
+¶ثم ليقطع الخطوط الثلثة خط رابع مثلها وهو خط [ه ج] وليقطع خط
+[ا ج] على نقطة [ج] وليقطع خط [ا ب] على نقطة [ه] ولا يخلو اما ان تقع نقطة
+[ه] خارجة عما بين [ا ب] الى ما يلى [ا] او تقع خارجة الى ما يلى [ب] فتصير كل
+واحدة من الصور الثلث على ثلث صور ويصير الجميع تسعة على هذا المثال
+# (انواع الصورة الاولى)
+F: four lines cutting one another, right figure of the row | ا ب ج ء ه
+F: four lines cutting one another, middle figure of the row | ا ب ج ء ه
+F: four lines cutting one another, left figure of the row | ا ب ج ء ه
+# (انواع الصورة الثانية)
+F: four lines cutting one another, right figure of the row | ا ب ج ء ه
+F: four lines cutting one another, middle figure of the row | ا ب ج ء ه
+F: four lines cutting one another, left figure of the row | ا ب ج ء ه
+# (انواع الصورت الثالثة)
+F: four lines cutting one another, right figure of the row | ا ب ج ء ه
+F: four lines cutting one another, middle figure of the row | ا ب ج ء ه
+F: four lines cutting one another, left figure of the row | ا ب ج ء ه
+¶وقد اعتبر التقاطع فى هذه الصور بين خطى [ا ب] [ا ج] وبين خطى [ا ب]
+[ب ء] وبين خطى [ا ج] [ج ه] وبقى اعتباره بين خطى [ب ء] [ج ه] وليكن على
+[ر] وهذا التقاطع فى النوع الاول من الصورة الاولى وفى النوع الثالث من
+الصورة الثانية ففى النوع الثانى من الصورة الثانية يمكن ان يقع فى احد جهتى
+[ب] و [ء] ويختلف بحسبه الشكل وفى باقى الوجوه لا يمكن ان يقع الا على
+واحد فانه فى ثانى الصورتين الاولى والثانية وفى اول الثالثة يجب ان يقع
+هذا التقاطع فيما بين [ب] و [ء] وفى ثالث الاولى والثالثة واول الثانية يجب

@@ -1,0 +1,15 @@
+% Nasir al-Din al-Tusi, On the Cutting Figure. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[10pt]{article}
+\usepackage[a4paper,left=20mm,right=20mm,top=22mm,bottom=20mm,headheight=16pt,headsep=11pt,footskip=24pt]{geometry}
+\input{preamble}
+\hypersetup{pdftitle={al-Ṭūsī, On the Cutting Figure: English translation (Kitāb al-shakl al-qaṭṭāʿ, 1260)},pdfauthor={Naṣīr al-Dīn al-Ṭūsī},pdfsubject={Trigonometry; the complete quadrilateral in the plane and on the sphere; the sine theorem and the rule of tangents},pdfkeywords={al-Tusi, Nasir al-Din; shakl al-qatta'; Menelaus's theorem; spherical trigonometry; sine theorem; 1260},pdflang={en}}
+\Bothfalse\geometry{left=36mm,right=36mm}
+\begin{document}
+\pagestyle{tusi}
+\input{front}
+\ifBoth\begin{paracol}{2}\fi
+\input{body}
+\ifBoth\end{paracol}\fi
+\input{backmatter}
+\end{document}

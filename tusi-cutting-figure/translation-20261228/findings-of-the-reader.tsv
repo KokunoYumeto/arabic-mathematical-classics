@@ -1,0 +1,34 @@
+passage	kind	English	proposal	reason
+P0035	meaning	from the ratio of [D] to [E], second split the ratio of [D] to [E]	from the ratio of [D] to [E], we first split the ratio of [D] to [E]	اولا is "first"; nothing comes before this step
+P0075	meaning	We have set both sides out in the following table.	We have set them out in the following table.	The table sets out the nine cases, not the two sides
+P0080	slip	T: [H] | [D] | [Z]	T: [H] | [G] | [D] | [Z]	[G] is missing; both proofs use it between [H] and [D]
+P0221	unclear	as we shall show, inshallah, exalted is He.	as we shall show, God Most High willing.	"inshallah, exalted is He" does not hang together in English
+P0233	term	Identifying the terms in the moods of the third claim	Determining the terms of the moods of the third claim	Same wording as the headings of chapters 3 and 4
+P0267	slip	in the second from the similarity of triangles [ABH] and [ADG]	in the second from the similarity of triangles [EBH] and [EZG]	[HG]:[EG]=[BZ]:[ZE] needs these; [ABH], [ADG] give the compound ratio
+P0297	slip	Clearly, they are the perpendiculars of the arcs.	Clearly, they are the sines of the arcs.	Read جيبا for عمودا; P0299 and P0303 say sines
+P0306	unclear	But if neither arc, or one of them, has a sine because it is a half circle or a full circle, there can be no claim on this basis.	But if one or both of the arcs have no sine, being a half circle or a full circle, there can be no claim on this basis.	Old sentence seems to say that a half circle has a sine
+P0354	slip	take the difference between the result for the second term and the sine of the complement	take the difference between the scaled consequent and the sine of the complement	الثانى is a misprint for التالى; same quantity as before
+P0356	slip	the antecedent (chord [GZ]) and the consequent	the antecedent (chord [GB]) and the consequent	Antecedent is chord GB throughout; Z is no end of it
+P0356	unclear	By that root (chord [AB]) divide the product of the antecedent, the radius, and sixty, multiplying the antecedent by sixty.	Divide the product of the antecedent and the radius, sixty, by that root (chord [AB]).	Reads as three factors; only antecedent times sixty is meant
+P0385	slip	T: (2) | [D] | [B] | [Z] | [GTSB] | [D]	T: (2) | [D] | [B] | [Z] | [OEDZ] | [D]	Order D, B, Z gives OEDZ in P0383, case (5)
+P0385	slip	T: - | - | [Z] | [B] | [OEDZ] | [Z]	T: - | - | [Z] | [B] | [GDSB] | [Z]	Order D, Z, B gives GDSB in P0383, case (6)
+P0399	term	six kinds in the second division	six kinds in the second class	قسم is “class” in P0381 and P0386
+P0399	unclear	it would not be parallel to [HG] either, since the latter is parallel to that line.	it would not be parallel to [HG] either, since [HG] is parallel to [DZ].	“The latter” and “that line” must be puzzled out
+P0403	slip	If point [Z] is at the second angle and point [B] at the shared angle	If point [B] is at the second angle and point [Z] at the shared angle	Order D, B, Z gives OEDZ in P0383, case (5)
+P0412	slip	similarity of triangles [BDZ] and [BKT]	similarity of triangles [BDZ] and [DKT]	Chords BD, ZD are extended past D to T, K
+P0418	term	the kind that falls in the third division	the kind that falls in the third class	قسم is “class” in P0381 and P0386
+P0498	slip	A triangle with acute angles and one obtuse angle can fall	A triangle with two acute angles and one obtuse angle can fall	Read حادتان for حادات; a triangle has three angles
+P0502	slip	so I have put the ones that differ most later, to make this book	so I have chosen the ones that differ most, to make this book	Read فاخترت for فاخرت: he selects, for completeness with brevity
+P0550	slip	draw from it the radii [ZB], [ZG], [ZD], [ZT], and [ZK]	draw from it the radii [ZB], [ZG], [ZD], [ZE], [ZT], and [ZK]	[ZE] is missing, yet the proof uses it as a radius
+P0557	slip	Abū al-Faḍl al-Tabrīzī	Abū al-ʿAbbās al-Faḍl al-Nayrīzī	Almagest commentator is al-Nayrīzī; التبريزى misreads النيريزى; name from memory
+P0563	slip	reckoned using the sine of angle [G]	reckoned according to angle [G]	لجيب is a misprint for بحسب; angle [G] sets the greatest declination
+P0570	slip	sometimes in nine parts or six and a half	sometimes in seven parts or six and a half	Read سبعة for تسعة: the gnomon has seven or 6½ feet
+P0570	slip	In the first ratio, one is to [B]	In the first division, one is to [B]	Read القسمة الاولى for النسبة الاولى, matching the second division
+P0587	meaning	with their corresponding angles at [A] equal	with their vertically opposite angles at [A] equal	المتقابلتان: [D] lies in plane [AG], [E] in plane [AB]
+P0601	slip	just as the figure that suffices goes back to his separation	just as the figure that suffices goes back to his composition	Read تركيبه: sine theorem comes from composition; تفصيل is printed twice
+P0618	meaning	What holds for this branch holds for its counterpart in the figure that suffices.	What holds for its counterpart in the figure that suffices holds for this branch as well.	Direction reversed: this branch is judged like its earlier counterpart
+P0656	unclear	complete the cutting figure [EZ] [AB]	complete the cutting figure [EZAB]	One figure of four letters, as [BEZA] in P0662
+P0662	slip	until the two quarters [BE] and [BD] are complete	until the two quarters [BD] and [BE] are complete	Order reversed: [D] lies on [BA], [E] on [BG]
+P0662	slip	are found as in the fourth mood	are found as in the fifth mood	[AD] lies between angle [A] and the right angle [D]
+P0694	slip	angles [EHK] and [ZTL] are right	angles [EKH] and [ZLT] are right	[EK], [ZL] are perpendicular to the plane; right angles at [K], [L]
+P0694	remark	[EGK]	Read [EHK]; its right angle is at [K], the foot of the perpendicular from [E].	Correction [EHK] is right, but the right angle is not at [H]

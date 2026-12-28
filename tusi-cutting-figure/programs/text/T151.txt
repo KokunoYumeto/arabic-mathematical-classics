@@ -1,0 +1,17 @@
+الى جيب زاوية [ب] كنسبة جيب ضلع [ب ج] الى ضلع [ا ج] ضلع [ا ج]
+F: right figure, triangle of arcs with the arc ا ء falling inside | ا ب ء ج
+F: middle figure, triangle of arcs with the arc ا ء falling outside beyond ج | ا ب ج ء
+F: left figure, triangle of arcs with the arc ا ء falling outside beyond ب | ا ء ب ج
+معلوما وعلى الوجه العام نخرج من [ج] قوس [ج ء] القائمة على [ا ب] فى مثلث
+[ج ب ء] من معرفة [ب ج] وزاوية [ب] كما بين فى الضروب المذكورة وفى مثلث
+F: right figure, triangle of arcs with the arc ج ء falling inside | ج ا ء ب
+F: middle figure, triangle of arcs with the arc ج ء falling outside beyond ب | ج ا ب ء
+F: left figure, triangle of arcs with the arc ج ء falling outside beyond ا | ج ء ا ب
+[ا ج ء] من معرفة زاوية [ا] وضلع [ء ج] كما بين فى الضرب الثالث باقى الاضلاع
+والزوايا معلومة فتصير المطالب حاصلة كما مر
+¶ وبوجه آخر نخرج [ج ا] [ج ب] الى ان يصيرا عند [ء] [ه] ربعين ونتمم
+قطاع [ه ج ر ب] ونتعرف ضلع [ا ج] بمثل ما مر ثم زاوية [ج] وضلع [ا ب]
+كما بين فى الضرب الثانى من هذه الضروب فلا نطول الكلام باعادته وفى هذه
+F: triangle of arcs ج ه ء with the arc ا ب ر crossing ج ء at ب and meeting ه ء produced at ر | ج ا ب ر ه ء
+القطاعات ان كان الضلعان اللذان نخرجهما الى الربع او احدهما اعظم من الربع
+نفصل مما هو اعظم من الربع ربعا ونرسم قوسا تمر بالطرفين الذين عندهما يتم

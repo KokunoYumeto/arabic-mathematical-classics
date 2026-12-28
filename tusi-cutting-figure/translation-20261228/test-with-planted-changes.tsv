@@ -1,0 +1,65 @@
+passage	right	changed to	found
+P0035	first	second	yes
+P0051	sides	angles	yes
+P0054	consequent	antecedent	yes
+P0058	either	both	yes
+P0064	antecedent	consequent	yes
+P0094	outside	inside	yes
+P0111	second	third	yes
+P0129	[EZ]	[DZ]	yes
+P0151	[GA]	[GN]	yes
+P0225	antecedent	consequent	yes
+P0234	[GE]	[ZE]	yes
+P0256	consequent	antecedent	yes
+P0260	[ZE]	[AE]	yes
+P0268	first	second	yes
+P0271	parallel	perpendicular	yes
+P0276	second	third	yes
+P0297	chord	arc	yes
+P0306	first	second	yes
+P0317	sides	angles	yes
+P0323	[TB]	[AB]	yes
+P0334	[HZ]	[HA]	yes
+P0338	[AG]	[AZ]	yes
+P0342	sum	difference	yes
+P0354	antecedent	consequent	yes
+P0356	sum	difference	yes
+P0367	[BK]	[BA]	yes
+P0370	parallel	perpendicular	yes
+P0378	only	(taken out)	no
+P0384	second	third	yes
+P0388	chord	arc	yes
+P0403	[SB]	[ZB]	yes
+P0406	[BT]	[BE]	yes
+P0432	[EGD]	[EAD]	yes
+P0436	[DBE]	[TBE]	yes
+P0440	sides	angles	yes
+P0444	smaller	greater	yes
+P0461	[ABG]	[DBG]	yes
+P0476	a quarter	a half circle	yes
+P0478	greater	smaller	yes
+P0480	obtuse	acute	yes
+P0497	a quarter	a half circle	yes
+P0498	greater	smaller	yes
+P0505	sum	difference	yes
+P0517	perpendicular	parallel	yes
+P0523	parallel	perpendicular	yes
+P0526	[TK]	[BK]	yes
+P0537	[HM]	[HT]	yes
+P0541	[ED]	[BD]	yes
+P0548	second	third	yes
+P0550	[BG]	[BZ]	yes
+P0554	sine of the complement of	sine of	yes
+P0564	only	(taken out)	no
+P0570	shadow of the complement	shadow	yes
+P0577	[ZD]	[GD]	yes
+P0590	[DK]	[LK]	yes
+P0601	separation	composition	yes
+P0624	multiply	divide	yes
+P0625	greater	smaller	yes
+P0647	[BG]	[BA]	yes
+P0662	[GE]	[BE]	yes
+P0665	sides	angles	yes
+P0675	not	(taken out)	yes
+P0683	[TK]	[TZ]	yes
+P0697	perpendicular	parallel	yes

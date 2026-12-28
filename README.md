@@ -1,0 +1,34 @@
+# Arabic mathematical classics
+
+**[بالعربية](README.ar.md)**
+
+Mathematics and astronomy that was written in Arabic: whole books, in Arabic and English. The Arabic is typed from a printed edition and checked against its scan. The English is translated from the Arabic and stands beside it, paragraph by paragraph.
+
+| Book | Read it |
+|---|---|
+| **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 188 pages<br>[English](tusi-cutting-figure-en.pdf), 119 pages<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
+
+Take four straight lines of which every two cut each other. They make a figure with six points and twelve lines between them, and each ratio between two of these lines is compounded of two others. The same is true on the sphere of four arcs of great circles, if one takes the sines of the arcs. For some nine hundred years this figure, today the complete quadrilateral, was the tool with which astronomers calculated triangles on the sphere. Al-Ṭūsī follows it to the last case. Then he puts something easier in its place: the sine theorem and the rule of tangents, with the proofs of the people who found them. His book is regarded as the first that treats trigonometry as a subject of its own.
+
+The book in two languages also has his main theorems in today's notation, all 280 figures drawn anew, a glossary of his words, what the old Arabic books say about 21 of them, a list of the 406 places where the print was corrected, and an account of how the English was made.
+
+Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) and [al-battani](https://github.com/KokunoYumeto/al-battani). The next book here will be al-Bīrūnī's *al-Qānūn al-Masʿūdī* (1030).
+
+**Have you found a mistake, or do you know a better word? Write an [issue](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues), in Arabic or in English.**
+
+## Who did the work
+
+The transcription, the translation, the drawings and the books were made by AI models, under the coordination of Floris Alderliefste: Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) and GPT-6.2 Sol (OpenAI). Each book says which model did what, with its effort setting, and its folder has the instructions they were given and every change that was made.
+
+## Rights
+
+The works and the old editions they are taken from are in the public domain. Where we hold rights in the AI-produced transcription, translation, corrections, drawings and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). These parts have licences of their own and are not covered by CC0:
+
+- the sentences of the old authors in the glossaries, which come from the texts of [OpenITI](https://github.com/OpenITI) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); the verses of the Qurʾān come unchanged from [Tanzil](https://tanzil.net) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/));
+- the outlines of the Arabic letters in the LaTeX sources, which are those of the font [Amiri](https://github.com/aliftype/amiri) (SIL Open Font License 1.1, whose text stands at the top of the file).
+
+The books are published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in a work and object to its publication here, please open an issue and we will take it down.
+
+---
+
+[Sponsor this work](https://github.com/sponsors/KokunoYumeto)

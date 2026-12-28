@@ -1,9 +1,12 @@
 # -*- coding: utf-8 -*-
 """al-Tusi, On the Cutting Figure: the book in two columns (Arabic and English) and the English by itself.
-  python -B -X utf8 make_book.py [--tex] [--passes=N] [en|both]      reads tr/final.json, fig/drawn.json, tr/corrections.tsv, back.py; writes src/*.tex, sets in build/      Claude Opus 5.6 at effort max, 28 December 2026"""
+  python -B -X utf8 make_book.py [--tex] [--passes=N] [en|both] [--hexagon]      reads tr/final.json, fig/drawn.json, tr/corrections.tsv, back.py; writes src/*.tex, sets in build/      Claude Opus 5.6 at effort max, 28 December 2026"""
 import json, re, sys, shutil, subprocess, time, importlib.util as iu; from pathlib import Path
 H = Path(__file__).resolve().parent; SRC = H / 'src'; BUILD = H / 'build'; TR = H.parent / 'tr'; B = json.load(open(TR / 'final.json', encoding='utf-8')); D = json.load(open(H.parent / 'fig/drawn.json', encoding='utf-8'))
 s_ = iu.spec_from_file_location('rcommon', H.parent / 'lib/common.py'); rc = iu.module_from_spec(s_); s_.loader.exec_module(rc)
+if '--hexagon' in sys.argv:      # the copy for Hexagon has its own folder; back.py leaves out what is not free everywhere
+    OLD, SRC, BUILD = SRC, H / 'hexagon/src', H / 'hexagon/build'; SRC.mkdir(parents=True, exist_ok=True)
+    for f in ('style.tex', 'figstyle.tex', 'preamble.tex', 'tusi-ar-en.tex', 'glyphsource.sty', 'figures.tex'): shutil.copyfile(OLD / f, SRC / f)
 LAT = dict(zip('ABGDEWZHTYKLMNSOF', 'ابجدهوزحطيكلمنسعف')); ONES = 'ابجدهوزحطي'; pdf = rc.pdfstr
 def abjad(n): return ONES[n - 1] if n <= 10 else 'ي' + ONES[n - 11] if n < 20 else 'كا'
 def digits(n): return str(n).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
@@ -220,4 +223,4 @@ def run(which, n):
 if __name__ == '__main__':
     a = sys.argv[1:]; write(None); n = int(next((x.split('=')[1] for x in a if x.startswith('--passes=')), 2))
     if '--tex' not in a:
-        for w in (['tusi-ar-en'] if 'both' in a else ['tusi-en'] if 'en' in a else ['tusi-ar-en', 'tusi-en']): run(w, n)
+        for w in (['tusi-ar-en'] if 'both' in a or '--hexagon' in a else ['tusi-en'] if 'en' in a else ['tusi-ar-en', 'tusi-en']): run(w, n)

@@ -18,7 +18,9 @@ From the edition of Constantinople, 1891: *Traité du quadrilatère attribué à
 
 **The English.** How it was made, with the whole instruction, every change and the test of the reading: [translation-20261228](translation-20261228/).
 
-We know of no older English translation of the whole book. In May 2026 we had put a digest of 22 pages online in [modern-latex-manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts). It was made from the French, its Arabic is not al-Ṭūsī's, and it contains things he does not say. This edition replaces it.
+We know of no older English translation of the whole book. There are the French one, printed with the Arabic in 1891, and a Russian one by G. D. Mamedbeili and B. A. Rozenfeld (Baku 1952), which we have not seen. We found no typed text of the Arabic.
+
+In May 2026 we had put a digest of 22 pages online in [modern-latex-manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts). It was made from the French, its Arabic is not al-Ṭūsī's, and it contains things he does not say. This edition replaces it.
 
 ## The files
 

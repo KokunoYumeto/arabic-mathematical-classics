@@ -20,6 +20,12 @@ Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-pu
 
 The transcription, the translation, the drawings and the books were made by AI models, under the coordination of Floris Alderliefste: Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) and GPT-6.2 Sol (OpenAI). Each book says which model did what, with its effort setting, and its folder has the instructions they were given and every change that was made.
 
+## The word list, and an invitation to check it
+
+The words were chosen before the translation: [`glossary.tsv`](tusi-cutting-figure/glossary.tsv). It does not stand alone: [the Arabic words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/arabic.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ. The old sentences that show what the words meant are in [`quotations.tsv`](tusi-cutting-figure/quotations.tsv).
+
+Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
+
 ## Rights
 
 The works and the old editions they are taken from are in the public domain. Where we hold rights in the AI-produced transcription, translation, corrections, drawings and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). These parts have licences of their own and are not covered by CC0:

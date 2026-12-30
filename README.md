@@ -2,17 +2,20 @@
 
 **[بالعربية](README.ar.md)**
 
-**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub) (EPUB, 3.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+**For the phone** (al-Ṭūsī)**:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub) (EPUB, 3.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
-Mathematics and astronomy that was written in Arabic: whole books, in Arabic and English. The Arabic is typed from a printed edition and checked against its scan. The English is translated from the Arabic and stands beside it, paragraph by paragraph.
+Mathematics and astronomy that was written in Arabic: whole books, in Arabic and English. The Arabic is typed from a printed edition or from the pictures of a manuscript and checked against them. The English is translated from the Arabic and goes with it, paragraph by paragraph.
 
 | Book | Read it |
 |---|---|
 | **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 188 pages<br>[English](tusi-cutting-figure-en.pdf), 119 pages<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
+| **الرسالة المحيطية**<br>Jamshīd al-Kāshī, *The Treatise on the Circumference* (1424) | [Arabic and English](kashi-circumference-ar-en.pdf), 133 pages<br>[the text and all tables as data, the programs, and how it was made](kashi-circumference/) |
 
 Take four straight lines of which every two cut each other. They make a figure with six points and twelve lines between them, and each ratio between two of these lines is compounded of two others. The same is true on the sphere of four arcs of great circles, if one takes the sines of the arcs. For some nine hundred years this figure, today the complete quadrilateral, was the tool with which astronomers calculated triangles on the sphere. Al-Ṭūsī follows it to the last case. Then he puts something easier in its place: the sine theorem and the rule of tangents, with the proofs of the people who found them. His book is regarded as the first that treats trigonometry as a subject of its own.
 
 The book in two languages also has his main theorems in today's notation, all 280 figures drawn anew, a glossary of his words, what the old Arabic books say about 21 of them, a list of the 406 places where the print was corrected, and an account of how the English was made.
+
+Al-Kāshī calculates the circumference of the circle from a polygon with 805,306,368 sides. The way there is a chain of 28 square roots, each to twenty places in sixties. He wrote every one of them down with its tests, and in this edition they stand cell by cell as in the manuscript. The result, 6.2831853071795865 for the radius one, is right in all digits. In the same treatise he explains decimal fractions, which he calls his own invention, and proves that two famous predecessors had a chord wrong. The book has 195 notes, a glossary, and the list of the places where the manuscripts differ. Paul Luckey translated the treatise into German (1953), Boris Rosenfeld and Adolf Yushkevich into Russian (1954), Mohammad K. Azarian two parts of it into English (2004, 2009); a complete English translation before this one is not known to us.
 
 Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) and [al-battani](https://github.com/KokunoYumeto/al-battani). The next book here will be al-Bīrūnī's *al-Qānūn al-Masʿūdī* (1030); its Arabic text, 1,480 pages, is here already [as a draft](biruni-masudi-canon/).
 
@@ -20,11 +23,11 @@ Al-Khwārizmī and al-Battānī have repositories of their own: [al-khwarizmi-pu
 
 ## Who did the work
 
-The transcription, the translation, the drawings and the books were made by AI models, under the coordination of Floris Alderliefste: Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) and GPT-6.2 Sol (OpenAI). Each book says which model did what, with its effort setting, and its folder has the instructions they were given and every change that was made.
+The transcription, the translation, the drawings and the books were made by AI models, under the coordination of Floris Alderliefste: Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic), GPT-6.2 Sol (OpenAI), and Gemini 4 Carbon (Google). Each book says which model did what, with its effort setting, and its folder has the instructions they were given and every change that was made.
 
 ## The word list, and an invitation to check it
 
-The words were chosen before the translation: [`glossary.tsv`](tusi-cutting-figure/glossary.tsv). It does not stand alone: [the Arabic words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/arabic.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ. The old sentences that show what the words meant are in [`quotations.tsv`](tusi-cutting-figure/quotations.tsv).
+The words were chosen before the translation: `glossary.tsv` for [al-Ṭūsī](tusi-cutting-figure/glossary.tsv) and for [al-Kāshī](kashi-circumference/glossary.tsv). It does not stand alone: [the Arabic words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/arabic.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ. The old sentences that show what the words meant are in [`quotations.tsv`](tusi-cutting-figure/quotations.tsv).
 
 Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
 

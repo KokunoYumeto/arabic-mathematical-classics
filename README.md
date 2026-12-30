@@ -10,7 +10,7 @@ Mathematics and astronomy that was written in Arabic: whole books, in Arabic and
 
 | Book | Read it |
 |---|---|
-| **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 188 pages<br>[English](tusi-cutting-figure-en.pdf), 119 pages<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
+| **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 188 pages<br>[English](tusi-cutting-figure-en.pdf), 119 pages<br>on Hexagon: [2612.10088](https://hexagonmath.org/abs/2612.10088)<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
 | **الرسالة المحيطية**<br>Jamshīd al-Kāshī, *The Treatise on the Circumference* (1424) | [Arabic and English](kashi-circumference-ar-en.pdf), 133 pages<br>[the text and all tables as data, the programs, and how it was made](kashi-circumference/) |
 
 Take four straight lines of which every two cut each other. They make a figure with six points and twelve lines between them, and each ratio between two of these lines is compounded of two others. The same is true on the sphere of four arcs of great circles, if one takes the sines of the arcs. For some nine hundred years this figure, today the complete quadrilateral, was the tool with which astronomers calculated triangles on the sphere. Al-Ṭūsī follows it to the last case. Then he puts something easier in its place: the sine theorem and the rule of tangents, with the proofs of the people who found them. His book is regarded as the first that treats trigonometry as a subject of its own.

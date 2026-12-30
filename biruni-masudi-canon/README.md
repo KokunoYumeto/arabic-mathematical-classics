@@ -2,7 +2,7 @@
 
 > **How the English was checked.** OpenAI GPT-6.2 Sol (reasoning effort max) translated the whole book from the Arabic in December 2026. Seventeen readers, Claude Opus 5.6 (effort medium), read the English beside the Arabic; 138 mistakes had been hidden in their copies to measure the reading, and they found 133. Forty-five more (effort high) compared the Arabic text and the 85,261 cells of the tables with a manuscript of 1108, and forty-two (effort medium) compared the text line by line with the copies of 1082 and 1167. Claude Opus 5.6 (effort max) decided every finding, calculated the examples and the tables again, drew the figures, and revised the English. Ten readers went through the finished English once more. No person has checked all of it yet. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
 
-[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,289 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 752 pages
+[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,288 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 752 pages
 
 About 1030 al-Bīrūnī gave the sultan of Ghazna a book that holds all of astronomy as it was known from Greece, India, Iran, and the lands of Islam: eleven treatises, 516 tables, 287 drawings. He takes nothing on trust. He reports what others measured and what he measured himself, gives the reason for every calculation, and says where he does not know. This is, as far as we could find, the first complete English translation.
 

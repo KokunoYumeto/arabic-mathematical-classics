@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """The pages of the Canon before and after the text, the author's own list of chapters, the word list.      Claude Opus 5.6 at effort max, 30 December 2026"""
-import re; import data as D, glossary as G
+import re, sys; import data as D, glossary as G
 OV = {(2, 9, 0): 'The fast and the feasts of the Christians', (6, 6, 0): 'The sun’s mean motion, and the way Ptolemy derived it', (7, 7, 1): 'What requires a circle of the apogee for the moon, and how far its center is from the center of the world', (7, 11, 1): 'Finding the diameters of the two luminaries and of the earth’s shadow',
  (8, 14, 1): 'When the crescent can be seen', (8, 14, 2): 'The crescent’s azimuth and its horns, and how to aim the sighting tube at it', (9, 6, 0): 'Their positions relative to the sun, and their conditions', (9, 7, 0): 'The rising of the fixed stars and their disappearance',
  (10, 2, 0): 'How Ptolemy found out about the apogees and the epicycles of the two lower planets and the motions on them', (10, 2, 1): 'The apogee and its shift', (10, 2, 2): 'How far the center of the motion lies from the center of the world', (10, 2, 3): 'Finding the radius of the epicycle and correcting the anomaly on it',
@@ -19,8 +19,9 @@ def own_list():
 
 
 LIST = own_list(); NW = {2: 'two', 3: 'three', 5: 'five'}
-def own_lines(tex):
-    """his list of chapters as lines of LaTeX"""
+def own_lines(tex, keys):
+    """his list of chapters as lines of LaTeX; every line is a link to its chapter or section, with the page. keys: the anchors of the chapters"""
+    to = lambda m, b=0, f=0: next(k for k in ('c%d-%d-%d' % (m, b, f), 'c%d-%d' % (m, b), 't%d' % m, 'preface') if k in keys or k == 'preface')      # preface: only in a trial with single treatises
     o = []; L = [u for u in D.UNITS if u.get('front') and u['kind'] == 'l']; secs = {}
     for u in L:
         if u['f']: secs[u['m'], u['b']] = max(secs.get((u['m'], u['b']), 0), u['f'])
@@ -29,16 +30,17 @@ def own_lines(tex):
         if not u.get('front') or u['n'] < 5: continue
         if u['kind'] == 'h':
             t = re.sub(r'\s+', ' ', D.EN[u['n']])
-            if t.startswith('Chapters'): o.append(r'\OwH{\AtKey{e%d}%s}' % (u['n'], tex(t)))
+            if t.startswith('Chapters'): o.append(r'\OwH{\AtKey{e%d}%s}{%s}' % (u['n'], tex(t), to(int(re.search(r'\d+', t)[0]))))
             else: o.append(r'\OwE{\AtKey{e%d}%s}' % (u['n'], tex(t)))
         else:
             k = (u['m'], u['b'], u['f']); t = LIST.get(k) or LIST.get(k[:2] + (0,)); assert t, k; s = secs.get(k[:2], 0)
-            o.append(r'\Ow{%s}{%d}{\AtKey{e%d}%s}' % ('5' if u['f'] else '0', u['f'] or u['b'], u['n'], tex(t.rstrip('.') + (', in %s sections' % NW[s] if s and not u['f'] else ''))))
-    return [r'\begin{multicols}{2}\raggedcolumns\OwH{Chapters of Treatise 1}'] + o + [r'\end{multicols}']
-def preface(tex):
+            o.append(r'\Ow{%s}{%d}{\AtKey{e%d}}{%s}{%s}' % ('5' if u['f'] else '0', u['f'] or u['b'], u['n'], tex(t.rstrip('.') + (', in %s sections' % NW[s] if s and not u['f'] and 'sections' not in t else '')), to(*k)))
+    return [r'\begin{multicols}{2}\raggedcolumns\OwH{Chapters of Treatise 1}{t1}'] + o + [r'\end{multicols}']
+def preface(tex, keys):
+    AR_ = 'e' if '--en' in sys.argv else 'o'      # the English book has no Arabic to go to
     Q = [r'\Ptitle{preface}{Preface}{THE CANON OF MASʿŪD}{The author’s preface and his list of chapters}{}{}'] + [r'\Close{\AtKey{e%d}%s}' % (n, tex(D.EN[n])) for n in (1, 2)]
-    for j, q in enumerate(D.paras(3)): Q.append(r'\Pr{\AtKey{e3}}{\hyperlink{o3}{\color{Ochre}3}}{%s}' % tex(q) if not j else r'\Pn{}{%s}' % tex(q))
-    return Q + [r'\Pr{\AtKey{e4}}{\hyperlink{o4}{\color{Ochre}4}}{%s}' % tex(re.sub(r' Chapters of Treatise 1$', '', re.sub(r'\s+', ' ', D.EN[4])))] + own_lines(tex)
+    for j, q in enumerate(D.paras(3)): Q.append(r'\Pr{\AtKey{e3}}{\hyperlink{%s3}{\color{Ochre}3}}{%s}' % (AR_, tex(q)) if not j else r'\Pn{}{%s}' % tex(q))
+    return Q + [r'\Pr{\AtKey{e4}}{\hyperlink{%s4}{\color{Ochre}4}}{%s}' % (AR_, tex(re.sub(r' Chapters of Treatise 1$', '', re.sub(r'\s+', ' ', D.EN[4]))))] + own_lines(tex, keys)
 
 
 ORIGINAL = r'''\Ptitle{original}{The Arabic text}{AFTER THE TEXT}{The Arabic text}{}{}
@@ -72,12 +74,13 @@ def words(tex, SA):
 
 
 import pages as P
+IN = {}      # passage of a table -> the first passage of its group, where the anchor stands (filled by make_book.py)
 def tp(tex, s, **kw):
     """one of our own pages -> LaTeX: @1274 a passage as a link, [words](address), @LETTERS@"""
     K = []
     def keep(x): K.append(x); return 'QZK%dQZ' % (len(K) - 1)
     for a, b in kw.items(): s = s.replace('@%s@' % a, str(b))
-    s = s.replace('@LETTERS@', ', '.join('%s %s' % (a, b) for a, b in zip('ABGDEZHTYKLMNSOFC', 'ابجدهزحطىكلمنسعفص'))); s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', lambda m: keep(r'\href{%s}{%s}' % (m[2].replace('%', r'\%').replace('#', r'\#'), tex(m[1]))), s); s = re.sub(r'@(\d+)', lambda m: '@%s%s{%s}' % ('b' if D.U[int(m[1])]['kind'] == 't' else 'e', m[1], m[1]), s)
+    s = s.replace('@LETTERS@', ', '.join('%s %s' % (a, b) for a, b in zip('ABGDEZHTYKLMNSOFC', 'ابجدهزحطىكلمنسعفص'))); s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', lambda m: keep(r'\href{%s}{%s}' % (m[2].replace('%', r'\%').replace('#', r'\#'), tex(m[1]))), s); s = re.sub(r'@(\d+)', lambda m: '@%s%s{%s}' % ('b' if D.U[int(m[1])]['kind'] == 't' else 'e', IN.get(int(m[1]), m[1]), m[1]), s)
     return re.sub(r'QZK(\d+)QZ', lambda m: K[int(m[1])], tex(s))
 def page(tex, L, **kw): return [r'\Sub{%s}' % tp(tex, q[2:], **kw) if q.startswith('# ') else r'\Lit{%s}' % tp(tex, q[2:], **kw) if q.startswith('- ') else r'\Full{%s}' % tp(tex, q, **kw) for q in L]
 def front(tex, SA, CH, en):
@@ -86,5 +89,6 @@ def front(tex, SA, CH, en):
     o += [r'\Ptitle{about}{About this book}{BEFORE THE TEXT}{About this book}{}{}'] + page(tex, P.ABOUT) + [r'\Sub{What is in it}'] + [r'\Full{\Go{t%d}{\textbf{%d. %s.}} %s}' % (m, m, tex(D.TREAT[m]), tp(tex, s)) for m, s in P.CONTENT] + [r'\Sub{How to read it}'] + page(tex, P.READ)
     return o + [r'\Ptitle{contents}{Contents}{BEFORE THE TEXT}{Contents}{}{}']
 def back(tex, SA, en=False, **kw):
+    if en: P.MADE[:] = [q.replace('What the print has otherwise stands under @drawingnotes{The drawings}.', 'What the print has otherwise is listed in the edition with the Arabic text.') for q in P.MADE]
     F = lambda L: page(tex, [x for q in L for x in ([P.CREDIT] if q == '@CREDIT@' else [q])], **kw)
     return [r'\Ptitle{shows}{What the tables show}{AFTER THE TEXT}{What the tables show}{}{}'] + F(P.SHOWS) + [r'\Ptitle{earlier}{Who worked on the Canon before}{AFTER THE TEXT}{Who worked on the Canon before}{}{}'] + F(P.EARLIER) + [r'\Ptitle{made}{How this edition was made}{AFTER THE TEXT}{How this edition was made}{}{}'] + F(P.MADE) + [r'\PtitleRun{sources}{Text, sources, and credits}{AFTER THE TEXT}{Text, sources, and credits}{}{}'] + F(P.EDITION)

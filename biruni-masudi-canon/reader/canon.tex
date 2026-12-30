@@ -75,12 +75,17 @@
 \newcommand{\Nh}[1]{\par\addvspace{11pt}\ifnum\col@number>1 \penalty-120 \else\needspace{60pt}\fi\ENhead{\bfseries\color{Ink}#1}\nobreak\vskip 4pt}
 \newcommand{\Nq}[4]{\par{\ENset\fontsize{10.2}{13.8}\selectfont\emergencystretch=4em\noindent\llap{\AtKey{nt#1}\normalfont\sffamily\fontsize{7.6}{9}\selectfont\color{Ochre}#1\hskip 3mm}\hyperlink{#2}{\sffamily\fontsize{8.4}{10}\selectfont\color{Sea}#3}\hskip .55em\relax#4\par}\vskip 3pt}
 % ---- contents
-\newcommand{\CoT}[3]{\par\vskip 9pt\needspace{60pt}{\ENset\fontsize{11.6}{14.6}\selectfont\bfseries\color{Ink}\noindent\hbox to\hsize{\Go{#1}{#2}\quad\normalfont\itshape\color{Dim}#3\hfil\normalfont\Go{#1}{\PageFor{#1}}}\par}\nobreak\vskip 2pt}
-\newcommand{\CoC}[3]{\par{\ENset\fontsize{9.6}{12.1}\selectfont\noindent\hangindent=8mm\hangafter=1\rightskip=10mm plus 2em\parfillskip=-10mm\hyphenpenalty=10000\hbox to 8mm{\color{Ochre}#2\hss}#3\nobreak\hskip .8em plus 1fil\Go{#1}{\PageFor{#1}}\par}\vskip 1pt}
+\newcommand{\CoT}[3]{\par\vskip 9pt\needspace{60pt}{\ENset\fontsize{11.6}{14.6}\selectfont\bfseries\color{Ink}\noindent\hbox to\hsize{\Go{#1}{#2}\quad\normalfont\itshape\hyperlink{#1}{\color{Dim}#3}\hfil\normalfont\Go{#1}{\PageFor{#1}}}\par}\nobreak\vskip 2pt}
+\newcommand{\CoC}[3]{\par{\ENset\fontsize{9.6}{12.1}\selectfont\noindent\hangindent=8mm\hangafter=1\rightskip=10mm plus 2em\parfillskip=-10mm\hyphenpenalty=10000\hyperlink{#1}{\hbox to 8mm{\color{Ochre}#2\hss}\color{Ink}#3}\nobreak\hskip .8em plus 1fil\Go{#1}{\PageFor{#1}}\par}\vskip 1pt}
 % his own list of chapters, in two columns
-\newcommand{\OwH}[1]{\par\vskip 6pt\needspace{40pt}{\ENset\fontsize{9.6}{12}\selectfont\bfseries\color{Ink}\noindent#1\par}\nobreak\vskip 1pt}
+\newcommand{\OwH}[2]{\par\penalty-60\vskip 6pt{\ENset\fontsize{9.6}{12}\selectfont\bfseries\noindent\hyperlink{#2}{\color{Ink}#1\nobreak\hskip .7em\relax\normalfont\textcolor{Sea}{\PageFor{#2}}}\par}\nobreak\vskip 1pt}
 \newcommand{\OwE}[1]{\par{\ENset\fontsize{9}{11.4}\selectfont\itshape\color{Dim}\noindent#1\par}}
-\newcommand{\Ow}[3]{\par{\ENset\fontsize{9}{11.4}\selectfont\raggedright\hyphenpenalty=10000\noindent\hskip#1mm\hangindent=\dimexpr#1mm+6mm\relax\hangafter=1\hbox to 6mm{\color{Ochre}#2\hss}#3\par}}
+% {indent}{number}{anchor}{title}{goal}: a line of his list of chapters, a link as a whole, with the page
+\newcommand{\Ow}[5]{\par{\ENset\fontsize{9}{11.4}\selectfont\raggedright\hyphenpenalty=10000\noindent#3\hskip#1mm\hangindent=\dimexpr#1mm+6mm\relax\hangafter=1\hyperlink{#5}{\hbox to 6mm{\color{Ochre}#2\hss}\color{Ink}#4\nobreak\hskip .7em\relax\textcolor{Sea}{\PageFor{#5}}}\par}}
+% the same in the Arabic: {h or l}{number of the passage}{anchors}{goal}{words}; the line stands in a box, so that the link covers all of it
+\newbox\OrBox
+\newcommand{\OrL}[5]{\SdClear\if h#1\vskip 6pt\needspace{60pt}\fi\setbox\OrBox\vtop{{\SAset\ArJ\hsize=\hsize\noindent\strut\beginR\GlyphFace{AR}\GS@rtltrue\if h#1\bfseries\fi\color{Sea}#5\GS@flush\hskip .8em\relax{\normalfont\fontsize{10}{14}\selectfont\GlyphFace{AR}ص~\AN{\PageFor{#4}}\GS@flush}\endR\strut\par}}%
+  {\SAset\ArJ\noindent#3\Rim{#2}\hyperlink{#4}{\box\OrBox}\par}\nobreak\vskip\if h#1 3pt\else 1.5pt\fi\penalty\if h#1 10000\else 0\fi\relax}
 % a word and what is said about it: {English}{in Latin letters}{Arabic}{Arabic sentence}{English sentence}{passage}
 \newcommand{\Hx}[5]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 3pt\noindent\hbox to\textwidth{\vtop{\hsize=.51\textwidth\ENset\fontsize{9.8}{12.8}\selectfont\noindent\strut{\bfseries\color{Ink}#1}\hskip .6em\relax{\itshape\color{Dim}#2}\par\noindent\strut#5\strut\par}\hfil\vtop{\hsize=.455\textwidth\SAset\fontsize{10.8}{15.8}\selectfont\ArJ\noindent\strut{\color{Ochre}#3}\strut\par\noindent\strut#4\strut\par}}\par\penalty200\vskip 4pt}
 \newcommand{\Hw}[6]{\Hx{#1}{#2}{#3}{#4}{#5 \hyperlink{e#6}{\sffamily\fontsize{8}{9}\selectfont\color{Sea}#6}}}

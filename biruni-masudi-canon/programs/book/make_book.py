@@ -66,7 +66,7 @@ def bir(k, l):
     X = FIGS[k]; q, w = X['E' if l == 'en' else 'A']; return r'\BirPic{%s}{%s}{%s}{%s}{%s}{%s}{%s}{%s}' % (k, *q, X.get('S', ''), X.get('D', ''), w)
 def figrow(K, l): return [r'\FigRow{%s}' % (r'\hskip 6mm' + '\n').join(r'\FigOne{%.2fmm}{%s}{%s}' % (max(F.W(k, l), 34) + .6, bir(k, l), F.cap(k, l)) for k in (r if l == 'en' else r[::-1])) for r in rows_of(K, l)]
 def side(k, l): return r'\SideFig{%.2fmm}{%s}{%s}' % (max(F.W(k, l), 34) + .6, bir(k, l), F.cap(k, l))
-PLACE = F.place(); GR = T.groups(); IN = {t['n']: g['n'] for g in GR.values() for t in g['T']}; HD = D.HEADS; UN = [u for u in D.UNITS if not u.get('front') and (not ONLY or u['m'] in ONLY)]; CH = []; SKIP = set()
+PLACE = F.place(); GR = T.groups(); IN = {t['n']: g['n'] for g in GR.values() for t in g['T']}; X.IN.update(IN); HD = D.HEADS; UN = [u for u in D.UNITS if not u.get('front') and (not ONLY or u['m'] in ONLY)]; CH = []; SKIP = set()
 OWN = X.own_list()
 def by_paragraph(n, m):
     P = collections.defaultdict(list); [P[min(j, m - 1)].append(k) for j, k, _ in sorted(PLACE.get(n, []))]; return P
@@ -138,11 +138,18 @@ def split_ar(n):
     P = [a[x:y].strip() for x, y in zip([0] + cut, cut + [len(a)])]; P = [re.sub(r'^[:،.\s]+', '', x) for x in P]; return [x for x in P if x]
 def original():
     o = [r'\SdLefttrue']; page = None; N = lambda n: r'\hyperlink{e%d}{\color{Ochre}%d}' % (n, n); U = [u for u in D.UNITS if not ONLY or u['m'] in ONLY or u.get('front') and not u['m']]; pg = lambda p: r'\Pag{%d}' % p
-    HOLD = {}
+    HOLD = {}; GOAL = {}
+    for x, v in HD.items():      # chapter or section of his list -> its heading in the Arabic
+        if v[0] == 'treatise': GOAL.setdefault((v[1], 0, 0), x)
+        elif v[0] == 'chapter': GOAL.setdefault(v[1] + (0,), x); GOAL.setdefault((v[1][0], 0, 0), x); v[4] is not None and GOAL.setdefault(v[1] + (1,), x)
+        elif v[0] == 'section': GOAL.setdefault(v[1], x)
     for i_, u in enumerate(U):
         n = u['n']; k = u['kind']; q = int(u['page'][1:]); mark = pg(q) if q != page and k in 'pl' else ''
         if mark: page = q
         if n in PARTOF: continue
+        if u.get('front') and (k == 'l' or k == 'h' and (n == 4 or 'ابواب المقالة' in D.S(D.AR[n]))):      # his list of chapters: every line is a link
+            m_ = u['m'] or next(w['m'] for w in U[i_ + 1:] if w['kind'] == 'l'); g = GOAL.get((m_, u['b'], u['f'])) if k == 'l' else GOAL[m_, 0, 0]; g = g or GOAL[m_, u['b'], 0]
+            o.append(r'\OrL{%s}{%s}{%s}{o%d}{%s}' % ('h' if k == 'h' else 'l', N(n), r'\AtKey{o%d}' % n + mark, g, D.arabic(clean(D.S(D.AR[n])), k == 'l'))); continue
         if k == 'h':
             t = clean(D.S(D.AR[n]))
             if t.strip(): v = HD.get(n) or ('sub',); o.append(r'\OrH{%d}{%s}{%s}' % ({'treatise': 26, 'chapter': 16, 'section': 10}.get(v[0], 6), N(n) if not u.get('front') or 1 else '', r'\AtKey{o%d}' % n + D.arabic(t)))
@@ -255,12 +262,12 @@ def more():      # changes of the Arabic from the whole readings beside the copi
     sys.path.insert(0, str(D.T / 'last')); import last_decisions as L, copy_1167 as C; return len(L.ARABIC) + len(C.ARABIC)
 WC = D.J(D.B / 'witness/whole/count.json'); PRINT = {u['n']: u.get('ar') for u in D.J(D.T / 'units.json') if 'n' in u}; FIRST = D.J(D.T / 'first.json'); LOOKED = sum(1 for f in (D.B / 'witness').glob('q_*.txt') for l in f.read_text(encoding='utf-8').split('\n') if l.startswith('### '))
 def write():
-    en = X.preface(tex) + glue(english()); w = lambda n, L: (OUT / n).write_text('\n'.join(L) + '\n', encoding='utf-8', newline='\n')
+    en = glue(english()); pre = X.preface(tex, {c[0] for c in CH}); assert ONLY or not any(x.endswith('{preface}') and x.startswith('\\Ow') for x in pre); en = pre + en; w = lambda n, L: (OUT / n).write_text('\n'.join(L) + '\n', encoding='utf-8', newline='\n')
     w('body.tex', en); w('notes.tex', notes()); w('words.tex', X.words(tex, SA)); w('contents.tex', contents()); w('front.tex', X.front(tex, SA, CH, ENONLY)); w('back.tex', X.back(tex, SA, ENONLY, CHANGED='{:,}'.format(sum(1 for n in D.AR if flat(D.AR[n]) != flat(PRINT.get(n)))), LOOKED='{:,}'.format(LOOKED), MORE=str(more()), HIDDEN=str(WC['hidden']), LOST={5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine', 10: 'Ten'}.get(WC['lost'], str(WC['lost'])), ENGLISH='{:,}'.format(sum(FIRST.get(str(n)) != D.EN[n] for n in D.EN)))); w('readings.tex', readings()) if not ENONLY else w('readings.tex', [])
     w('original.tex', original() if not ENONLY else [])
     w('readintro.tex', [r'\Full{%s}' % tex(X.READ_INTRO)]); w('tablenotes.tex', table_notes() if not ENONLY else []); w('drawingnotes.tex', drawing_notes() if not ENONLY else [])
-    ch = [('about', 'About this book'), ('contents', 'Contents')] + [(k, ('Treatise %s' % v if a == 'T' else None)) for k, a, v, t in CH if a == 'T'] + [(k, 'Treatise %s, chapter %s' % (k[1:].split('-')[0], v)) for k, a, v, t in CH if a == 'C']; pos = {k: i for i, (k, *_ ) in enumerate(CH)}; mid = sorted([c for c in ch[2:]], key=lambda c: pos[c[0]])
-    w('chapters.tex', [r'\AddChapter{%s}{%s}{}' % c for c in ch[:2] + mid + X.TAIL(ENONLY)])
+    ch = [('about', 'About this book'), ('contents', 'Contents'), ('preface', 'The author’s preface')] + [(k, ('Treatise %s' % v if a == 'T' else None)) for k, a, v, t in CH if a == 'T'] + [(k, 'Treatise %s, chapter %s' % (k[1:].split('-')[0], v)) for k, a, v, t in CH if a == 'C']; pos = {k: i for i, (k, *_ ) in enumerate(CH)}; mid = sorted([c for c in ch[3:]], key=lambda c: pos[c[0]])
+    w('chapters.tex', [r'\AddChapter{%s}{%s}{}' % c for c in ch[:3] + mid + X.TAIL(ENONLY)])
     (OUT / 'figures.tex').write_text(re.sub(r'(?m)^\\newcommand\{\\Bir(?:S|D|F|En)\}.*\n', lambda m: '' if 'BD}' not in m[0] else m[0][m[0].index(r'\newcommand{\BD}'):], FIGHEAD).replace(r'\makeatother', r'''% \BirPic{KEY}{x0}{y0}{x1}{y1}{strokes}{dots}{letters}
 \newcommand{\BirPic}[8]{\begin{tikzpicture}[x=1mm,y=1mm]\useasboundingbox(#2,#3)rectangle(#4,#5);\begin{scope}[line cap=round,line join=round,line width=.42pt]\draw#6;#7\end{scope}#8\end{tikzpicture}}
 \makeatother'''), encoding='utf-8', newline='\n')

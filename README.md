@@ -2,6 +2,8 @@
 
 **[بالعربية](README.ar.md)**
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub) (EPUB, 3.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 **For the phone** (al-Ṭūsī)**:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub) (EPUB, 3.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 Mathematics and astronomy that was written in Arabic: whole books, in Arabic and English. The Arabic is typed from a printed edition or from the pictures of a manuscript and checked against them. The English is translated from the Arabic and goes with it, paragraph by paragraph.

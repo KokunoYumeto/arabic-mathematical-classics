@@ -1,24 +1,62 @@
-# القانون المسعودي *The Masʿūdic Canon*, by al-Bīrūnī
+# البيروني · al-Bīrūnī, *The Canon of Masʿūd* (القانون المسعودي, about 1030)
 
-**A draft: the text is typed and compared, the translation is still to come (28 December 2026).**
+> **How the English was checked.** OpenAI GPT-6.2 Sol (reasoning effort max) translated the whole book from the Arabic in December 2026. Seventeen readers, Claude Opus 5.6 (effort medium), read the English beside the Arabic; 138 mistakes had been hidden in their copies to measure the reading, and they found 133. Forty-five more (effort high) compared the Arabic text and the 85,261 cells of the tables with a manuscript of 1108, and forty-two (effort medium) compared the text line by line with the copies of 1082 and 1167. Claude Opus 5.6 (effort max) decided every finding, calculated the examples and the tables again, drew the figures, and revised the English. Ten readers went through the finished English once more. No person has checked all of it yet. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
 
-Abū l-Rayḥān al-Bīrūnī (973 to about 1050) wrote this book in Ghazna about 1030, for Sultan Masʿūd. In eleven treatises it goes through the whole of astronomy as it was known from Greece, India, Iran and the lands of Islam: the calendars of the nations, the Sines and the triangles on the sphere, the size of the Earth and the places on it, Sun, Moon and planets, the stars, the calculations of the astrologers. There is a Russian translation (Tashkent 1973 and 1976); we know of none into English.
+[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,289 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 752 pages
+
+About 1030 al-Bīrūnī gave the sultan of Ghazna a book that holds all of astronomy as it was known from Greece, India, Iran, and the lands of Islam: eleven treatises, 516 tables, 287 drawings. He takes nothing on trust. He reports what others measured and what he measured himself, gives the reason for every calculation, and says where he does not know. This is, as far as we could find, the first complete English translation.
+
+Some places to begin with (the numbers are those of the passages; they stand at the left of the text):
+
+| Passages | |
+|---|---|
+| 264–267 | Does the earth turn? The reasons of an astronomer who held that it does, and what al-Bīrūnī calculates against them |
+| 738–752 | Twelve problems to which the trisection of an angle can be reduced |
+| 768–770 | The circle between two polygons with 180 sides |
+| 817–821 | A sine between two rows of the table, with the differences of the differences |
+| 932–933 | The slant of the ecliptic, measured in Khwarazm and in Ghazna |
+| 1273–1276 | The size of the earth from the height of one mountain |
+| 1501–1508 | How long is a year? 23 observations of the autumn equinox, from Hipparchus to his own |
+| 1518–1541 | The sun's apogee moves |
+| 2100–2220 | A catalog of 1,029 stars, with the magnitudes of Ptolemy and of al-Ṣūfī |
+| 2453–2457 | Why the planets turn back |
+
+## Who worked on this book before
+
+The whole book exists in Russian: *Kanon Masʿuda*, by P. G. Bulgakov, B. A. Rosenfeld, A. Akhmedov, and others (Tashkent 1973 and 1976), and, by the account of Jan Hogendijk ([2024](https://biruni-meros.uz/index.php/meros/article/download/5/8)), in Uzbek. Parts of it: treatise 3 in German, by Carl Schoy (1927), with three chapters more in *Isis* 5 ([1923](https://doi.org/10.1086/358120)); treatise 8 in English, by Norzakiah Saparmin (*Al-Bīrūnī's Treatise on Eclipses*, Kuala Lumpur 2014); chapter 6 of treatise 10 in French, by Guillaume Loizelet ([2021](https://theses.hal.science/tel-03620292v1)). E. S. Kennedy gave the contents of all chapters in English ([1971](https://doi.org/10.1163/2589997x-0240104010)). [Source Library](https://sourcelibrary.org/book/al-biruni-canon-masudicus-1108) has the manuscript of 1108 with an AI translation of 22 of its pages. We read Schoy's article of 1923 beside our English, and the three corrections of the Russian translators that Hogendijk describes. The other works we could not see. If you have one of them at hand and find a place where it understands the text better, please tell us. The book has a page with more titles.
+
+## What is here
 
 | File | |
 |---|---|
-| `text/pages-0001-0500.txt` and two more | 1,486 pages of the print with their numbers |
-| `method/reading.md` | what each of the two readers was told |
-| `method/settling.md` | what the reader was told who looked up the differences |
-| `method/notation.md` | the notation of this book, sent with both |
+| [passages.tsv](passages.tsv) | the 2,835 pieces of the text in order: number, treatise, chapter, page of the print, kind, Arabic, English. `[AB]` are points of a drawing, `⟨23;35⟩` numbers in sixties |
+| [tables.json](tables.json) | the 516 tables, cell by cell, in the Arabic letters and in English, with remarks |
+| [table-readings.tsv](table-readings.tsv) | the 4,745 cells in which the print or the manuscript of 1108 differs from our tables |
+| [drawings.json](drawings.json) | the 287 drawings: lines and points as they were calculated, and what the print has otherwise |
+| [notes.tsv](notes.tsv) | 1,231 notes, with the words to which they belong; the formulas are in LaTeX |
+| [readings.tsv](readings.tsv) | 2,693 places where the copies differ or are wrong |
+| [glossary.tsv](glossary.tsv) | 185 rows of words: one English for every word of astronomy |
+| [his-own-words.tsv](his-own-words.tsv) | 143 sentences in which al-Bīrūnī explains a word himself |
+| [reader/](reader/) | the LaTeX source of the book; compile `main.tex` with pdfLaTeX, three times |
+| [text/](text/), [method/](method/) | the print as it was typed, page by page, before anything was corrected, and how that was done |
+| [translation-20261230/](translation-20261230/) | how the English was made: instructions, first translation, briefs for the readers, their findings, all changes |
+| [manuscripts/](manuscripts/) | what the readers found in the copies of 1082 and 1167, place by place |
 
-`# ` marks a heading, `¶` the beginning of a paragraph, `TH:` the head and `T:` a row of a table with its cells from right to left, `F:` a figure with its letters. Numbers in letters are typed as they are printed, the places separated by commas. `[?]` marks what cannot be read for certain in our scan.
+To translate the book into another language, start from `passages.tsv`, `tables.json`, and `notes.tsv`. Build a list of words first; `his-own-words.tsv` tells what he means by them. Translate from the Arabic, with the English beside it. In the LaTeX source the texts stand in `body.tex`, `notes.tex`, `words.tex`, `front.tex`, and `back.tex`.
 
-## How it was made
-Every page was typed twice from the scan, by Claude Opus 5.6 and by Claude Sonnet 5.6 (Anthropic), both at effort low, neither knowing the other's text. A program compared the two; every place where they differ was cut out of the scan and settled by Claude Opus 5.6 at effort medium. We had tried this on ten pages with a third, slower reading beside it: in 7,426 words of Arabic and Sanskrit there was no place where the two agreed on something that the third read otherwise. Claude Opus 5.6 at effort max wrote the programs, tested them and put the text together. The coordination is Floris Alderliefste's.
+## What came out of the tables
 
-The print: Hyderabad, Dāʾirat al-Maʿārif al-ʿUthmānīya, three volumes, 1954 to 1956; scan of the Getty's copy at the Internet Archive ([1](https://archive.org/details/kitabalqanunalma01biru), [2](https://archive.org/details/kitabalqanunalma02biru), [3](https://archive.org/details/kitabalqanunalma03biru)). Pages 1207 and 1208, which are missing in this copy, are read in [another](https://archive.org/details/in.gov.ignca.17954); pages 20 and 891 are blank in the print. In the first form of this draft pages 501 to 505 (with chapter 26 of the fourth treatise, on the cupola of the Earth) and page 986 (the beginning of the ninth) were missing; they are in it now.
+- The sines are right: none of the 360 is further than four units of the fourth place in sixties from the true value.
+- All copies go back to one manuscript that already had mistakes. In the print and in the copies of 1108 and 1167 the same columns stand a line too low, for example the equation of Saturn from 152 to 180 degrees.
+- Of 1,025 longitudes in the catalog of stars 957 are Ptolemy's with 13 degrees added. The rank that he gives to every star in the order of longitude corrects 60 of them against the copies.
+- With the longitudes of the towns, the local times of the 23 equinoxes turn out to be round hours, and all weekdays and dates are right.
 
-The number tables have been gone through by calculation. A program compared some 20,000 numbers with exact values, or with their neighbours in the column, and we looked up 1,491 places on the scan. Four of them were our mistakes and are corrected. In the others the print itself has the number that does not fit, or our calculation does not follow the way the table was made; which is which will be said with the translation.
+## Where the Arabic comes from
+
+The print of Hyderabad (Dāʾirat al-Maʿārif al-ʿUthmāniyya, three volumes, 1954 to 1956), compared line by line with the manuscripts Paris, Arabe 6840 (1108), the whole; Oxford, Bodl. Or. 516 (1082), treatises 1 to 6; and Berlin, Ms. or. quart. 1613 (1167), the rest and what is lost in Oxford. The introductions and notes of the editors are not reproduced, and no pictures of manuscripts.
 
 ## Rights
-The work is in the public domain. The notes and variants of the modern editors are left out. What we have added is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+The text is in the public domain. Where we hold rights, in the AI-produced translation, notes, tables, drawings, programs, and typesetting, they are dedicated to the public domain under [CC0 1.0](../LICENSE). The outlines of the Arabic letters in `reader/sa-glyphs.tex` come from the font Amiri and stay under the SIL Open Font License 1.1 (its text stands in that file).
+
+Arabic text typed by Anthropic Claude Opus 5.6 and Claude Sonnet 5.6 (effort low), differences settled by Claude Opus 5.6 (effort medium). First English translation: OpenAI GPT-6.2 Sol (reasoning effort max). Readings of the English: Claude Opus 5.6 (effort medium). Comparison with the manuscript of 1108, tables, first form of the drawings: Claude Opus 5.6 (effort high). Copies of 1082 and 1167: Claude Opus 5.6 (effort medium). Decisions, revision of the English, notes, words, calculations, drawings, and typesetting: Claude Opus 5.6 (effort max).

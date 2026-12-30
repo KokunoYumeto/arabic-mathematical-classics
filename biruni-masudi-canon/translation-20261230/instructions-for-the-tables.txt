@@ -1,0 +1,371 @@
+Translate these passages from an old Arabic book of astronomy into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the Canon of Masʿūd (القانون المسعودي) by Abū al-Rayḥān Muḥammad ibn Aḥmad al-Bīrūnī (born in Khwarazm in 973, died in Ghazna about 1050), written in Ghazna in the years after 1030 and given to the Sultan Masʿūd, son of Maḥmūd. It is astronomy as a whole, in eleven treatises: the principles, the circles of the sky and the times; the eras and calendars of the nations; chords, Sines and shadows; the turning sphere; the longitudes and latitudes of towns and the size of the earth; the sun; the moon; eclipses, parallax and the first sight of the crescent; the fixed stars; the five planets; and what the astrologers need, as far as it is calculation. He had observed for decades, in Khwarazm, Gurgan, Rayy and Ghazna; he had learned Sanskrit and read the Indians in their own books; and he sets them all side by side, Hipparchus and Ptolemy, the men of al-Maʾmūn, Ḥabash, al-Battānī, Abū al-Wafāʾ, Brahmagupta and the people of Āryabhaṭa. With every calculation he gives its reason, and says what he measured himself and how well, so that nobody has to take his word for it and anybody can put him right. He is quick and exact, trusts what he has seen more than what he has been told, says openly what he could not settle, and now and then he is dry or sharp about people who repeat things they never looked at. His sentences are long and packed, and he often says "it" where one has to know which circle he means. He is talking to people who can calculate. Only the dedication at the beginning is in high style. The text is that of the print of Hyderabad (1954 to 1956), which has many misprints.
+
+THE GLOSSARY
+What the words say, in Arabic: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+قانون
+  قانون الخراج أصله الذي يرجع إليه وتبنى الجباية عليه وهي كلمة يونانية معربة (الخوارزمي الكاتب، مفاتيح العلوم، ص 81)
+  ولكل صناعة منهج وقانون لا يستحكم عليه ما هو خارج عنها (البيروني، ص 27)
+
+علل؛ برهان
+  وقرنت بكل عمل فى كل باب من علله وذكر ما توليت من عمله ما يبعد به المتأمل عن تقليدى فيه (البيروني، ص 1)
+  لان البرهان من القضية قائم مقام الروح من الجسد (البيروني، ص 1)
+
+تقليد
+  القلادة: التي في العنق، وقلدت المرأة فتقلدت هي. ومنه التقليد في الدين (الجوهري، الصحاح 2، 527)
+  فاولى بالانسان ان يأخذ بما تولاه ويضيفه الى اعمال غيره كى يزول وصمة التقليد عنده (البيروني، ص 637)
+
+العيان؛ الخبر
+  والعيان اولى من الخبر (البيروني، ص 50)
+
+اقناعى؛ ضرورى
+  كان ما أورده مما هو خارج عن هذه الصناعة اقناعيا غير ضرورى (البيروني، ص 27)
+
+فلك
+  وما سمى فلكا الا على وجه التشبيه بفلكة المغزل الدائر (البيروني، ص 54)
+
+منطقة
+  وسميت منطقة بالتشبيه لان موضعها هو الوسط (البيروني، ص 54)
+
+معدل النهار
+  وانما سمى معدل النهار بهذا الاسم لان الشمس اذا وافته ودارت عليه اعتدل النهار وتساوى مع ليله (البيروني، ص 54)
+
+ازمان؛ درج؛ اجزاء
+  فسميت اقسام معدل النهار ازمانا لان طلوعها وغروبها فى ازمنة متساوية، وكأنها تقدر الزمان بكيل او عد (البيروني، ص 57)
+  وسميت اقسام منطقة البروج درجا لان الشمس بالمسير فيها تتصاعد نصف النهار الى سمت الرأس (البيروني، ص 58)
+  والدرجة: المرقاة، والجمع الدرج (الجوهري، الصحاح 1، 314)
+
+الحمل، الجوزاء، السنبلة ...
+  وهذه اسماؤها بالحقيقة وان اشتهرت عند الناس بغيرها كالكبش بالحمل، والتوأمين بالجوزاء، والعذراء بالسنبلة، والرامى بالقوس، وساكب الماء بالدلو، والسمكتان بالحوت (البيروني، ص 57)
+
+اوتاد
+  ولذلك سمى ما وافاهما كل وقت من فلك البروج أوتادا كان العالم وتغاييره ممدودة فيما بينها وهى كالجبال الراسية متمسكة اياها (البيروني، ص 1378)
+  أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا وَالْجِبَالَ أَوْتَادًا (القرآن 78:6-7)
+
+قبة الارض
+  إن منتصف العمارة في الطول على خط الاستواء يعرف عند المنجمين بقبة الأرض (البيروني، تحقيق ما للهند، ص 234)
+  قلعة لنك فى جزيرة هى مستقر الشياطين ، ووصف من ارتفاعها فى الجو ما يجوز ان يشبه بالقبة (البيروني، ص 504)
+
+الساعات المعوجة، الزمانية، القياسية
+  وسميت معوجة لان مقدار النهارية منها مخالف لمقدار الليلية اذا اختلفا مع تلاصقهما (البيروني، ص 78)
+  وهى التى تخط على الآلات فتسمى لاجله قياسية (البيروني، ص 78)
+
+ظل السلم
+  ينزل الى اسفل نزول رأس السلم على الحائط اذا جذب اصله (البيروني، ص 337)
+
+كبيسة
+  وعام الكبيس في حساب أهل الشام [المأخوذ] عن أهل الروم: في كل أربع سنين يزيدون في شهر شباط يوما (الخليل، العين 5، 316)
+  والسنة الكبيسة التي يسترق منها يوم، وذلك في كل أربع سنين (الجوهري، الصحاح 3، 969)
+
+عبور
+  فاما اليهود فانهم يسمون سنة التأخير عبورا لأنها حبلى بذلك الشهر (البيروني، ص 91)
+
+ادماسه؛ ملماسه
+  وعامتهم يسمون سنتها ذات الثلاثة عشر شهرا ملماسه اى ذات الشهر المطروح (البيروني، ص 92)
+  و «مل» هو الفتيل من الوسخ على الكف، فإنه يرمى به كما يرمى هذا الشهر من الحساب (البيروني، تحقيق ما للهند، ص 326)
+
+كلب
+  اسم المدة التى تجتمع الكواكب باوجاتها وجوزهراتها على طرفيهما فى اول برج الحمل عندهم كلب (البيروني، ص 85)
+
+نوروز
+  اسمه ينبى عن معناه اعنى اليوم الجديد لانه مفتتح السنة وغرة الحول (البيروني، ص 261)
+
+الفصح
+  واما الفصح وتفسيره الترحم والخلاص (البيروني، ص 203)
+
+زيج
+  فلذلك سمى اهلها كتبها العلمية زيجات من الزيق الذى هو بالفارسية زه اعنى الوتر (البيروني، ص 271)
+  الزيج: كتاب منه يحسب سير الكواكب ومنه يستخرج التقويم (الخوارزمي الكاتب، مفاتيح العلوم، ص 242)
+
+الجيب
+  وسموا انصاف الاوتار جيوبا وان كان اسم الوتر بالهندية جيبا ونصفه جيبارد (البيروني، ص 271)
+
+الاوتار الامهات
+  فلذلك سموا تلك الاوتار امهات كما سموا هذه الكسور رؤوسا (البيروني، ص 271)
+
+تمام؛ تتمة
+  فلنسم قصور القوس عن ربع الدور تماما لها وقصورها عن نصف الدور تتمة لها (البيروني، ص 326)
+
+اوج؛ حضيض
+  الأوج: هو أرفع موضع من الفلك الخارج المركز أعني أبعده من الأرض (الخوارزمي الكاتب، مفاتيح العلوم، ص 244)
+  والحضيض: قرار الأرض عند سفح الجبل (الخليل، العين 3، 13)
+  واما بالهندية فأبعد ابعاده يسمى اوج واقربها ينح (البيروني، ص 624)
+
+ذروة
+  والذروة: أعلى السنام وكل شيء (الخليل، العين 8، 194)
+
+الخاصة
+  الخاصة هو سير الكوكب نفسه في فلك التدوير (الخوارزمي الكاتب، مفاتيح العلوم، ص 245)
+
+وسط؛ تعديل
+  والتعديل ما يزاد على وسطه أو ينقص منه حتى يعلم سيره المعدل المقيس برأي العين في فلك البروج (الخوارزمي الكاتب، مفاتيح العلوم، ص 245)
+
+بهت
+  واسم البهت من لغتهم، فإنه «بهكتي» (البيروني، تحقيق ما للهند، ص 459)
+  البهت المعدل هو سير الكوكب المعدل ليوم وليلة (الخوارزمي الكاتب، مفاتيح العلوم، ص 245)
+
+الجوزهر
+  الجوزهر: هو النقطتان اللتان تتقاطع عليهما الدائرتان من الأفلاك تسميان: العقدتين (الخوارزمي الكاتب، مفاتيح العلوم، ص 243)
+
+المتحيرة
+  ووقوف السائر ورجوعه من لوازم التحير والدهش، فلذلك لقبت الخمسة بهذا اللقب (البيروني، ص 987)
+
+احتراق
+  وسميت هذه المقارنة للكواكب احتراقا على طريق التشبيه لكونه فى وسط مدة الاختفاء وصميمها واقامة الشمس مقام النار فى احراقها كل ما قاربها (البيروني، ص 1160)
+
+اختلاف المنظر
+  ومعنى إختلاف المنظر: إختلاف الموضع الذي يرى فيه الكوكب إذا نظر إليه من مركز الأرض والموضع الذي يرى فيه إذا نظر إليه من حدبة الأرض (الخوارزمي الكاتب، مفاتيح العلوم، ص 245)
+
+هلال
+  والهلال: غرة القمر حين يهله الناس في غرة الشهر (الخليل، العين 3، 352)
+
+خيال الكسوف
+  لكنها غير ساكنة والقمر يكسف خيالها لا جرمها (البيروني، ص 970)
+
+انواء؛ بوارح
+  وقد شبهوا انبعاث الطالع منها من تحت الشعاع بالنهوض مع التكاؤد بالثقل (البيروني، ص 1146)
+  والنوء: سقوط نجم من المنازل في المغرب مع الفجر وطلوع رقيبه من المشرق يقابله من ساعته (الجوهري، الصحاح 1، 79)
+  والبارح: الريح الحارة (الجوهري، الصحاح 1، 355)
+
+احكام النجوم
+  ما يلبس بطرف من الحساب فكفى اصحابه مؤونته بحسب ما أعطوه من الأصل مسلما غير منازع فيه (البيروني، ص 1354)
+
+تسيير
+  هو ادارة التالى الى موضع المتقدم على قطب الكل (البيروني، ص 1420)
+  ومعنى التسيير أن ينظركم بين الهيلاج وكم بين السعد أو النحس فيؤخذ لكل درجة سنة (الخوارزمي الكاتب، مفاتيح العلوم، ص 251)
+
+انتهاء
+  كذلك الانتهاء هو ادارة المتقدم الى موضع التالى على قطب فلك البروج (البيروني، ص 1420)
+
+القران
+  القران: يعني به اجتماع زحل والمشتري خاصة إذا أطلقت (الخوارزمي الكاتب، مفاتيح العلوم، ص 252)
+
+فردار
+  الفردار: قسمة العمر بين الكواكب السبعة لكل كوكب منها سنون معلومة (الخوارزمي الكاتب، مفاتيح العلوم، ص 252)
+
+TECHNICAL WORDS
+What the author himself says about them, and the English that our edition uses for them.
+-- The book and the way he argues
+القانون المسعودى -> the Canon of Masʿūd   (The Greek word kanon: the rule to which everything is brought back.)
+مقالة؛ باب؛ فصل -> treatise; chapter; section
+هذه الصناعة؛ اهل الصناعة، اصحاب الصناعة -> this craft; the people of the craft   (Astronomy and those who know it.)
+المنجمون -> the astronomers
+الرياضى؛ التعليمى؛ الطبيعى -> mathematical; mathematical; of natural science
+علة، علل -> reason, reasons   (What he promises to give with every calculation.)
+برهان؛ البرهان على ذلك -> proof; the proof of it
+اقناعى؛ ضرورى -> persuasive; compelling   (An argument that only persuades is less than one that compels.)
+تقليد -> following others blindly, taking it on trust
+الوجود؛ وجد؛ فى وجودى -> what is really found, the facts; found; as I found it   (What observation shows, against what theory asks for.)
+  والوجود يعاند ذلك ويكذبه (37)
+الحس؛ فى الحس -> the senses; as far as the senses can tell
+العيان؛ الخبر -> seeing for oneself; hearing of it
+رصد، ارصاد؛ اعتبار؛ امتحان؛ قياس -> observation, observations; testing; trial; measuring, comparing
+بالتقريب؛ بالتدقيق، التدقيق؛ بالتحقيق -> approximately; precisely, precision; strictly
+تساهل، ساهل -> to let small things pass   (Of a calculation that is not strict.)
+الاوائل، القدماء؛ المحدثون -> the ancients; the moderns
+الطبع؛ الوضع، وضعى -> nature; convention, by convention   (The solar year is a year by nature, its months are months by convention; with the moon it is the other way round.)
+اصل، اصول -> principle; base value   (In 1.2 the six principles of the craft; in the tables of the motions the value from which one counts.)
+عمل؛ عكس؛ مثال؛ صورة -> calculation, procedure; the reverse; example; figure
+وذلك ما اردناه -> and that is what we wanted
+-- The sky and its circles
+العالم؛ الكل؛ حركة الكل؛ قطب الكل -> the world; the whole; the motion of the whole; the pole of the whole   (The whole is everything that turns once a day; its pole is the pole of the equator.)
+الاثير -> the ether
+الحركة الاولى، الغربية؛ الحركة الثانية، الشرقية -> the first, westward motion; the second, eastward motion
+فلك؛ دائرة؛ كرة، اكر -> circle, or sphere where a body is meant; circle; sphere, spheres   (He says that فلك and دائرة change places, and that فلك has its name from the whorl of the spindle.)
+قطب؛ محور؛ منطقة -> pole; axis; belt   (The belt of a motion is the great circle halfway between its poles.)
+معدل النهار -> the equator   (In the sky. Where he explains the name: the circle that evens the day.)
+خط الاستواء -> the line of equality   (The equator on the earth, where day and night are always equal.)
+الكرة المنتصبة، المستقيمة، الفلك المستقيم؛ جوى راست؛ الكرة المائلة -> the upright sphere, the right sphere; jōy-i rāst; the leaning sphere
+فلك البروج؛ منطقة البروج -> the ecliptic; the belt of the signs
+برج؛ درجة؛ دقيقة؛ ثانية؛ ثالثة -> sign; degree; minute; second; third
+زمان، ازمان -> a time, times   (The 360 parts of the equator: fifteen of them pass in an hour. Not hours and not moments.)
+جزء، اجزاء -> part, parts; degree, degrees   (Part where he sets it against the degrees of the ecliptic and the times of the equator, and for fractions; otherwise degree.)
+الحمل، الثور، الجوزاء، السرطان، الاسد، السنبلة، الميزان، العقرب، القوس، الجدى، الدلو، الحوت -> Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius, Pisces   (Only in 1.3, where he explains the names, what they mean: ram, bull, twins, crab, lion, virgin, balance, scorpion, archer, kid, water-pourer, two fishes, and beside them the common names lamb, al-jawzāʾ, ear of grain, bow, bucket, fish.)
+ميل؛ الميل الاعظم، الكلى؛ الميل الاول؛ الميل الثانى -> declination; the greatest declination; the first declination; the second declination   (The second is measured on the circle of latitude.)
+بعد -> distance   (Of a star from the equator: its distance from the equator (we say declination).)
+طول؛ عرض -> longitude; latitude
+دائرة الميل؛ دائرة العرض؛ الدائرة المارة على الاقطاب الاربعة -> circle of declination; circle of latitude; the circle through the four poles
+نقطتا الاعتدال، الاعتدال الربيعى، الخريفى؛ نقطتا المنقلبين، المنقلب الصيفى، الشتوى -> the equinoxes, the spring and the autumn equinox; the solstices, the summer and the winter solstice
+الافق؛ فلك نصف النهار؛ خط نصف النهار؛ خط الاعتدال -> the horizon; the meridian; the meridian line; the line of the equinox   (The last joins the rising and the setting point of the equinoxes: the east-west line.)
+سمت الرأس؛ سمت الرجل -> the zenith; the nadir   (In 1.2 also: the point over the head, the point under the feet.)
+سمت؛ دائرة اول السموت، الدائرة التى لا سمت لها -> azimuth, also direction; the circle of the first azimuth, the circle that has no azimuth
+ارتفاع؛ انحطاط؛ دائرة الارتفاع؛ مقنطرات -> altitude; depression; circle of altitude; almucantars   (Almucantars are the circles parallel to the horizon.)
+سعة المشرق؛ سعة المغرب -> the amplitude of rising; the amplitude of setting
+مطالع؛ مطالع خط الاستواء؛ مطالع البلد؛ مغارب -> ascensions; the ascensions on the line of equality; the ascensions of the place; settings
+درج السواء -> degrees of equality   (Degrees of the ecliptic, against the times that rise with them.)
+الطالع؛ الغارب؛ وسط السماء؛ وتد الارض -> the ascendant; the setting point; the middle of the sky; the peg of the earth
+درجة الطلوع؛ درجة الغروب؛ درجة الممر -> the degree of rising; the degree of setting; the degree of passage   (The degree of the ecliptic that rises, sets or crosses the meridian together with the star.)
+مدار، مدارات -> parallel, parallels   (The circle that a star draws in the daily motion.)
+توالى البروج؛ على خلاف التوالى -> the order of the signs; against the order of the signs   (East and west.)
+نظير؛ مقابل -> the counterpart; opposite   (The point opposite on the circle.)
+الشكل القطاع الكرى -> the spherical cutting figure   (Four arcs of great circles that cut one another two by two (Menelaus).)
+-- The earth
+بلد، بلاد؛ عرض البلد -> place, or town, or land; the latitude of the place
+المعمورة، العمارة، العمران؛ الربع المسكون -> the inhabited part of the earth; the inhabited quarter
+اقليم، اقاليم -> clime, climes   (The seven zones of the inhabited part.)
+ذوات ظل واحد، ظلين، ظل دائر -> the places with one shadow, with two shadows, with a shadow that goes all round
+عديم العرض -> without latitude
+قبة الارض -> the dome of the earth   (The middle of the inhabited part, on the line of equality.)
+البحر المحيط، اوقيانوس -> the Surrounding Ocean, Ōkeanos
+سمت القبلة؛ القبلة -> the azimuth of the qibla; the qibla
+ميل، اميال؛ فرسخ؛ ذراع؛ الذراع السوداء؛ اصبع؛ جورن -> mile, miles; farsakh; cubit; the black cubit; finger; yojana
+-- Day, hour and shadow
+يوم؛ نهار؛ ليل؛ يوم بليلته -> day; daytime; night; a day with its night
+الايام الوسطى؛ الايام المختلفة؛ تعديل الايام بلياليها -> the mean days; the unequal days; the equation of the days with their nights
+الساعات المستوية، المعتدلة، الاعتدالية -> equal hours   (He explains each of the names: level, even, of the equinox.)
+الساعات المعوجة، الزمانية، القياسية -> crooked hours, seasonal hours, sundial hours   (A twelfth of the daytime or of the night, whatever its length.)
+ازمان الساعات، اجزاء الساعات -> the times of the hours   (What one crooked hour is worth in times.)
+دقائق الايام؛ مهورت؛ نوبة -> minutes of the day; muhūrta; watch   (A sixtieth, a thirtieth and an eighth of a day with its night, in India.)
+قوس النهار؛ قوس الليل؛ نصف قوس النهار -> the arc of the day; the arc of the night; half the arc of the day
+تعديل النهار -> the equation of the day   (By how much half the arc of the day is more or less than ninety times.)
+الدائر؛ الدائر من النهار؛ الباقى -> the elapsed arc; the arc of the day elapsed; what is left   (The times that have passed since rising.)
+سهم النهار؛ ترتيب -> the versed sine of the day; the ranked sine
+ظل؛ الظل المستوى؛ الظل المعكوس؛ ظل السلم؛ قطر الظل -> shadow; the level shadow; the reversed shadow; the ladder shadow; the hypotenuse of the shadow   (Shadow is also his word for our tangent and cotangent.)
+المقياس؛ الدائرة الهندية -> the gnomon; the Indian circle
+الشفق؛ الفجر، الصبح؛ عمود الفجر -> the evening glow; dawn; the pillar of dawn
+-- Years, months, eras and feasts
+تاريخ، تواريخ -> era, eras; date
+تاريخ الهجرة؛ تاريخ الاسكندر؛ تاريخ يزدجرد -> the era of the Hijra; the era of Alexander; the era of Yazdgird   (The three eras he works with. The era of Alexander is the Seleucid era, from 1 October 312 BCE.)
+سنة الشمس؛ سنة القمر؛ السنة المنكسرة؛ السنون التامة -> the year of the sun; the year of the moon; the broken year; complete years   (The broken year is the one that is still running; so with months and days.)
+كسر؛ انجبر -> fraction; mended   (A fraction is mended when it has become a whole day or a whole year.)
+كبيسة، كبس؛ سنة كبيسة؛ سنة بسيطة -> leap day, leap month, intercalation; leap year; plain year
+اللواحق؛ المسترقة -> the added days; the stolen days   (The five days outside the twelve months, in Egypt and in Persia.)
+مجموعة؛ مبسوطة -> collected years; single years   (In the tables.)
+بسط؛ طوى؛ رفع؛ حطّ -> to unfold; to fold up; to raise; to lower   (Unfold years into days, fold days up into years; raise to the next sexagesimal rank, lower to the one before.)
+القى اسابيع؛ القى -> to cast out the weeks, the sevens; to cast out
+علامة السنة، الشهر؛ سمة اليوم -> the mark of the year, of the month; the number of the day   (The day of the week on which it begins, as a number.)
+دور، ادوار؛ عودة؛ نوبة -> cycle, revolution, full circle; return; turn
+محزور؛ عبور؛ ميلاد؛ فضلة -> maḥzor; ʿibbur, the pregnant year; molad, the birth of the moon; remainder   (The Jewish calendar.)
+جيجل -> jījal   (The Christians’ word for a cycle (Syriac “wheel”), of the moon 19 years, of the sun 28.)
+حيلق، حيلقا -> ḥeleq, ḥalaqim   (The 1,080 parts of an hour.)
+صوم؛ فطر؛ فصح -> fast; the breaking of the fast; Passover with the Jews, Easter with the Christians
+عيد؛ ذكران؛ حج -> feast; commemoration; pilgrimage
+نوروز؛ المهرجان؛ كهنبار -> Nawrūz; Mihragān; Gāhanbār   (Persian feasts.)
+ماه؛ روز -> month; day   (Behind a Persian name: Day-month, the day Mihr.)
+-- Peoples, faiths and holy words
+الله تعالى؛ عز وجل؛ سبحانه -> God, exalted is He; mighty and glorious is He; glory be to Him
+ان شاء الله -> inshallah
+عليه السلام -> peace be upon him
+ملك، ملائكة؛ شيطان، شياطين -> angel, angels; satan, satans   (His own words. Where he tells of India they stand for the devas and the asuras: keep his words and say so in the notes.)
+ملك، ملوك؛ ملك، ملك -> king, kings; reign
+الجاهلية -> the days before Islam   (The Arabs’ time of not knowing.)
+المجوس، المجوسية؛ النصارى؛ اليهود؛ الصابئة؛ الحرانية؛ المنانية؛ الشمنية؛ البراهمة -> the Magians, the Magian faith; the Christians; the Jews; the Ṣābians; the people of Ḥarrān; the followers of Mani; the Shamaniyya (Buddhists); the Brahmins
+الروم؛ الافرنجة؛ السريانيون؛ القبط؛ الكلدانيون؛ السغد؛ الترك؛ الصين؛ الهند -> the Romans; the Franks; the Syrians; the Copts; the Chaldeans; the Sogdians; the Turks; China; India, the Indians   (The Romans are the people of the empire of Constantinople, who speak Greek; اليونانيون are the Greeks of old.)
+شككال؛ كلكال؛ كلجوك؛ لوككال؛ كلب؛ براهم؛ يوم النفس -> Śakakāla; Kalikāla; Kaliyuga; Lokakāla; kalpa; Brahman; the day of the soul
+-- Chords, sines and calculating
+وتر؛ الاوتار الامهات؛ جيب؛ جيب تمام؛ الجيب كله، الجيب الاعظم؛ سهم -> chord; the mother chords; sine; the sine of the complement; the whole sine, the greatest sine; versed sine   (The sine is half the chord of twice the arc. The whole sine is the radius; he sets it equal to one.)
+تمام؛ تتمة -> complement; supplement   (What is wanting to a quarter and to half a circle.)
+تجييب؛ تقويس، قوّس؛ تسهيم -> taking the sine; taking the arc; taking the versed sine
+القوس المنقحة؛ نقّح -> the trimmed arc; to trim   (An arc brought into the first quarter of the circle, so that one can enter the table with it.)
+يقوى على؛ قوة -> is as strong as; strength   (Greek geometry: a line is as strong as two others when its square equals the squares of the two together. Say: its square is the squares of ... together.)
+مربع؛ جذر؛ مضروب؛ مسطح -> square; root; product; rectangle
+نسبة؛ مؤلفة؛ على التكافؤ؛ ابدال؛ تركيب؛ تفصيل؛ موسط -> ratio; compounded; reciprocally; alternately; composition; separation; put in between
+ضرب؛ قسمة، قسم على؛ القسم، ما خرج؛ المقسوم عليه، جزء القسمة -> to multiply; to divide by; the quotient, what comes out; the divisor
+المبلغ، المجتمع، ما اجتمع؛ الحاصل؛ الباقى -> what it comes to; the result; what is left   (Product or sum, whichever has just been formed.)
+المحفوظ؛ المحفوظ الاول -> the number kept; the first number kept
+فضل، فضل ما بين؛ فضلة؛ تكملة -> the excess, the difference between; remainder; what fills it up
+زائد؛ ناقص؛ شريطة الزيادة والنقصان -> to be added; to be subtracted; the rule for adding and subtracting
+جدول؛ سطر العدد؛ بازاء؛ بيت -> table; the column of numbers; beside it; cell
+تعديل ما بين السطرين -> interpolation
+-- Sun, moon and planets
+النيران؛ الكواكب المتحيرة؛ السيارة؛ العلوية؛ السفليان -> the two luminaries; the wandering stars; the moving stars; the upper planets; the two lower planets   (المتحيرة: the five that stand still and turn back like somebody who has lost the way. السيارة are all seven.)
+زحل؛ المشترى؛ المريخ؛ الزهرة؛ عطارد -> Saturn; Jupiter; Mars; Venus; Mercury
+وسط، الوسط؛ اوسط -> the mean, the mean place; mean
+مقوم؛ تقويم؛ قوّم -> the true place, true; working out the true place; to work out   (Literally: set straight. Against the mean.)
+تعديل؛ معدل؛ عدّل -> equation; corrected; to correct   (What is added to the mean or taken from it.)
+الاوج؛ الحضيض؛ فلك الاوج -> the apogee; the perigee; the circle of the apogee   (The circle of the apogee is the eccentric.)
+خارج المركز؛ ما بين المركزين -> eccentric; the distance between the centers
+فلك التدوير؛ الذروة؛ السفل؛ الذروة الوسطى؛ الذروة المرئية -> the epicycle; its top; its bottom; the mean top; the apparent top
+الفلك الحامل؛ الفلك الممثل؛ الفلك المائل -> the carrying circle; the circle modeled on the ecliptic; the inclined circle   (Deferent, parecliptic and inclined orb of the textbooks.)
+الفلك المعدل للمسير؛ نقطة استواء المسير -> the circle that evens the motion; the point of even motion   (Ptolemy’s equant.)
+الخاصة؛ الخاصة المعدلة -> the anomaly; the corrected anomaly   (The star’s own motion on its epicycle, counted from the top.)
+الحصة؛ الحصة الوسطى؛ الحصة المعدلة، المقومة -> the argument, the share; the mean argument; the corrected argument   (The distance from the apogee, or whatever one enters a table with. حصة of a sum, a place, a year: its share.)
+مسير؛ بهت؛ سبق -> motion; daily motion; the gain   (بهت is the Indian word bhukti. The gain is what the faster one moves more than the slower.)
+استقامة؛ رجوع؛ المقام الاول، الثانى؛ اقامة -> direct motion; turning back, retrograde motion; the first, the second station; standing still
+الجوزهر؛ العقدة، العقدتان؛ الرأس؛ الذنب -> the nodes; the node, the two nodes; the Head; the Tail
+البعد الابعد؛ البعد الاقرب؛ البعد الاوسط -> the farthest distance; the nearest distance; the mean distance
+الميل؛ الانحراف؛ الالتواء -> inclination; slant; twist   (Of the latitudes of Venus and Mercury.)
+النطاقات؛ الصعود؛ الهبوط -> the sectors; rising; sinking   (The four parts of the circle of the apogee and of the epicycle.)
+-- Conjunctions, eclipses and the crescent
+الاجتماع؛ الاستقبال؛ الاوسط، المقوم، المرئى -> conjunction; opposition; mean, true, apparent   (Of sun and moon.)
+الهلال؛ الاهلال؛ البدر، الامتلاء؛ المحاق؛ السرار -> the crescent; its first sighting; full moon; the dark of the moon; the nights when the moon is hidden
+كسوف؛ الكاسف؛ المنكسف -> eclipse; the eclipsing body; the eclipsed body, the part eclipsed   (Of the sun and of the moon alike.)
+بدو الكسوف؛ السقوط؛ المكث؛ وسط الكسوف؛ الانجلاء، تمام الانجلاء -> the beginning of the eclipse; the fall; the stay; the middle of the eclipse; the clearing, the end of the clearing   (The fall is the time from the first touch to the middle or to the stay.)
+اصابع القطر؛ اصابع الجرم، البسيط -> digits of the diameter; digits of the surface   (Twelfths.)
+مخروط الظل؛ قطر الظل -> the cone of the shadow; the diameter of the shadow
+اختلاف المنظر؛ الكلى؛ فى الطول، فى العرض -> parallax; the whole parallax; in longitude, in latitude
+عرض اقليم الرؤية؛ دائرة عرض اقليم الرؤية -> the latitude of the clime of sight; its circle   (The arc from the zenith to the ecliptic; it equals the altitude of the pole of the ecliptic.)
+رؤية الهلال؛ قوس الرؤية؛ البربخ -> the sighting of the crescent; the arc of sight; the sighting tube
+خيال الكسوف؛ الاتحاد؛ التساوى -> the phantom of an eclipse; union; equality   (India’s vyatīpāta and vaidhṛta: sun and moon on the same parallel, or on parallels equally far north and south.)
+-- Fixed stars and seasons
+الكواكب الثابتة؛ صورة؛ قدر، عظم؛ سحابى؛ المجرة -> the fixed stars; constellation, figure; magnitude; nebulous; the Milky Way
+ابدى الظهور؛ ابدى الخفاء -> always visible; always hidden
+منازل القمر -> the mansions of the moon
+نوء، انواء؛ بارح، بوارح -> nawʾ, anwāʾ; bāriḥ, bawāriḥ   (The rains and the hot winds that the Arabs counted by the setting and the rising of the mansions.)
+تشريق؛ تغريب -> easting, coming out in the east; westing, going down in the west
+احتراق؛ تحت الشعاع؛ صميم -> burning; under the rays; in the heart of the sun
+-- Reading the future from the stars
+صناعة احكام النجوم؛ اصحاب الاحكام، الاحكاميون -> the craft of the judgments of the stars, astrology; the astrologers
+بيت، بيوت؛ تسوية البيوت -> house, houses; evening out the houses
+وتد، اوتاد؛ ما يلى الوتد؛ زائل -> peg, pegs; next to a peg; slipped from a peg   (The tent peg. The four points where horizon and meridian cut the ecliptic; the books in Latin say cardines.)
+نظر، مناظر؛ مقارنة؛ تسديس؛ تربيع؛ تثليث؛ مقابلة؛ سقوط -> aspect, aspects; conjunction; sextile; square; trine; opposition; out of sight   (نظر: the look one star gives another.)
+مطرح الشعاع، مطارح الشعاعات -> where the ray falls, the casting of the rays
+تسيير -> direction
+انتهاء؛ المثنى؛ المثلث -> arrival; twofold; threefold   (What the books in Latin call profection: one sign for one year.)
+تحويل السنة؛ سنو العالم؛ سنو المواليد؛ المولود -> the turn of the year; the years of the world; the years of nativities; the person born
+قران؛ ممر؛ مثلثة -> conjunction; passage; triplicity   (قران: of Saturn and Jupiter.)
+استعلاء -> standing over
+الالوف، الهزارات؛ نوب؛ فردار -> the thousands; turns; firdār   (Reigns of the planets over the ages of the world.)
+اتصال؛ انصراف -> approach; departure
+شرف؛ حد؛ وجه؛ رب -> exaltation; term; face; lord
+-- Instruments
+آلة؛ ذات الحلق؛ حلقة؛ عضادة؛ هدفة؛ لبنة؛ شاقول؛ مسطرة -> instrument; the armillary sphere; ring; alidade; sight; the brick; plumb line; ruler   (The brick is a quadrant drawn on a block that stands in the meridian.)
+الاسطرلاب؛ نصف كرة؛ سدس الدائرة -> the astrolabe; half-sphere; the sixth of a circle
+
+Titles: القانون المسعودى: The Canon of Masʿūd; كتاب المجسطى: the Almagest; كتاب الاصول: the Elements; الآثار الباقية عن القرون الخالية: The Traces That Remain of the Ages That Are Gone (his own book of 1000); كتاب جغرافيا، صورة الارض: the Geography; كتاب المنشورات، المنشورات: the Planetary Hypotheses; زيج الاركند: the zīj al-Arkand; كندكاتك: Khaṇḍakhādyaka; السند هند: the Sindhind; كتاب سنة الشمس: the book on the year of the sun; ظاهرات اراطس: the Phenomena of Aratus; كتاب الالوف: the book of the Thousands (Abū Maʿshar); كتاب البرهان لجالينوس: Galen’s book on proof
+
+Two examples. Somebody is asking the old Persian minister Buzurjmihr about people who cannot get their words out:
+
+وقيل لبزرجمهر بن البختكان الفارسي: أي شيء أستر للعيي؟ قال: عقل يجمله. قالوا: فإن لم يكن له عقل؟ قال: فمال يستره. قالوا: فإن لم يكن له مال؟ قال: فإخوان يعبرون عنه. قالوا: فإن لم يكن له إخوان يعبرون عنه؟ قال: فيكون عييا صامتا. قالوا: فإن لم يكن ذا صمت؟ قال: فموت وحي خير له من أن يكون في دار الحياة.
+
+Someone asked Buzurjmihr, son of al-Bakhtakān, the Persian, "What hides it best when a man can't get his words out?" "Good sense," he said, "that makes it look like grace." "And if he has no sense?" "Then money, to cover it up." "And if he has no money?" "Then friends who speak for him." "And if he has no friends to speak for him?" "Then let him be tongue-tied and quiet." "And if he won't be quiet?" "Then he'd be better off with a quick death than here in the land of the living."
+
+Ibn al-Haytham, who wrote the great book on optics, looks back at the age of sixty-three:
+
+إني لم أزل منذ عهد الصبا مرتابا في اعتقادات هذه الناس المختلفة وتمسك كل فرقة منهم بما تعتقده من الرأي فكنت متشككا في جميعه موقنا بأن الحق واحد وأن الاختلاف فيه إنما هو من جهة السلوك إليه.
+
+Ever since I was a boy I have had my doubts about all the different things that people believe, and about the way every party holds on to its own opinion. I doubted every one of them. But I was certain that the truth is one, and that where people differ, they differ only over the road that leads to it.
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (كل every, جميع all, بعض some, احد one of, لا محالة necessarily, لا يمكن cannot, انما only, فقط only, اما ... واما either ... or, اعظم greater, اصغر smaller, مساو equal, بالتقريب approximately). A word that the printer has plainly garbled (وحبيب for وجيب, يزيد for يريد, a missing or wrong dot) is translated as it was meant and entered in the notes as slip, with the right word. A wrong statement, a wrong number or a wrong letter in brackets is translated as it stands and entered in the notes as slip. Where he says nothing but how to calculate, it is a plain rule in English too, with short imperatives. Where he argues, the English argues, and one can hear when he is sure, when he doubts and when he is annoyed. A long sentence may become several, as long as every "because", "although" and "so that" stays audible, and "and" need not stand where he has و only to join his sentences. Where he says "it" and the reader would not know what is meant, the English names it.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Years, dates and quantities stand in figures also where the original has them in words (سنة ثلاث وتسعين وثلاث مائة is "the year 393", a year without a comma; ثمان ساعات is "8 hours"); two circles and three reasons stay words. inshallah stays inshallah, الله is God.
+A heading is translated as a heading; the number of a chapter or section (الباب الثالث, الفصل الثانى) is "Chapter 3." or "Section 2." in front of it.
+
+THE INPUT
+This time it is the words in his tables: names of kings and what happened in their time, months and days, feasts and fasts of the nations, towns, stars, mansions of the moon, heads of columns. Each line begins with its number in square brackets: H for the head of a table or a word in it, T for a row. Cells are divided by |. What stands in braces at the end of a row, {long. 63;20, lat. 14;10}, are numbers of the same row; they help you to see which town or star is meant and are not part of the answer. A line that begins with # says which table follows, and is not translated.
+Keep it as short as a table wants it, and clear without the Arabic. A note in a chronicle is a sentence or two. Heads of columns are short: Longitude, Degrees, Minutes.
+The copyists did not know most of the foreign names, and the printer added his own dots. Give a king, a saint, a feast, a month, a town or a star the name under which it is known today, wherever you can tell which one it is: the kings of the Chaldeans, of Assyria, of the Persians, the Ptolemies and the emperors come from the Greek chronicles (Berossus, Eusebius, Annianus, Syncellus), so that بايوس is Belus, سميرم Semiramis, ماركلوس Machchalaeus, فيليدلفوس Philadelphus. Towns stand in the form that is usual in English, or in transliteration; behind the name comes what he says about it. Enter every name in the notes that does not simply follow from the letters: kind name, the letters that stand there, what you wrote, and what it is or why. Where you cannot tell, transliterate the letters as they stand and enter it as doubt.
+In the Christian feasts ذكر ان is ذكران, commemoration; the letters م, ع, ط, س, ش in braces are his signs for the churches that keep the feast. The words of blessing behind a name (peace be upon him, may God be pleased with him) belong to the text and are translated. A star is described by its place in the figure: the one on the tip of the tail; the northern one of the two; the leading one of the three. متقدم is "leading" (it goes ahead in the daily motion, to the west), تال "following", اشمل "more northern, northernmost", اجنب "more southern, southernmost".
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[T0549.4] the translation of the cells of this row, divided by | as in the input, on one line
+[H0549.1] the translation of this head
+... every line, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+T0549.4<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake of the print, of the copyists or in a calculation: a wrong or missing word, letter, sign, number or reference, with what is meant; what he holds about the world or tells of others is no slip, also where we see it differently today), doubt (a place whose meaning you could not settle), name (as explained above). When there is nothing to note, the notes part holds only its two marker lines.
+
+A name is as long in your English as it is at that place in the original: where he writes only Abū al-Wafāʾ, you write Abū al-Wafāʾ. Names stand in the form usual in English (Greek names in the forms known in English: Ptolemy, Hipparchus, Theon, Aristotle, Galen, Eratosthenes, Archimedes, Euclid, Menelaus, Timocharis, Meton, Euctemon, Callippus, Aratus, Hero (ايرن), Apollonius.
+Arabic and Persian names in full transliteration: Abū al-Rayḥān al-Bīrūnī; Masʿūd ibn Maḥmūd; al-Maʾmūn; Yaḥyā ibn Abī Manṣūr; Khālid al-Marwarrūdhī (الروذى, المروزى, المرورودى, as he writes it); Sanad ibn ʿAlī; the sons of Mūsā; Thābit ibn Qurra; Muḥammad ibn Jābir al-Battānī; Ḥabash al-Ḥāsib; Sulaymān ibn ʿIṣma; Abū al-ʿAbbās al-Nayrīzī; Abū Jaʿfar al-Khāzin; Abū al-Ḥusayn ibn al-Ṣūfī; Abū al-Wafāʾ al-Būzjānī; Abū Ḥāmid al-Ṣaghānī; Abū Sahl al-Kūhī; Abū Maḥmūd al-Khujandī; Abū al-Faḍl al-Harawī; Abū Naṣr Manṣūr ibn ʿIrāq; Abū Maʿshar; al-Kindī; Muḥammad ibn Zakariyyāʾ al-Rāzī; al-Khwārizmī; al-Muʿtaḍid.
+Kings and eras: Yazdgird, Alexander, Philip, Nabonassar (بختنصر where the era of the Almagest is meant; Nebuchadnezzar where he destroys Jerusalem; Bukhtnaṣṣar where he speaks about the name itself), Darius, Cambyses, Augustus, Diocletian, Antoninus, Cleopatra, Ardashīr son of Bābak, Fīrūz, Anūshirwān, Zarathustra, Mani.
+Indian names in the Sanskrit form: Brahmagupta, Āryabhaṭa (ارجيهد), Varāhamihira (براهمهر), Puliśa the Greek (بولس), Garga (كرك), Rāma, Rāvaṇa (راون), the Rāmāyaṇa, Mount Meru, Laṅkā (لنك), Ujjain (اوزين), Yamakoṭi (جمكوت), Rohītaka, Thānesar.
+Months: Muḥarram, Ṣafar, Rabīʿ I, Rabīʿ II, Jumādā I, Jumādā II, Rajab, Shaʿbān, Ramaḍān, Shawwāl, Dhū al-Qaʿda, Dhū al-Ḥijja; Tishrīn I, Tishrīn II, Kānūn I, Kānūn II, Shubāṭ, Ādhār, Nīsān, Ayyār, Ḥazīrān, Tammūz, Āb, Aylūl; Farwardīn, Ardībihisht, Khurdādh, Tīr, Murdād, Shahrīwar, Mihr, Ābān, Ādhar, Day, Bahman, Isfandārmadh; Thoth, Phaophi, Hathyr, Choiak, Tybi, Mechir, Phamenoth, Pharmuthi, Pachon, Payni, Epiphi, Mesore; Tishri, Marḥeshvan, Kislev, Ṭevet, Shevaṭ, Adar, Nisan, Iyyar, Sivan, Tammuz, Av, Elul where he speaks of the Jews.
+Towns in the forms known in English where there is one (Ghazna, Baghdad, Alexandria, Rayy, Balkh, Shiraz, Mecca, Medina, Jerusalem, Damascus, Raqqa), otherwise in transliteration.). American spelling.

@@ -1,0 +1,87 @@
+% What the Canon has beside the style of the other books: names of points, figures beside the text, tables over many pages, closings, readings.
+\makeatletter
+\TeXXeTstate=1
+\setlength{\RowGap}{7.5pt}
+% ---- a light PDF: every link in its shortest form, no anchor for pages, two decimals, no list of procedure sets
+\immediate\pdfobj{[0 0 0]}\edef\LightLinks@border{\the\pdflastobj\space 0 R}
+\def\Hy@StartlinkName#1#2{\pdfstartlink attr{/Border \LightLinks@border}user{/Subtype/Link/Dest(#2)}\relax}
+\hypersetup{pageanchor=false}\pdfdecimaldigits=2 \ifdefined\pdfomitprocset\pdfomitprocset=1 \fi
+% ---- Arabic words as plain stream objects that share one list of resources; the pages of a part share one list of its words. This keeps the PDF small in objects: no page and no word has a list of its own.
+% No other forms or pictures may stand on the pages, because pdfTeX would then write a second list of the same name.
+\newwrite\WS@file\newcount\WS@n
+\newcommand{\WS@res}{\ifcsname WS@r@\GS@face\endcsname\else\immediate\pdfobj{<</Font<</G \csname GS@font@\GS@face @0\endcsname\space 0 R>>>>}\expandafter\xdef\csname WS@r@\GS@face\endcsname{\the\pdflastobj}\fi}
+% {width in thousandths of an em}{text}{glyph run}: the word as an object, at the size \GS@base, with a margin of 10 units on every side, because tails and marks reach beyond its width
+\renewcommand\GS@makeword[3]{\begingroup\WS@res
+  \immediate\pdfobj stream attr{/Subtype/Form/BBox[-10 -10 \number\numexpr\dimexpr\GS@base*#1/1000\relax/65536+11\relax\space 17]/Resources \csname WS@r@\GS@face\endcsname\space 0 R}{\GS@bscale 0 0 \GS@bscale 0 0 cm /Span<</ActualText<FEFF#2>>>BDC BT \ifGS@stroke 2 Tr 30 w \fi/G 1000 Tf #3 ET EMC}%
+  \expandafter\xdef\csname\GS@key\endcsname{\noexpand\GS@word@box{\the\pdflastobj}{#1}}\endgroup}
+\renewcommand\GS@word@box[2]{\WS@use{#1}\GS@size=\dimexpr\f@size\p@*#2/1000\relax
+  \edef\GS@s{\strip@pt\dimexpr\f@size\p@*\number\p@/\number\GS@base\relax}%
+  \setbox\GS@box\hbox{\beginL\pdfliteral{q \GS@s\space 0 0 \GS@s\space 0 0 cm/W#1 Do Q}\kern\GS@size\endL}%
+  \ht\GS@box=.8\dimexpr\f@size\p@\relax\dp\GS@box=.3\dimexpr\f@size\p@\relax\box\GS@box}
+% every word once into the list of the part in which it stands; a new part begins at a page break, when the last one has 24 pages or more
+\newcommand{\WS@use}[1]{\expandafter\ifx\csname WS@u@#1\endcsname\WS@part\else\global\expandafter\let\csname WS@u@#1\endcsname\WS@part\immediate\write\WS@file{/W#1 #1 0 R}\fi}
+\newcommand{\WS@begin}{\global\WS@n=\value{page}\pdfobj reserveobjnum\xdef\WS@obj{\the\pdflastobj}\xdef\WS@part{\WS@obj}\immediate\openout\WS@file=\jobname.wds \immediate\write\WS@file{<<}\begingroup\edef\x{\endgroup\global\pdfpageresources={\WS@old/XObject \WS@obj\space 0 R}}\x}
+\newcommand{\WS@end}{\immediate\write\WS@file{>>}\immediate\closeout\WS@file\immediate\pdfobj useobjnum \WS@obj file{\jobname.wds}}
+\newcommand{\WS@next}{\ifx\WS@old\relax\else\ifnum\numexpr\value{page}-\WS@n\relax>23 \WS@end\WS@begin\fi\fi}
+\let\WS@old\relax
+\AddToHook{begindocument/end}{\xdef\WS@old{\the\pdfpageresources}\WS@begin}\AddToHook{cmd/clearpage/after}{\WS@next}\AddToHook{enddocument/afterlastpage}{\WS@end}
+\newcommand{\Lt}[1]{\mbox{\itshape #1}}
+% ---- a drawing beside the paragraphs that follow; it may reach over several of them
+\newdimen\SdH\newdimen\SdW\newbox\SdBox\newcount\SdN\newcount\SdK\newif\ifSdLeft
+\newcommand{\SdClear}{\par\ifdim\SdH>0pt \nobreak\vskip\SdH\fi\global\SdH=0pt }
+% {width}{drawing}{caption}
+\newcommand{\SideFig}[3]{\SdClear\setbox\SdBox=\vtop{\hsize=#1\relax\vskip0pt\hbox to\hsize{\hss#2\hss}\vskip 3pt{\ENset\fontsize{9}{11.4}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\hyphenpenalty=10000\noindent#3\par}}%
+  \dimen@=\dimexpr\ht\SdBox+\dp\SdBox\relax\needspace{\dimexpr\dimen@+10pt\relax}\global\SdW=#1\relax\global\SdH=\dimexpr\dimen@+9pt\relax\dimen@ii=\prevdepth
+  \nointerlineskip\vbox to0pt{\vskip 3pt\hbox to\hsize{\ifSdLeft\box\SdBox\hfil\else\hfil\box\SdBox\fi}\vss}\nobreak\ifdim\dimen@ii>-900pt \prevdepth=\dimen@ii\else\prevdepth=0pt \fi}
+\newcommand{\SdShape}{\ifdim\SdH>0pt \SdN=\numexpr\dimexpr\SdH+.42\baselineskip\relax/\baselineskip\relax\ifnum\SdN<1 \SdN=1 \fi\hangindent=\ifSdLeft\else-\fi\dimexpr\SdW+5.5mm\relax\hangafter=-\SdN\emergencystretch=3em
+  \def\SdP{}\SdK=0 \loop\ifnum\SdK<\SdN\edef\SdP{\SdP10000 }\advance\SdK1 \repeat\interlinepenalties=\numexpr\SdN+1\relax\SdP0 \fi}
+\newcommand{\SdLess}{\ifdim\SdH>0pt \global\advance\SdH-\dimexpr\prevgraf\baselineskip+\RowGap\relax\ifdim\SdH<3pt \global\SdH=0pt \else\nobreak\fi\fi}
+% ---- paragraphs: {anchors and labels}{number}{words}; the second and later ones of a passage; the Arabic
+\newif\ifKeepNext\newcommand{\RowEnd}{\ifKeepNext\nobreak\global\KeepNextfalse\fi\vskip\RowGap}      % \KeepNexttrue: the closing line that follows stays with the paragraph
+\renewcommand{\Pr}[3]{\par{\ENset\SdShape\noindent\strut\Beam{#2}#1#3\strut\par\SdLess}\RowEnd}
+\newcommand{\WideF}[1]{\par\nobreak\vskip 3pt{\setbox0\hbox{#1}\ifdim\wd0>\hsize\noindent\resizebox{\hsize}{!}{\box0}\else\noindent\hbox to\hsize{\hss\box0\hss}\fi\par}\vskip 3pt\noindent\ignorespaces}
+\newcommand{\Pn}[2]{\par{\ENset\SdShape\noindent\strut#1#2\strut\par\SdLess}\RowEnd}
+\newcommand{\Close}[1]{\SdClear\nobreak\vskip 5pt{\ENset\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\itshape\noindent\strut#1\strut\par}\vskip 12pt}
+% ---- figures on lines of their own: \FigRow{one \FigOne after the other}
+\newcommand{\FigOne}[3]{\vtop{\hsize=#1\relax\vskip0pt\hbox to\hsize{\hss#2\hss}\vskip 3pt{\ENset\fontsize{9}{11.4}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\hyphenpenalty=10000\noindent#3\par}}}
+\newcommand{\FigRow}[1]{\SdClear\begin{figure}[htbp]\noindent\hbox to\hsize{\hss#1\hss}\end{figure}}
+\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.8}\renewcommand{\textfraction}{.03}\renewcommand{\floatpagefraction}{.72}\setlength{\floatsep}{9pt}\setlength{\textfloatsep}{13pt}\setlength{\intextsep}{9pt}\setlength{\abovecaptionskip}{0pt}\setlength{\belowcaptionskip}{0pt}
+% ---- tables: {En or Ar}{size}{lines}{size of the heads}
+\newenvironment{TabTurned}{\begin{landscape}}{\end{landscape}}      % a table too wide for the page stands on a turned page
+\newcommand{\BeamIn}{\renewcommand{\Rim}[1]{\LR{\normalfont\sffamily\fontsize{9}{11}\selectfont\color{Ochre}##1}\hskip 4mm\relax}}      % on a turned page with Arabic the number of the passage stands in the line; in the margin it would meet the running head
+\newcommand{\TabHd}[1]{{\color{Ochre}#1}}\newcommand{\TabSpan}[1]{\rule{0pt}{2.5ex}{\bfseries\color{Ink}#1}}\newcommand{\Dt}{\raisebox{.25ex}{\color{Faint}\textquotedbl}}
+\newenvironment{TabBlock}[4]{\SdClear\begingroup\csname#1set\endcsname\fontsize{#2}{#3}\selectfont\hfuzz=2pt\tabcolsep=0pt\LTleft=\fill\LTright=\fill\LTpre=4pt\LTpost=9pt\setlength{\aboverulesep}{1.2pt}\setlength{\belowrulesep}{1.6pt}\def\HdS{\fontsize{#4}{\dimexpr#4pt*5/4\relax}\selectfont\color{Ink}}}{\endgroup}
+\def\Enset{\ENset}\def\Arset{\SAset}
+\newcommand{\Hd}[1]{{\HdS#1}}
+\newcommand{\TabGo}[1]{\par{\SAset\ArJ\noindent\strut{\color{Dim}#1}\strut\par}\vskip\RowGap}
+% ---- the treatises
+\newcommand{\Treatise}[4]{\SdClear\clearpage\Drop{#1}{0}{#2}\ENhead{\Series{THE CANON OF MASʿŪD}}\vskip 6pt\ENhead{\fontsize{23}{28}\selectfont\color{Ink}#3}\vskip 2pt\ENhead{\fontsize{12.6}{16}\selectfont\itshape\color{Dim}#4}\vskip 5pt\Rule\vskip 12pt}
+\newcommand{\Chap}[4]{\SdClear\FloatBarrier\vskip 17pt\needspace{128pt}\ENhead{\Drop{#1}{1}{#2}{\sffamily\fontsize{9.6}{12}\selectfont\color{Ochre}#3}\ifx\relax#4\relax\else\\*[1.5pt]\fontsize{14.4}{18.4}\selectfont\bfseries\color{Ink}#4\fi}\nobreak\vskip\RowGap}
+\newcommand{\Sect}[4]{\SdClear\vskip 9pt\needspace{96pt}\ENhead{\Drop{#1}{2}{#2}{\sffamily\fontsize{9}{11.4}\selectfont\color{Ochre}#3}\ifx\relax#4\relax\else\\*[1pt]\fontsize{12.6}{16}\selectfont\bfseries\color{Ink}#4\fi}\nobreak\vskip\RowGap}
+\newcommand{\Subh}[2]{\SdClear\vskip 5pt\needspace{74pt}\ENhead{#1\bfseries\color{Sea}#2}\nobreak\vskip 4pt}
+\newcommand{\Stay}[1]{\par\needspace{#1pt}}
+% ---- the Arabic: 12.4 points; numbers at the left lead to the English
+\renewcommand{\SAset}{\normalfont\fontsize{12.4}{19}\selectfont\parindent=0pt\parskip=0pt\emergencystretch=2.5em\tolerance=2500\relax}
+\newcommand{\ArJ}{\leftskip=0pt plus 1fil\rightskip=0pt plus -1fil\parfillskip=0pt plus 1fil}      % the last line of a paragraph ends at the left
+\newcommand{\Rim}[1]{\Beside{\hfil\rlap{\hskip 3mm\normalfont\sffamily\fontsize{9}{11}\selectfont\color{Ochre}#1}}}
+\newcommand{\Pag}[1]{\Beside{\llap{\normalfont\sffamily\fontsize{7.4}{9}\selectfont\color{Faint}p.\,#1\hskip 3mm}\hfil}}
+\newcommand{\Lz}[1]{\mbox{$\overline{\mbox{\kern.5pt\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR\kern.5pt}}$}}      % letters of points have a stroke over them, as in the manuscript
+\newcommand{\OrP}[3]{\par{\SAset\ArJ\SdShape\noindent\strut#1\ifx\relax#2\relax\else\Rim{#2}\fi\beginR\GlyphFace{AR}\GS@rtltrue#3\GS@flush\endR\strut\par\SdLess}\vskip\RowGap}
+\newcommand{\OrH}[3]{\SdClear\vskip #1pt\needspace{88pt}{\SAset\interlinepenalty=10000\ArJ\noindent\strut\Rim{#2}\SA{\color{Ink}\bfseries#3}\strut\par}\nobreak\vskip 5pt}
+% ---- the readings: {anchor}{number}{Arabic words}{what the copies have}
+\newcommand{\Rdn}[4]{\par{\ENset\fontsize{9.2}{12.4}\selectfont\emergencystretch=3em\raggedright\hyphenpenalty=300\hangindent=9mm\hangafter=1\noindent\hbox to 9mm{\normalfont\sffamily\fontsize{7}{8}\selectfont\hyperlink{#1}{\color{Ochre}#2}\hss}{\color{Ink}#3}\hskip .3em\relax{\color{Ochre}]}\hskip .35em\relax#4\par}\vskip 1.6pt}
+% a number of a table or a drawing: {place}{what is to be said}
+\newcommand{\Rdt}[2]{\par{\ENset\fontsize{9.2}{12.4}\selectfont\emergencystretch=3em\raggedright\hyphenpenalty=300\hangindent=4mm\hangafter=1\noindent{\color{Ink}\bfseries#1}\hskip .5em\relax#2\par}\vskip 1.6pt}
+\newcommand{\Nh}[1]{\par\addvspace{11pt}\ifnum\col@number>1 \penalty-120 \else\needspace{60pt}\fi\ENhead{\bfseries\color{Ink}#1}\nobreak\vskip 4pt}
+\newcommand{\Nq}[4]{\par{\ENset\fontsize{10.2}{13.8}\selectfont\emergencystretch=4em\noindent\llap{\AtKey{nt#1}\normalfont\sffamily\fontsize{7.6}{9}\selectfont\color{Ochre}#1\hskip 3mm}\hyperlink{#2}{\sffamily\fontsize{8.4}{10}\selectfont\color{Sea}#3}\hskip .55em\relax#4\par}\vskip 3pt}
+% ---- contents
+\newcommand{\CoT}[3]{\par\vskip 9pt\needspace{60pt}{\ENset\fontsize{11.6}{14.6}\selectfont\bfseries\color{Ink}\noindent\hbox to\hsize{\Go{#1}{#2}\quad\normalfont\itshape\color{Dim}#3\hfil\normalfont\Go{#1}{\PageFor{#1}}}\par}\nobreak\vskip 2pt}
+\newcommand{\CoC}[3]{\par{\ENset\fontsize{9.6}{12.1}\selectfont\noindent\hangindent=8mm\hangafter=1\rightskip=10mm plus 2em\parfillskip=-10mm\hyphenpenalty=10000\hbox to 8mm{\color{Ochre}#2\hss}#3\nobreak\hskip .8em plus 1fil\Go{#1}{\PageFor{#1}}\par}\vskip 1pt}
+% his own list of chapters, in two columns
+\newcommand{\OwH}[1]{\par\vskip 6pt\needspace{40pt}{\ENset\fontsize{9.6}{12}\selectfont\bfseries\color{Ink}\noindent#1\par}\nobreak\vskip 1pt}
+\newcommand{\OwE}[1]{\par{\ENset\fontsize{9}{11.4}\selectfont\itshape\color{Dim}\noindent#1\par}}
+\newcommand{\Ow}[3]{\par{\ENset\fontsize{9}{11.4}\selectfont\raggedright\hyphenpenalty=10000\noindent\hskip#1mm\hangindent=\dimexpr#1mm+6mm\relax\hangafter=1\hbox to 6mm{\color{Ochre}#2\hss}#3\par}}
+% a word and what is said about it: {English}{in Latin letters}{Arabic}{Arabic sentence}{English sentence}{passage}
+\newcommand{\Hx}[5]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 3pt\noindent\hbox to\textwidth{\vtop{\hsize=.51\textwidth\ENset\fontsize{9.8}{12.8}\selectfont\noindent\strut{\bfseries\color{Ink}#1}\hskip .6em\relax{\itshape\color{Dim}#2}\par\noindent\strut#5\strut\par}\hfil\vtop{\hsize=.455\textwidth\SAset\fontsize{10.8}{15.8}\selectfont\ArJ\noindent\strut{\color{Ochre}#3}\strut\par\noindent\strut#4\strut\par}}\par\penalty200\vskip 4pt}
+\newcommand{\Hw}[6]{\Hx{#1}{#2}{#3}{#4}{#5 \hyperlink{e#6}{\sffamily\fontsize{8}{9}\selectfont\color{Sea}#6}}}
+\makeatother

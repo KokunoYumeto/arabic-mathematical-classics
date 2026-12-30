@@ -1,0 +1,12 @@
+% The drawings of the Canon. \BirEn{KEY} and \BirAr{KEY}; lengths in millimetres; strokes stand once for both forms.
+\makeatletter
+\newcommand{\BD}[2]{\fill(#1,#2)circle[radius=.42];}
+\newcommand{\B@put}[4]{\node[anchor=base west,inner sep=0pt,outer sep=0pt,rotate=#3]at(#1,#2){#4};}
+\newcommand{\BLe}[4]{\B@put{#1}{#2}{#3}{\normalfont\fontsize{8.8}{9}\selectfont#4}}
+\newcommand{\BWe}[4]{\B@put{#1}{#2}{#3}{\normalfont\fontsize{7.4}{8}\selectfont#4}}
+\newcommand{\BLa}[4]{\B@put{#1}{#2}{#3}{\normalfont\fontsize{10.2}{11}\selectfont\ArFigWord{#4}}}
+\newcommand{\BWa}[4]{\B@put{#1}{#2}{#3}{\normalfont\fontsize{8.6}{9}\selectfont\ArFigWord{#4}}}
+\newcommand{\ArFigWord}[1]{\leavevmode{\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
+% \BirPic{KEY}{x0}{y0}{x1}{y1}{strokes}{dots}{letters}
+\newcommand{\BirPic}[8]{\begin{tikzpicture}[x=1mm,y=1mm]\useasboundingbox(#2,#3)rectangle(#4,#5);\begin{scope}[line cap=round,line join=round,line width=.42pt]\draw#6;#7\end{scope}#8\end{tikzpicture}}
+\makeatother

@@ -1,0 +1,32 @@
+% al-Biruni, The Canon of Masud: the English with drawings and tables, notes and words, the Arabic text. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=22mm,headheight=16pt,headsep=13pt,footskip=27pt]{geometry}
+\input{preamble}
+\usepackage{placeins}\usepackage{pdflscape}\usepackage{afterpage}
+\input{figures}
+\renewcommand{\ENtitle}{al-B\=\i r\=un\=\i, \emph{The Canon of Mas\raise.35ex\hbox{\tiny`}\kern-.05em\=ud}}
+\begin{document}
+\pagestyle{nila}
+\input{front}
+\input{contents}
+\input{body}
+\Ptitle{notes}{Notes}{AFTER THE TEXT}{Notes}{}{}
+\input{notes}
+\input{words}
+\Ptitle{original}{The Arabic text}{AFTER THE TEXT}{The Arabic text}{}{}
+\input{original}
+\Ptitle{readings}{Readings}{AFTER THE TEXT}{Readings}{}{}\input{readintro}
+\begin{multicols}{2}\raggedcolumns
+\input{readings}
+\end{multicols}
+\Ptitle{tablenotes}{The tables}{AFTER THE TEXT}{Single numbers of the tables}{}{}\Full{Numbers and columns of the tables that need a word. “The copies” are the print of Hyderabad and the manuscript of 1108. The place is given by the first number of the line and the head of the column.}
+\begin{multicols}{2}\raggedcolumns
+\input{tablenotes}
+\end{multicols}
+\Ptitle{drawingnotes}{The drawings}{AFTER THE TEXT}{The drawings and the print}{}{}\Full{In what our drawings differ from those of the print. They follow the text where it gives a measure, and the manuscript of 1108 where the print has lost or changed something. Drawings without an entry agree with the print.}
+\begin{multicols}{2}\raggedcolumns
+\input{drawingnotes}
+\end{multicols}
+\input{back}
+\end{document}

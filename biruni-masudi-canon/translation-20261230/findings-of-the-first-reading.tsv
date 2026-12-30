@@ -1,0 +1,196 @@
+reader	number	kind	English then	proposal	reason
+1	P0242	term	Principle 1	The first principle	Same heading form as in the third to sixth principles
+1	P0247	term	Principle 2	The second principle	Same heading form as in the third to sixth principles
+1	P0253	unclear	There they would never be equal at all; on the middle parallel they would be unequal there and at other dwellings alike.	On the line of equality they would never be equal at any time of year, and when the sun was on the middle parallel they would be unequal there and at every other dwelling as well.	Two uses of "there" and an unnamed sun make it hard to follow
+2	P0305	meaning	the days have been moved in Persia to the end of	the days have been moved in Fārs to the end of	فارس is the province the Daylamites held, not all Persia
+2	P0330	slip	the era of Philip in al-Maʾmūn’s astronomical tables	the era of Philip in Theon’s astronomical tables	ثاون
+2	P0330	unclear	so that the rows for the years and hours matched those for the months and days	so that the rows for the years and hours together were as many as those for the months and days together	The point is 18 + 24 = 12 + 30 rows
+2	P0333	slip	1/4 of a day plus 1/46 of a day	1/4 of a day plus 1/76 of a day	ستة وسبعين
+2	P0335	meaning	This was although Zarathustra of Ādharbayjān	The reason for it is that Zarathustra of Ādharbayjān	وسببها ان gives the reason, not a concession
+2	P0340	remark	قبا ويغز	Probably قتا ويغر, Qitā (the Khitai) and Yughur (the Uyghurs), eastern peoples whose names differ from the print only in their dots.	Dots lost; both are eastern neighbors of Khotan and China
+2	P0342	term	their astronomical handbooks give	their astronomical tables give	زيجات is “astronomical tables” in P0330
+2	P0377	meaning	At the same time you carry the accumulated parts to the beginning of the following year	At the same time you move on from the end of the last of those years to the beginning of the following year	Garbled آخر أخيرتها; the Isfandārmadh sentence says the same
+2	P0377	remark	اجزاء جبرتها	Read آخر أخيرتها, “the end of the last of them,” as in آخر يوم من اخيرتها in P0374; the added 1 leads from the last day of the last complete year to the next Nawrūz.	Same letters, wrongly dotted and divided
+2	P0377	meaning	Notice that from Sunday to day 3 there are 2 days	Notice that from Sunday to Tuesday there are 2 days	يوم الثلاثة is the name of the weekday
+2	P0387	term	from the combined table	from the master table	الجدول الجامع is “master table” in P0389, P0390, P0399, P0401, P0402
+2	P0397	meaning	lower them by means of the fourth table	lower them to the fourth table	الى الجدول الرابع: down to the rank of single days
+2	P0398	term	Procedure 3. Folding	Part 3. Folding	الضرب is “part” in P0346 and P0380
+2	P0399	term	Let us return to the third procedure to finish the chapter	Let us return to the third part to finish the chapter	الضرب is “part” in P0346 and P0380
+2	P0406	slip	The Hijra date comes out as 24 Ramaḍān 387	The Hijra date comes out as 25 Ramaḍān 387	الخامس والعشرين
+2	P0406	slip	It is Friday, 24 Ramaḍān 387	It is Friday, 25 Ramaḍān 387	الخامس والعشرين
+3	P0410	unclear	But try to establish whether the events themselves really happened, and the task is possible in much the way an impossibility is.	But try to establish whether the events themselves really happened, and the task, though possible, is as good as impossible.	ممكنا كالممتنع; the old wording has to be read twice
+3	P0413	meaning	they learned the general practice of postponement from the Jews	they learned postponement, in a rough form, from the Jews	جليل is rough, against دقيق, as in P0566
+3	P0417	slip	Add 1,399 years to the year of Yazdgird.	Add 1,379 years to the year of Yazdgird.	Read وسبعين for وتسعين: 424 + 955 = 1,379 (P0415, P0419)
+3	P0417	remark	تسع مائة وخمس وخمسين	955 is right (P0415 gives 955 years and 3 months). The wrong number is 1,399, which should be 1,379 = 424 + 955. Drop this remark and put one at الفا وثلاث مائة وتسع وتسعين.	The remark corrects the wrong one of the two numbers
+3	P0417	remark	زدنا على سنى تاريخ يزدجرد ... وزدنا عليها تسعين يوما	The rule holds with Y+1379+q; 1399 is the misprint of the text.	424 + 955 = 1,379
+3	P0427	meaning	If there are not, subtract 1 less from the years and add 365 to the days.	If there are not, take 1 from the years that are left and add 365 to the days.	نقصنا من السنين الباقية واحدة: one more is taken away, not one less
+3	P0429	slip	3 from the months	2 from the months	Read شهرين: only Muḥarram and Ṣafar were complete (P0441)
+3	P0436	meaning	Cast out the missing days from 10 Tishrīn II and you reach 29 Āb.	Count off those 293 days from 10 Tishrīn II and you reach 29 Āb.	The 293 days are counted off; no days are missing
+3	P0440	slip	Whenever we add the days of drift to the position of the given day	Whenever we subtract the days of drift from the position of the given day	Read نقصنا ... من: P0427 subtracts them, as Nawrūz moves later
+3	P0445	meaning	show how far the Jews are from knowing the dates, let alone the kings themselves or their names	show how far the Jews are from knowing the dates, and even from knowing the kings themselves and their names	بل عن معرفة الملوك: indeed even the kings, not let alone
+3	P0445	meaning	those after it are lunar, without a further label	those after it are lunar, with no postponement	Read غير منسوءة, the same misprint as in P0413
+3	P0445	remark	غير منسوبة	Read غير منسوءة: lunar years in which no month is put back (النسىء), the same misprint as منسوبة in P0413. A slip, not a doubt.	The word is known from P0413
+3	P0494	slip	each 1/1,500 of the daytime	each 1/2,500 of the daytime	Read الفين وخمسمائة: 6 cycles in 15 parts, 2/5 cycle (P0495)
+3	P0503	slip	2 days, 16 hours, and 95 ḥalaqim	2 days, 16 hours, and 595 ḥalaqim	Read وخمسمائة وخمس وتسعين: P0565 gives 6,939 days, 16 hours, 595
+3	P0538	unclear	It is the only fast prescribed in scripture, which speaks of humbling oneself, meaning specifically to fast in Hebrew.	It is the only fast prescribed in scripture. The text speaks of humbling oneself, which in Hebrew means precisely fasting.	The old wording sounds like fasting in the Hebrew language
+3	P0561	term	The other Hanina was burned	The other Ḥanina was burned	Same name as Ḥanina in P0560
+3	P0565	meaning	The total makes 7 months, with a remainder in ḥalaqim, so there is a perceptible difference between the total sought and the one found.	The total makes 7 months, with a few ḥalaqim left over, so there is no perceptible difference between the total sought and the one found.	بكون is لا يكون; only so does 19 years follow
+3	P0565	remark	ويبقى من الحيلق بكون هذا المجتمع بين المطلوب وبين هذا الموجود شىء يحس به	Read لا يكون for بكون: 7 ḥalaqim are left, and there is no perceptible difference between what is sought and what is found. That is why 19 years were chosen.	The negation is hidden in the garbled بكون
+3	P0566	term	the mark for the second ʿibbur is E (5)	the mark for the second ʿibbur is H (5)	The same word is spelled BHZYGWḤ in P0502
+3	P0566	term	at the end of the maḥzor, H (8). Putting the marks together gave them the word BEZYGWH.	at the end of the maḥzor, Ḥ (8). Putting the marks together gave them the word BHZYGWḤ.	The same word is spelled BHZYGWḤ in P0502
+3	P0567	term	the sequence that gives BEZYGWH	the sequence that gives BHZYGWḤ	The same word is spelled BHZYGWḤ in P0502
+3	P0567	term	shifts the order of the marks to ADWTBEZ	shifts the order of the marks to ADWṬBHZ	The same word is spelled ADWṬBHZ in P0527
+3	P0567	meaning	the marks become GYHADR. But they gave this sequence a different label, GBTBG.	the marks become GHḤADWṬ. But they gave this sequence a different label, GBṬBG.	Garbled from جهحادوط, years 3, 5, 8, 11, 14, 16, 19
+3	P0567	remark	جيحادر	Read جهحادوط, GHḤADWṬ: 3, 5, 8, then the units of 11, 14, 16, and 19. These are the years that the label GBṬBG describes: 3, then 2, three times 3, 2, 3.	All seven letters can be restored in the notation of the other two
+3	P0567	remark	ابتداء المحزور من السنة الثالثة فى الترتيب الاول	Drop the doubt. Year 1 of this cycle is year 3 of the first sequence: 5, 7, 10, 13, 16, 18, and 21 (= 2) become 3, 5, 8, 11, 14, 16, and 19.	The text is right; the shift is by two years
+3	P0571	term	And ʿArava would fall on a Sabbath	And Aravah would fall on a Sabbath	The same feast is Aravah in P0541
+3	P0573	slip	2 hours and 991 ḥalaqim before noon	2 hours and 491 ḥalaqim before noon	Read واربع مائة: noon less 3 hours 589 of daytime (P0575)
+4	P0581	term	The intercalations follow BEZYGWH, so	The intercalations follow the B-H-Z-Y-G-W-Ḥ pattern, so	Same word as in P0584 and P0602; E for H is wrong.
+4	P0592	slip	ʾ-D-W-Ṭ-B-H-Z reckoning	ʾ-D-Z-Ṭ-B-H-Z reckoning	ادزطبهز: from year 10, years 10,13,16,18,2,5,7 become 1,4,7,9,12,15,17
+4	P0592	remark	ادوطبهز	Read ادزطبهز, the pattern for years 1, 4, 7, 9, 12, 15, and 17. Counted from the 10th year, the 16th year of the maḥzor is the 7th. The printed letter و would make it the 6th.	Year 6 would be maḥzor year 15, which is plain.
+4	P0639	slip	the angel put in charge of water	the angel put in charge of water	الموكّل for المؤكل, as in P0640; the English is right
+4	P0650	term	Bīwarāsb had kept them from him	Bīwarāsp had kept them from him	Same name is Bīwarāsp in P0646.
+4	P0650	term	in the same way as Nawadrūz, except	in the same way as Nawad-rūz, except	Same name is Nawad-rūz in P0649.
+4	P0651	term	Armāyīl, Bīwarāsb’s vizier, was	Armāyīl, Bīwarāsp’s vizier, was	Same name is Bīwarāsp in P0646.
+4	P0651	term	hid them in the district of Dunbāwand	hid them in the district of Damāvand	Same mountain is Damāvand in P0646.
+4	P0651	term	put him in charge of Dunbāwand	put him in charge of Damāvand	Same mountain is Damāvand in P0646.
+4	P0664	slip	Since the Indians use only half chords	Since the Indians use only half chords	اذ for اذا, a reason and no condition; the English is right
+4	P0696	unclear	If either of those two chords is unknown, it can be found from the other two.	If any one of these three chords is unknown, it can be found from the other two.	Three chords are meant; “either ... other two” does not fit.
+4	P0730	unclear	Its ratio to the square of [DE], which is 1, is the same as the ratio with the square of the chord of a third as its first term, whatever scale we choose.	Its ratio to the square of [DE], which is 1, is the same as the ratio of the square of the chord of a third, on whatever scale we choose, to the square of the chord of a ninth on that scale.	Second term, named in P0731, is needed to understand the ratio.
+5	P0928	slip	the inscribed pentagon	the inscribed polygon of 15 sides	Read ذا الخمسة عشر ضلعا: Elements IV.16; its side subtends 24 degrees
+5	P0932	meaning	His associate admitted to me in person	He himself admitted to me in person	صاحبه: the author of the observation (عمل), al-Khujandī himself
+5	P0981	term	at a distance equal to the side of the square	at a distance equal to the side of the inscribed square	ضلع المربع is “side of the inscribed square” in P0908–P0948
+5	P0986	term	people who follow their astronomical handbooks blindly	people who follow their zījes blindly	الزيجات is “zījes” in P0778
+5	P0990	term	at a distance equal to the side of the square	at a distance equal to the side of the inscribed square	ضلع المربع is “side of the inscribed square” in P0908–P0948
+5	P0993	term	at a distance equal to the side of the square	at a distance equal to the side of the inscribed square	ضلع المربع is “side of the inscribed square” in P0908–P0948
+5	P0993	unclear	In triangle [TKM], the sine of angle [M], whose measure is [DH], the distance of the star’s degree from the solstice, obtained by adding a quarter circle to its distance from the equinox, is to the sine of angle [K]	In triangle [TKM], the measure of angle [M] is [DH], the distance of the star’s degree from the solstice, obtained by adding a quarter circle to its distance from the equinox. The sine of this angle is to the sine of angle [K]	Subject and verb of the proportion stand too far apart
+6	P1027	meaning	If the altitudes are not on opposite sides, either because	If the altitude at the place of known latitude is south, subtract this difference from its latitude. If it is north, add the difference to its latitude. This gives the unknown latitude. ¶ If the altitudes are not on opposite sides, either because	The first sentence of the Arabic, the rule for opposite sides, is missing.
+6	P1028	meaning	distinct from [A]	farther south than [A]	الاجنب is the comparative of south; BM is smaller than AM.
+6	P1102	slip	toward the south if the sun is ascending, from the beginning of Capricorn to the end of Gemini, or toward the north if it is descending	toward the north if the sun is ascending, from the beginning of Capricorn to the end of Gemini, or toward the south if it is descending	نحو الشمال ان كانت صاعدة، ونحو الجنوب ان كانت هابطة: growing declination carries the exit mark south.
+6	P1157	slip	until [ZT] equals the greatest declination	until [DT] equals the greatest declination	[DT]: the pole’s altitude, named just before, reaches the greatest declination.
+6	P1168	term	[SMO] the time triangle	[SMO] the triangle of the time	مثلث الوقت is “the triangle of the time” in Chapter 13.
+6	P1168	slip	But it measures the arc [MZ], whereas [MS] is measured on the scale	But it, like [MS], is measured on the scale	لكنه و[MS] مقدّران: the proportion gives MO on the scale of MS.
+7	P1193	meaning	because the square of [KO] equals the square of [ME]	because [KO] plays the same part as [ME]	قوة here is function: KO stands as the horizon does; no squares
+7	P1199	meaning	what is left of [YH] is equal to [ZK]	what is left, [YH], is equal to [ZK]	YH itself is the remainder after the common arc YK is removed
+7	P1217	unclear	the inhabited part of the earth was found to extend in longitude across approximately half a revolution of the inhabited quarter	along the length of the inhabited quarter, settlement was found to extend over approximately half a revolution	Half a revolution of longitude, not half a revolution of the quarter
+7	P1272	meaning	the projection of the stone of Mecca onto our horizon	the foot of the perpendicular dropped from Mecca onto our horizon	مسقط الحجر is the usual term for the foot of a perpendicular
+7	P1272	remark	مسقط حجر مكّة	مسقط الحجر, literally “where the stone falls,” is the usual term for the foot of a perpendicular. Here it is the foot of the perpendicular from [H], the point that stands for Mecca. The Stone of the Kaʿba is not meant.	A term of geometry, so no doubt remains
+8	P1437	slip	the sine of angle [O], the complement of the latitude	the sine of angle [M], the latitude	زاوية [M] العرض; [OS] lies opposite [M], as in P1427 and P1417
+8	P1437	term	which make up the second pair, we cannot	which make up the second combination, we cannot	الاقتران is combination in P1401–P1426
+8	P1437	term	If this pair is given with the noon altitude, it yields nothing.	If this combination is taken with the noon altitude, it yields nothing.	الاقتران is combination in P1401–P1426
+8	P1437	term	Its ratio to [OS], the horizontal side, is	Its ratio to [OS], the horizontal leg, is	الضلع الأفقى is horizontal leg in P1402–P1427
+8	P1437	term	The horizontal side is therefore known on the scale	The horizontal leg is therefore known on the scale	الضلع الأفقى is horizontal leg in P1402–P1427
+8	P1438	term	The third pair, the altitude and the elapsed arc, gives no result	The third combination, the altitude with the elapsed arc, gives no result	الاقتران is combination in P1401–P1426
+8	P1438	term	as we did in the third combination	as we did in the third pairing	الازدواج الثالث is the third pairing of P1394, not الاقتران
+8	P1454	meaning	Correct some of these stretches by taking off 1/7 and others by taking off 1/6, according to our judgment of the routes they follow. That leaves an adjusted distance of 284 farsakhs. Its arc is ⟨15;2,7⟩ and its chord ⟨0;15,41,59,0⟩.	As for the distance between Shiraz and Ghazna, from Shiraz to al-Sīrajān in the land of Kirmān is 78 farsakhs, from there to the edge of the desert 47, on to Zaranj, the city of Sijistān, 70, to the town of Bust 60, and to Ghazna 80.	English repeats P1455; the itinerary is missing. Read زرنج and سجستان
+8	P1457	slip	3 1/2 hours west of Babylon	1/2 plus 1/3 of an hour west of Babylon	بنصف وثلث ساعة; the Almagest gives 5/6 of an hour
+9	P1517	slip	1/5 of an hour after sunrise, after previously putting it	1 1/5 hours after sunrise, after previously putting it	بساعة وخمس ساعة: 1/20 day is 1 1/5 hours; later figures use 1/5
+9	P1517	slip	the lengths of the two springs	the lengths of the two quarters	الربعين: spring and summer are meant, not two springs
+9	P1526	term	In al-Jurjāniyya in Khwarazm	In Gurganj in Khwarazm	الجرجانية is Gurganj in P1511 and P1571
+9	P1527	unclear	Its share of the equation will be 0, close to ⟨0;9,55⟩	Its share of the equation will be close to ⟨0;9,55⟩	The stray zero confuses; the remark itself says to omit it
+9	P1538	term	the latitude I stated for al-Jurjāniyya	the latitude I stated for Gurganj	الجرجانية is Gurganj in P1511 and P1571
+9	P1553	term	in the first and second sides introduces	in the first and second legs introduces	الضلع الاول والثانى are the two legs of P1520 and P1540
+9	P1565	term	That affects the two sides	That affects the two legs	الضلعين are the two legs of P1520 and P1540
+9	P1567	term	to get [ZT], the second side	to get [ZT], the second leg	الضلع الثانى is the second leg in P1520 and P1540
+9	P1567	term	half of [ZT], the second side	half of [ZT], the second leg	الضلع الثانى is the second leg in P1520 and P1540
+9	P1567	term	Since [DKL] is a broken chord	Since [DKL] is a broken line	خط منحنى is “broken line” in P1527
+9	P1568	term	⟨0;1,35,32,34⟩, is the second side	⟨0;1,35,32,34⟩, is the second leg	الضلع الثانى is the second leg in P1520 and P1540
+9	P1568	term	For the first side, draw	For the first leg, draw	الضلع الاول is the first leg in P1520 and P1540
+9	P1568	term	which is half of [EZ], the first side	which is half of [EZ], the first leg	الضلع الاول is the first leg in P1520 and P1540
+9	P1568	term	Using its sine and the second side gives	Using its sine and the second leg gives	الضلع الثانى is the second leg in P1520 and P1540
+9	P1568	term	the point with the tangency property	the point of tangency	The same Arabic is “the point of tangency” in P1520 and P1540
+9	P1568	remark	النقطة التى لها قوة التماس	The point so designated is the apogee, as in P1520.	135° less the stated distance gives the stated apogee; no doubt remains
+9	P1582	slip	perceptible in the two years	perceptible over the years	السنين: a slow variation shows over many years; no two years are named
+9	P1587	slip	⟨3498890777⟩	⟨3498860777⟩	3498860777: the divisor in P1517 and the stated interval require 60, not 90
+10	P1646	slip	28,879,950,000 revolutions in longitude	28,876,650,000 revolutions in longitude	28876650000 (26,716,650,000 months plus 2,160,000,000 solar years)
+10	P1654	slip	After 5 complete revolutions	After 12 complete revolutions	اثنى عشر دورا (354 days at 13;10,35 make 12 revolutions and 345;50)
+10	P1654	slip	⟨345;50,17,26⟩	⟨345;50,57,26⟩	The daily motion times the interval; same error remarked at P1673.
+10	P1654	remark	تعديل الزمان	The correction that turns time reckoned in unequal days into time in equal mean days.	The remark explains it wrongly; P1634 and P1635 have it right.
+10	P1658	remark	لتعمهما المؤامرة	In astronomical handbooks المؤامرة is the set procedure of a calculation, as at P1618, P1636, and P1711; the word is sound here.	It is his regular technical word, not “consultation”; no doubt remains.
+10	P1668	term	That is the count Hipparchus’s combined cycle gives	That is the count Hipparchus’s common cycle gives	جامعة is “common cycle” where he defines it, P1646.
+10	P1668	term	by the number of days in the combined cycle	by the number of days in the common cycle	جامعة is “common cycle” in P1646 to P1652.
+10	P1668	term	given for it in the combined cycle	given for it in the common cycle	جامعة is “common cycle” in P1646 to P1652.
+10	P1668	term	from the combined cycle by proportion	from the common cycle by proportion	جامعة is “common cycle” in P1646 to P1652.
+10	P1668	term	also follows from Hipparchus’s combined cycle	also follows from Hipparchus’s common cycle	جامعة is “common cycle” in P1646 to P1652.
+10	P1668	remark	جامعة	The common cycle of P1646: a period containing whole numbers of days and of the Moon’s several returns.	The remark gives a second English name for the same term.
+10	P1686	term	covered by their combined cycle	covered by their common cycle	جامعة is “common cycle” where he defines it, P1646.
+10	P1695	term	according to Hipparchus’s period relation	according to Hipparchus’s common cycle	جامعة again; “common cycle” in P1646 to P1652.
+10	P1695	remark	جامعة ابّرخس	Hipparchus’s common cycle, as in P1648: a period containing whole numbers of days and of the Moon’s several returns.	The remark gives a third English name for the same term.
+10	P1701	unclear	so it was before the node.¹ Let [E] be its place	so it was before the node. Let [E] be its place	A stray note mark of the print; no note belongs to it.
+10	P1710	meaning	using the rings of an armillary sphere or something that takes their place	using the rings or something that takes their place	The Arabic has only الحلقات; no armillary sphere is mentioned.
+10	P1711	unclear	distances from the Head on the inclined circle, just as for the latitudes of the degrees if the arguments are distances on the ecliptic	distances on the ecliptic	The print repeats a clause; the remark already records it.
+10	P1718	unclear	For those revolutions we know the number of months, and we know the Sun’s motion from the years.	We know the number of months, and so the number of those revolutions, and we know the Sun’s motion from the years.	The revolutions are as many as the months; the sentence hid this.
+11	P1729	meaning	and in the other half it is subtracted.	and in the other half it is subtracted. So line [TGM] seems to turn the epicycle, not around point [T], but along the circumference of the circle of the apogee.	The last sentence of the Arabic is missing; two remarks quote it.
+11	P1734	slip	is counted as a later one	is counted as the third	ثالثا for تاليا: after two number columns the next is third.
+11	P1735	meaning	So [ZG], whose length is between those of [EG] and [TG], is	So [ZG], which lies between lines [EG] and [TG], is	فيما بين خطى tells where the line lies, not its length.
+11	P1739	slip	[KMY] is equal to both. We then use the two to enter	[KMY] is equal to it. We then use it to enter	يساويها and بها for يساويهما and بهما: only the corrected anomaly is meant.
+11	P1784	slip	⟨0;10,51,18,11⟩	⟨0;10,51,44,17⟩	P1722 found ⟨0;10,51,44,17⟩; this is half the ET of P1735.
+11	P1793	term	from the square of the ascendant by the sine	from the ascendant’s quadrature point by the sine	Same point as in P1803; “square” reads as a squared number.
+11	P1795	term	from the square by the sine	from the quadrature point by the sine	Same point as in P1803; “square” reads as a squared number.
+11	P1802	unclear	on the side opposite the zenith, which is to the north.	on the side opposite the zenith, the zenith being to the north.	One cannot tell which of the two is north.
+11	P1811	slip	The Moon’s Parallax	The Sun’s Parallax	الشمس for القمر, probably: chapter 10 did the moon; this seeks the sun’s.
+11	P1818	remark	الفرق بين المنكسفين	فضل ما بين المنكسفين	The remark quotes words that are not in the print.
+12	P1865	slip	the eclipse lasts longer at the top of the epicycle and is shorter at the bottom	the eclipse is shorter at the top of the epicycle and lasts longer at the bottom	تقاصر زمان الكسوف فى ذروة التدوير وامتداده فى سفله
+12	P1873	meaning	because light filters in beside it as you move away from where it falls	because light filters into it with increasing distance from the body that casts it	مظله is what casts the shadow, not where it falls
+12	P1892	slip	Because the Sun is going toward perigee at the first opposition	Because the Sun is going toward apogee at the first opposition	أوجها
+12	P1894	meaning	Let the separations [ZT] and [LS] be measured on great circles.	Join [ZT] and [LS] with arcs of great circles.	Read ونصل for وفضل; the arcs are drawn here
+12	P1895	unclear	and the last can be farther from the node, but so far that the excess of the Moon’s apparent latitude over half the sum of the diameters falls short of [S]	and the last can be farther from the node, as long as the excess of the Moon’s apparent latitude over half the sum of the diameters falls short of [S]	بحيث يقصر states a limit; “but so far that” misleads
+12	P1910	voice	To find [AG], he says that the ratio of its sine	To find [AG], we say that the ratio of its sine	Read نقول for يقول; the author gives his own proof
+12	P1910	voice	He then says that when the shadow is at [B]	We then say that when the shadow is at [B]	Read نقول for يقول; the author himself speaks
+12	P1917	meaning	The diameter of either luminary is on the eastern side of the view, and so we have reckoned it as 12 digits.	The diameter of either luminary looks a span across, and so we have reckoned it as 12 digits.	Read بشبر فى المنظر; a span is 12 fingers, like the gnomon
+12	P1917	remark	بشرقىّ المنظر	Read بشبر فى المنظر, a span to the eye. A span is 12 fingers, which explains the comparison with the gnomon.	Kind slip, not doubt; the sense is recoverable
+12	P1919	meaning	plus the product of [ED] and the arc [DH]	plus the product of the two parts of the bent line, [ED] and [DH]	المنحنى is the bent line; [DH] is a straight line here
+12	P1927	slip	the color of the ground and walls at dawn is different from their color in the shade	the color of the ground and walls in full sunlight is different from their color in the shade	بالضحّ
+13	P1946	slip	The delay sometimes comes to nearly 2 1/20 times.	The delay sometimes comes to nearly 1 1/20 times.	زمانا ونصف عشر زمان: parallax about 1 degree plus the gain
+13	P1954	term	The slant of a solar eclipse and how to draw it	The orientation of a solar eclipse and how to draw it	انحراف of an eclipse is “orientation” in P1931 and P1933
+13	P1955	term	The eclipses of the two luminaries are alike in their slant.	The eclipses of the two luminaries are alike in their orientation.	Same word انحراف as in P1931
+13	P1956	term	What is left is angle [ABO], the slant from the ascendant or the setting point.	What is left is angle [ABO], which gives the orientation, reckoned from the ascendant or the setting point.	Same word انحراف as in P1931 and P1933
+13	P1956	remark	خرج جيب [SK] وتمامها [KT] ... فتبقى زاوية [ABO]	The orientation for the configuration drawn. (The formula itself is right.)	Same word as in P1931; “slant” belongs to Venus and Mercury
+13	P1961	slip	Imagine trying to make it out when it is small.	There it is easily missed when it is small.	فيختلّ ادراكه for فتخيل ادراكه; no imperative is meant
+13	P1962	meaning	That is what people generally see, though they leave the eclipse unmentioned when it amounts to 1 digit.	That is the view most people hold, though they leave the eclipse unmentioned when it amounts to 1 digit.	رأى الجمهور is the view of the majority, not what they see
+13	P1964	unclear	No trial has borne this out for us to look for a reason.	No trial has borne this out, so there is no call to look for a reason.	The old sentence has to be read twice
+13	P1985	unclear	So he sets alongside the greatest distance between the centers of the two luminaries when the interval is 12 1/6 times the least possible interval of times when the distance between the centers is that same number of degrees.	So he takes two values together: the greatest distance between the centers of the two luminaries when the interval is 12 1/6 times, and the least possible number of times when the distance between the centers is 12 1/6 degrees.	“12 1/6 times the least” reads as a multiplication
+13	P1986	meaning	whether smaller or smaller,	whether larger or smaller,	زائدا او ناقصا
+13	P1989	term	Then multiply the shadow of its apparent latitude by the shadow of the latitude of the clime of sight.	Then multiply the tangent of its apparent latitude by the tangent of the latitude of the clime of sight.	The same ظل is “tangent” in P1993 and P1996
+13	P1989	remark	نضرب ظلّه فى ظل عرض اقليم الرؤية ... فيخرج جيب تعديل غروب القمر	\(\sin(AZ)=\tan|\beta_{\rm M,app}|\,\tan(TG)\)	The setting correction is AZ; D is opposite A on the horizon
+13	P1991	remark	فيكون [B] درجة المرئية	Read [Z]; [B] is the Moon’s position on the horizon, and [Z], where [TB] meets the belt, is its apparent degree.	Horizon [ABGD] and belt [AED] meet at [A] and [D]; P1993 has [BZ], [AZ]
+13	P1991	slip	and [AD] is the distance between it and [A], the degree of setting.	and [AZ] is the distance between it and [A], the degree of setting.	[AZ]: P1993 itself calls the equation [AZ]; [AD] is a semicircle
+13	P1993	slip	the tangent of [BZ] to the sine of [AD]. The ratio of the whole sine	the tangent of [BZ] to the sine of [AZ]. The ratio of the whole sine	[AZ], as in تعديل [AZ] below; right triangle [ABZ]
+13	P1993	slip	the tangent of [BZ] to the sine of [AD]. Multiply the second term	the tangent of [BZ] to the sine of [AZ]. Multiply the second term	[AZ], as in تعديل [AZ] below; right triangle [ABZ]
+13	P1993	remark	[ الجيب كله الى ظل تمامها فنسبة جيب [EG] الى الجيب كله وكنسبة الجيب كله الى ظل [TG] لكن نسبة ظل [EG] الى الجيب كله كنسبة ]	The bracketed wording contains a repetition and an incomplete ratio. The tangent of [EG] is to the whole sine as the whole sine is to the tangent of [TG], and also as the tangent of [BZ] is to the sine of [AZ].	[AZ] is the equation, not [AD]
+13	P1993	remark	فاذا ضرب الثانى فى الثالث وقسم المبلغ على الاول	\(\sin(AZ)=\tan(TG)\tan(BZ)\)	[AZ] is the equation, not [AD]
+13	P1993	meaning	If the latter are greater, he adds the corresponding share of the Moon’s gain to the degree of setting; if the former are greater, he subtracts that share from it.	If the new ascensions are greater, he adds the corresponding share of the Moon’s gain to the degree of setting; if the first ones are greater, he subtracts that share from it.	للأخير is the last computed; a later time means more gain
+13	P1993	remark	فان كان الفضل للأخير زاد حصته منها من سبق القمر على درجة الغروب	\(\Delta\lambda_{\mathrm{set}}=(g/\omega)(\alpha_{\mathrm{mid,new}}-\alpha_{\mathrm{mid,old}})\)	Sign reversed: a later moonset adds to the Moon’s place
+13	P2040	slip	If the Moon’s declination [KM] is less than [YZ], the Sun’s declination,	If the Moon’s declination [KM] is less than [BZ], the Sun’s declination,	[BZ]; [YZ] equals [KM] in P2025
+13	P2040	slip	at [L] you add to [YZ] on its circle an arc [BH]	at [L] you add to [BZ] on its circle an arc [BH]	[BZ], as in P2023: نزيد على [BZ] ميل الشمس قوس [BH]
+13	P2040	remark	فاذا [L] زيد	The second [L] is probably intrusive. The arc being added is [BH], and the arc to which it is added is the Sun’s declination [BZ], printed here as [YZ].	P2023 adds [BH] to [BZ]
+14	P2077	unclear	In that respect it is like places with latitude as far as stars for which either of those two conditions is permanent.	In that respect it is like places with latitude, as far as their always visible and always hidden stars are concerned.	the sentence breaks off; it lacks its ending
+14	P2229	slip	Or subtract the arc from the star’s degree of setting	Or subtract the arc from the star’s degree of setting	نقصناها (print: او ان نقصانها, read او ان نقصناها)
+14	P2243	meaning	when the moon is sighted on the east side or on the west it is at the same distance from the sun in either case	when the moon is sighted on the east side or on the west, its distance from the sun is equal to a mansion	مساويا لها refers to the distance of one mansion
+14	P2243	slip	rhymed sayings	rhymed sayings	الاسجاع (print: الاشجاع)
+14	P2259	slip	and there’s al-Farqad, all but here	and the cold is all but here	بالقرّ قد أتاك (print: بالفرقد أتاك); the cold follows the heat
+15	P2281	unclear	Draw [ET] and [EK] tangent to the epicycles on the same side of diameter [AEB], which passes through the apogee.	Draw [ET] and [EK] tangent to the epicycles, each on the side facing away from diameter [AEB], which passes through the apogee.	G and Z lie on opposite sides; both tangents are the outer ones
+15	P2338	slip	Put the planets at [K].	Put the planet at [K].	الكوكب
+15	P2341	unclear	the value taken by the anomaly will then be angle [HEG]	the value looked up with the anomaly will then be angle [HEG]	المأخوذ بالخاصة: the table is entered with the anomaly
+15	P2485	unclear	Their slowness or speed comes only from how far away or how near the orbits in which they go round are.	Their slowness or speed comes only from how far away or how near their orbits are.	The sentence ends in a pile of verbs
+15	P2485	slip	Venus 7,033,388	Venus 7,022,388	7022388
+16	P2495	meaning	as I supposed and felt satisfied was right	as I supposed, though I distrusted my own judgment	Read واتهمت فيه نفسى: he suspects himself; one letter differs from the print
+16	P2495	remark	واتممت فيه نفسى	Read واتهمت فيه نفسى, “and I suspected myself in it”: he is expressing doubt about his own estimate.	اتهمت differs by one letter; اطمأنت is far from the print
+16	P2524	meaning	Mars is easier to deal with than the other two when the second diameter of its circle of the apogee passes through both the center [E] and the point of greatest distance on the inclined circle, and the difference between its latitudes at the top and bottom is plain to see.	Mars is easier to deal with than the other two, because the second diameter of its circle of the apogee passes through both the center [E] and the point of greatest distance on the inclined circle, and because the difference between its latitudes at the top and bottom is plain to see.	Read اذ for اذا: a lasting property of Mars, not a condition
+16	P2590	unclear	Here is what we have heard of their procedure in this chapter.	Here is what we have heard of their procedure in this matter.	فى هذا الباب means this subject; the ancients wrote no such chapter
+16	P2610	term	The quotient is the sine of the second sum, and the second equality is equal to that sum.	The quotient is the sine of the second total, and the second equalized arc equals that total.	P2606–P2609 have total for المجموع, equalized arc for السواء
+16	P2610	term	What is left is the first sum, and the first equality is equal to it.	What is left is the first total, and the first equalized arc equals it.	Same words as in P2606–P2609
+16	P2610	term	What is left is the second sum, and the second equality is equal to it.	What is left is the second total, and the second equalized arc equals it.	Same words as in P2606–P2609
+16	P2610	remark	السواء الثانية	the second equalized arc: an auxiliary ecliptic arc, found like the first one in P2608 and used with the totals to find the house degrees	English term must agree with P2608 and P2609
+16	P2610	remark	جيب تمام ارتفاع العاشر فى جيب ثلاثين جزءا	Second total and second equalized arc from the altitude \(h_{10}\) of the tenth; \(S_i\) are totals and \(E_i\) equalized arcs.	Formula stays; only the names change to those of P2606–P2609
+16	P2611	term	subtract the first sum from it to get the degree of the twelfth house, and subtract the second sum from it to get the degree of the eleventh	subtract the first total from it to get the degree of the twelfth house, and subtract the second total from it to get the degree of the eleventh	المجموع is total in P2606–P2609
+16	P2611	term	the difference between the degrees kept and the first equality	the difference between the degrees kept and the first equalized arc	السواء is equalized arc in P2608 and P2609
+16	P2611	term	the difference between the degrees kept and the second equality	the difference between the degrees kept and the second equalized arc	السواء is equalized arc in P2608 and P2609
+16	P2611	term	When the interval used in the calculation is 30 degrees, the degree of the third house	When the reference parts are 30, the degree of the third house	اجزاء الاعتبار is reference parts from P2600 on
+16	P2611	term	when it is 60 degrees, the second is square to the eleventh	when they are 60, the second is square to the eleventh	Follows from reference parts in the same sentence
+16	P2612	term	subtract the difference between the degrees kept and the first equality from it	subtract the difference between the degrees kept and the first equalized arc from it	السواء is equalized arc in P2608 and P2609
+16	P2612	term	Subtract the difference between the degrees kept and the second equality from it	Subtract the difference between the degrees kept and the second equalized arc from it	السواء is equalized arc in P2608 and P2609
+16	P2612	term	Then add the first sum to the degree of the ascendant to get the second house, and add the second sum to the degree of the ascendant to get the third. When the interval used in the calculation is 30 degrees, the second is square to the eleventh; when it is 60 degrees, the third is square to the twelfth.	Then add the first total to the degree of the ascendant to get the second house, and add the second total to the degree of the ascendant to get the third. When the reference parts are 30, the second is square to the eleventh; when they are 60, the third is square to the twelfth.	Total and reference parts, as in P2600–P2609
+16	P2612	term	so that the sums equal their corresponding equalities, subtract each sum from the degree of the ascendant	so that the totals equal their corresponding equalized arcs, subtract each total from the degree of the ascendant	Same words as in P2606–P2609
+17	P2646	term	degree is in the rising half	degree is in the ascending half	النصف المقبل is “the ascending half” everywhere from P2670 on
+17	P2794	unclear	just as they assigned a year to a single time in this direction	just as they assigned a year to each time in the calculation of directions	“In this direction” reads as a spatial direction

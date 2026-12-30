@@ -1,0 +1,275 @@
+table	lines	column	image (copy of 1167)	what it has	verdict	sure	remark
+P0521	1-7	3	69	line 1 ناقصة ز: ب، ج، د، ه، وز، ا، بج، د، هو، ز، اب; line 7 تامة ه: (ط؟)، اب، جد، ه، وز، ا، بج، د، هو، ز، اب	A	sure	Right columns, two days after a month of 30; column 3 overwritten, one letter only
+P0524	1-7	3	69	line 1 اب، ج، د، ه، [و]ز، اب، ج، ده، و، زا، ب، جد; line 7 وز، اب، جد، ه، هز، اب، ج، ده، و، زا، ب، جب	A	sure	Second Adar present, right columns. Line 6 has slips: وز زا بج د هو زا ا بج د هو د اب
+P0599	1-28	7	81	د ج ا ز و ه ج ب ا ز ه د ج ب ز و ه د ب ا ز و د ج ب ا و ه	A	sure	Column stands in its right lines; not moved
+P0599	1-25	19	81	يح يز كج كا ك يط يح يو كب كا ك يح يز يو كب ك يط يح يز كب كا ك يط يز يو كب كا يط	A	sure	Column stands in its right lines; not moved (checked by the weekdays). Letters كب and كد look alike
+P0599	1-28	8	81	يح كد كج كا ك يط كه كج كب كا ك يح كد كج كب ك يط يح كد كب كا ك يط كد كج كب كا يط	B	probable	Lines 2, 13, 19, 24 have 24 (not 17), so 6 April here too
+P0968	1	2	131	ز ك كا ه (7;20,21,5)	B	sure	
+P0968	6	14	131	قد ح ك ب (104;8,20,2)	B	sure	
+P0969	9	10	131	فز مط د كج (87;49,4,23)	N	sure	Thirds 23
+P0969	11	6	131	نز مو كه لد (57;46,25,34; or لب 32)	N	sure	Minutes 46
+P0972	1	10	132	قفز ك كا ه (187;20,21,5)	B	sure	
+P0972	6	2	132	قله كط مح كج (135;29,48,23)	N	probable	Last letters could be read كح (28), not لح
+P0973	3	2	132	قمد كج مه نج (144;23,45,53)	N	sure	Dot over the ن is written
+P0976	6	6	133	رفد ح ك ب (284;8,20,2)	B	sure	
+P0977	3	10	133	شكد كج مه نج (324;23,45,53)	N	sure	Dot over the ن is written
+P0977	8	6	133	رصط د ط مو (299;4,9,46)	B	sure	
+P1040	9-24	8	142	degrees 9 to 30: مه مه مد مد مد مج مب ما م لط لح لز لو له لج لب لا كط كح كو كه كج	B	sure	One line too low here too, but only degrees 13 to 30; 9 to 12 and 31 right
+P1041	19	3	142	يج مه لد لد (13;45,34,34)	N	sure	Minutes 45 as in the sources, seconds 34, thirds 34
+P1041	21	3	142	يج ما يز ل (13;41,17,30)	B	sure	
+P1042	2	7	142	يز ج كا كج (17;3,21,23)	N	sure	Minutes 3 (ج), not 8
+P1042	20	7	142	يو كب نط ن (16;22,59,50)	B	probable	كب could be read كد
+P1043	1	11	142	سح كز كا مب (68;27,21,42)	B	sure	
+P1044	2	3	143	يب يو يح لح (12;16,18,38)	B	sure	
+P1044	5	11	143	نح كد يج مز (58;24,13,47)	B	sure	
+P1044	19	11	143	نب مط نب كح (52;49,52,28)	B	probable	نب could be read ند, both times
+P1045	3	7	143	يد كب يج مب (14;22,13,42)	B	probable	كب and مب could be read كد, مد
+P1047	3	7	144	يب مد يح نط (12;44,18,59)	B	sure	
+P1048	16	7	144	يب يا كا ط (12;11,21,9)	B	sure	
+P1135	1	6	157	ك مح ه كح (20;48,5,28)	B	sure	
+P1135	1	10	157	مد كح يو يو (44;28,16,16)	B	sure	
+P1135	3	10	157	مو يه ب مه (46;15,2,45)	B	sure	
+P1135	9	6	157	كو لز نز لو (26;37,57,36)	N	sure	Thirds 36
+P1135	9	10	157	نا مه ند يه (51;45,54,15)	N	probable	No dot on the last letters; with a dot it would be نه (55)
+P1135	12	10	157	ند لز كا كه (54;37,21,25)	N	sure	Thirds 25; seconds 21 as the sources
+P1135	16	10	157	نح لا لد يه (58;31,34,15)	B	sure	
+P1136	1	10	157	نط لب ن ح (59;32,50,8)	B	sure	
+P1136	4	2	157	يج يا ج نه (13;11,3,55)	B	sure	
+P1136	6	6	157	لو مج كح مب (36;43,28,42)	B	sure	
+P1136	8	10	157	سو مب له ما (66;42,35,41)	B	sure	
+P1136	9	2	157	يو ل[ه] مب مط (16;35,42,49)	B	probable	A crack runs through the minutes
+P1137	1	10	157	قمه لا كز كد (145;31,27,24)	B	sure	
+P1137	2	10	157	قمو مج كز كط (146;43,27,29)	B	sure	
+P1137	3	6	157	قيا لح كب ز (111;38,22,7)	B	sure	
+P1137	6	2	157	عط مو ند يا (79;46,54,11)	N	sure	Minutes 46
+P1137	11	10	157	قنز كح يح ٠ (157;28,18,0)	B	sure	
+P1137	13	2	157	فز مح مد يب (87;48,44,12)	B	sure	
+P1137	15	6	157	قكو يب ا ب (126;12,1,2)	B	sure	
+P1137	16	6	157	قكز كد مو نب (127;24,46,52)	N	sure	Seconds 46; last letters نب or ند
+P1138	2	6	157	قلا ب يح مج (131;2,18,43)	B	sure	
+P1138	3	6	157	قلب يه لز يب (132;15,37,12)	B	sure	
+P1138	4	6	157	قلج كح يج م (133;28,13,40)	B	sure	
+P1138	5	6	157	قلد م مح يج (134;40,48,13)	B	sure	
+P1138	11	6	157	قما نه ج د (141;55,3,4)	B	sure	
+P1139	3	10	158	رنه لو يه مج (255;36,15,43)	B	sure	
+P1139	6	6	158	ركب ند يج ند (222;54,13,54)	B	sure	
+P1139	10	2	158	قصا مط مط لد (191;49,49,34)	B	sure	
+P1139	11	10	158	رسه ط يه مب (265;9,15,42)	B	sure	
+P1139	13	10	158	رسز ل مو مز (267;30,46,47)	N	sure	Seconds and thirds the other way round than in our line
+P1139	15	10	158	رسط نا ز مط (269;51,7,49)	B	sure	
+P1139	16	2	158	قصح نو يح يح (198;56,18,18)	N	sure	Thirds 18, seconds 18 as the sources
+P1139	16	6	158	رله ٠ مو لد (235;0,46,34)	B	sure	
+P1140	1	10	158	رعج ك كد مح (273;20,24,48)	B	sure	
+P1140	5	2	158	رو ه مه مد (206;5,45,44)	B	sure	
+P1140	5	10	158	رعز نه نز مح (277;55,57,48)	B	sure	
+P1140	10	10	158	رفج لج ا لج (283;33,1,33)	B	sure	
+P1140	11	6	158	رمط لد يز كز (249;34,17,27)	B	sure	
+P1141	1	6	158	شيز يو مو كز (317;16,46,27)	B	sure	
+P1141	2	10	158	شما يح مو كج (341;18,46,23)	B	sure	
+P1141	3	2	158	رص ه يو له (290;5,16,35)	B	sure	
+P1141	3	10	158	شمب ا ا ن (342;1,1,50)	B	probable	Thirds at the edge of the picture; minutes and seconds clear
+P1141	5	2	158	رصب يج لج نج (292;13,33,53)	B	sure	
+P1141	15	2	158	شب كو مز نح (302;26,47,58)	B	sure	
+P1141	16	2	158	شج كو و ج (303;26,6,3)	B	sure	
+P1141	16	6	158	شكط لج كه ٠ (329;33,25,0)	B	sure	
+P1141	17	2	158	شد كد له نج (304;24,35,53)	B	sure	Crack through the last letters
+P1142	2	10	158	شنب مح مح لط (352;48,48,39)	B	sure	
+P1142	3	2	158	شز يز كه ط (307;17,25,9)	N	sure	Seconds 25
+P1142	5	2	158	شط ى ك و (309;10,20,6)	B	sure	
+P1142	5	10	158	شند مو يح ا (354;46,18,1)	B	sure	
+P1304	4	5	182	ك كز ه (20;27,5)	B	sure	
+P1304	2	16	182	ب ما نج (2;41,53)	B	sure	
+P1305	3	12	182	ب كز كب (2;27,22)	B	sure	
+P1305	3	16	182	ح ح مب (8;8,42)	B	sure	
+P1305	10	16	182	يج مه لز (13;45,37)	B	sure	
+P1305	11	16	182	يد لب له (14;32,35)	B	sure	
+P1305	5	19	182	كو لا كد (26;31,24)	B	sure	As the manuscript of 1108, not the print
+P1305	7	19	182	كج ا كه (23;1,25)	B	sure	
+P1305	4	22	182	ك لو و (20;36,6)	B	sure	
+P1307	1	16	183	farsakhs 3252 or 3257; area 4320877 miles, 480097 farsakhs	A	probable	Digits on slanting lines here too, clear; last digit of the farsakhs looks like 2, all others as we print
+P1307	3	18	183	306458	B	sure	The 7 is missing here too; the farsakhs beside it are 340528
+P1308	1	11	183	(144) يو كط (144;16,29)	B	sure	The 144 is faded
+P1308	1	14	183	8214 يز (17 minutes)	A	sure	Farsakhs beside it 2738;6
+P1308	1	2	183	ه يو م (5;16,40)	A	sure	
+P1308	4	2	183	ج يح ح (3;18,8)	B	sure	The degrees are blotted
+P1308	4	8	183	16 مح د	B	sure	16 as the manuscript of 1108
+P1465	3	10	208	سر من رأى يز نه (17;55)	B	sure	
+P1465	2	12	208	الرقة يا مه - ا نز ك (20 thirds)	B	sure	
+P1508	11-20	10	216	1579 1580 1591 1599 1607 1630 1636 1718 1719 1722	A	sure	1579 is there, so all years stand in their right lines; 21 to 23: 1764 1767 1768
+P1508	5	13	216	شسب نب د ك (52 minutes)	A	sure	نب or ند, not 12
+P1508	8	18	216	ا مب ل ٠ (1;42,30,0)	A	sure	30 seconds
+P1508	9	18	216	قسو يا كط ٠ (166;11,29,0)	N	sure	29 seconds; same remark as line 8
+P1508	10	18	216	شسد نه ز ل (364;55,7,30)	N	sure	
+P1508	11	18	216	٠ ك كب ل (0;20,22,30)	A	sure	
+P1508	12	18	216	٠ يب ز ٠ (0;12,7,0)	B	sure	
+P1508	13	13	216	رلو كز كج ك (236 days)	B	sure	As the manuscript of 1108
+P1508	13	18	216	ب نج كب ٠ (2;53,22,0)	N	sure	53 minutes with a dot; then 22 (or كد 24)
+P1508	15	18	216	ب ب لب ل (2;2,32,30)	A	sure	لب could be read لد
+P1508	18	18	216	يط نه كد ك (19;55,24,20)	A	sure	
+P1508	19	18	216	٠ يز كب ٠ (0;17,22,0)	B	sure	
+P1508	20	13	216	رسح نو لج ك (56 minutes)	A	sure	
+P1508	20	18	216	٠ لو نه م (0;36,55,40)	N	sure	55,40 as asked for, but 36 minutes and not 38
+P1508	21	18	216	ى ن لط ن (10;50,39,50)	N	sure	39,50 as asked for, but 50 minutes and not 7
+P1508	22	18	216	٠ مج نو ن (0;43,56,50)	N	probable	Dash above the letters of the seconds; يو (16) not excluded
+P1508	23	18	216	٠ يب لا ل (0;12,31,30)	A	sure	
+P1508	16	4	216	الرقة سج ٠ (63;0)	B	sure	
+P1508	17	4	216	بلخ صا ٠ (91;0)	A	sure	A little smeared, but صا
+P1508	21	4	216	الجرجانية فد ا (84;1)	B	sure	
+P1674	15	9	252	ركح نب ا ما يح مز لح (228;52,1,41,18,47,38)	N	sure	Last places as the copies, but fifths before them 18, not 17
+P1676	10	9	252	قسز ط ج يب يه يح يح (167;9,3,12,15,18,18)	B	probable	No dot: نح (58) can be meant; last place 18
+P1677	9	9	252	قمو له لب يط يج لا لد (146;35,32,19,13,31,34)	B	probable	No dot: نج (53) can be meant; last place 34
+P1680	12	2	253	540 يج نو كو يح مب يب (540;13,56,26,18,42,12)	B	probable	No dots: نح and نب (58, 52) can be meant
+P1681	9	2	253	724 مب و نو م مد يج (724;42,6,56,40,44,13)	B	probable	No dot: نج (53) can be meant; 44 is clear
+P1704	2	10	259	شكا ك مه مط ز يج كد (321;20,45,49,7,13,24)	B	sure	
+P1704	16	10	259	ن مو و كب نز لد ز (50;46,6,22,57,34,7)	B	sure	Last places as the copies; thirds here 22, not 32
+P1707	5-12	2	260	seconds of days 23 to 30: نه مه له كج يج ب نا يا	B	sure	One line too high here too, days 23 to 29; day 30 has نا/يا again, its own number
+P1712	3	5	262	٠ يه مو كج (0;15,46,23)	N	sure	
+P1713	5	5	262	ا يب يج لب (1;12,13,32)	B	sure	
+P1924	16	3	305	٠ ح مح يا (0;8,48,11)	B	sure	As the print
+P1924	3	9	305	٠ لب ح يج (0;32,8,13)	N	sure	32,8 as the sources, thirds 13
+P1924	14	9	305	ا نط مد ك (1;59,44,20)	B	sure	
+P1924	20	9	305	د كا ح نح (4;21,8,58)	B	sure	21,8 as the sources; thirds with a dot, so 58
+P2107	12	2	332	434	B	sure	Star 28, longitude 4 s 5;40; the next star has 431.
+P2110	2	8	333	عج ل = 73;30	B	probable	Star 45. The last letter has the short form, as in his 23, not the tail of 28.
+P2111	4	8	333	عج ن = 73;50	B	probable	Star 55. Same short form of the last letter.
+P2114	1-3	11	334	stars 82-85: 4, 4, 5, 4 (as-Sufi the same 4, 4, 5, 4)	B	sure	One line too low from 83 to 85; the 5 of 85 lost; no kaf at 82 or 83.
+P2115	5	5	335	و يب م = 6 s 12;40	B	sure	Star 92.
+P2115	6	5	335	و ب م = 6 s 2;40	B	sure	Star 93.
+P2115	7	5	335	و ط م = 6 s 9;40	B	sure	Star 94.
+P2115	6-8	6	335	degrees of stars 93 to 109: 2, 9, 18, 18, 18, 20, 21, 21, 19, 20, 20, 13, 8, 8, 18, 4, 3	B	sure	One row too low from 93 to 109 here too (the degrees); minutes and ranks right.
+P2116	2	5	335	و يح م = 6 s 18;40	B	probable	Star 97. First letter with a loop, looks like م (48); 18 meant.
+P2116	3	5	335	و ك ل = 6 s 20;30	B	sure	Star 98.
+P2116	5	5	335	و كا م = 6 s 21;40	B	sure	Star 100.
+P2116	6	5	335	و يط ٠ = 6 s 19;0	B	sure	Star 101.
+P2116	8	5	335	و ك ٠ = 6 s 20;0	B	sure	Star 103.
+P2116	9	5	335	و يج م = 6 s 13;40	B	sure	Star 104.
+P2116	11	5	335	و ح ك = 6 s 8;20	B	sure	Star 106.
+P2116	12	5	335	و يح ك = 6 s 18;20	B	sure	Star 107. 18, not 13.
+P2116	13	5	335	و د ل = 6 s 4;30	B	sure	Star 108.
+P2117	1	5	335	و ج ك = 6 s 3;20	B	sure	Star 109; its rank is left empty.
+P2118	1	5	335	و كز م = 6 s 27;40	A	probable	Star 111. The last letter is written over an earlier one; now with the long stroke of ز.
+P2121	4	5	337	و ح ك = 6 s 8;20	B	sure	Star 142.
+P2122	2	5	337	ط ح ك = 9 s 8;20	B	sure	Star 149.
+P2122	3	5	337	ط ح ك = 9 s 8;20	B	sure	Star 150.
+P2123	4	8	337	نو ك = 56;20	B	sure	Star 161.
+P2124	2	5	338	ى يح ن = 10 s 18;50	B	sure	Star 167.
+P2124	6	8	338	نو ٠ = 56;0	B	sure	Star 171.
+P2124	9	5	338	ى كب ى = 10 s 22;10	B	sure	Star 174.
+P2128	4	8	339	كح ٠ = 28;0	B	probable	Star 201; the star before it has the same letters.
+P2130	4	5	340	ب يد ٠ = 2 s 14;0	N	sure	Star 222. Degrees as in our sources, the minutes are zero.
+P2130	5	5	340	ب يه ى = 2 s 15;10	B	sure	Star 223.
+P2132	5	5	340	ز كو م = 7 s 26;40	B	sure	Star 237.
+P2132	7-8	11	341	stars 239-245: 4, 3, 3, 4, 4, 4, 3; star 251: 5	B	sure	One line too low from 239 to 251 here too, the last 3 lost.
+P2134	3	5	341	ز كه ك = 7 s 25;20	A	probable	Star 255. Letter like the كه of star 251, not like the كد of 252.
+P2134	9	5	341	ح و م = 8 s 6;40	B	sure	Star 261.
+P2135	7	5	342	ز ز م = 7 s 7;40	B	sure	Star 268.
+P2147	6	5	346	٠ ٠ م = 0 s 0;40	B	sure	Star 366.
+P2151	12-13	5	347	star 411: 152, 1 s 15;5, 4;15; star 412: 153, 1 s 16;0, 4;20	B	sure	The numbers that we print. Two separate rows, each with its own number and rank.
+P2154	3	5	348	ج ه ك = 3 s 5;20	B	sure	Star 436. The minutes are blotted.
+P2154	6	8	349	ح ل = 8;30	B	sure	Star 439.
+P2154	7	5	349	ب كه ٠ = 2 s 25;0	A	sure	Star 440, latitude 7;30.
+P2157	3	5	349	د كز ٠ = 4 s 27;0	B	sure	Star 460.
+P2162	2	8	351	ج ل = 3;30	B	sure	Star 506.
+P2164	4	5	352	ز ه م = 7 s 5;40	B	sure	Star 532.
+P2167	4	5	353	ح ا ل = 8 s 1;30	A	sure	Star 557, rank 730.
+P2169	6	5	354	ح كج ك = 8 s 23;20	B	probable	Star 575. Short form of the last letter; stars 576 and 578 have 28 with a tail.
+P2170	1	8	354	ى ى = 10;10	B	sure	Star 578.
+P2170	9	8	354	ى ٠ = 10;0	B	sure	Star 586.
+P2170	11	5	354	ط و ن = 9 s 6;50	B	sure	Star 588.
+P2175	7	5	356	ى كط ى = 10 s 29;10	B	sure	Number 7 in the figure; numbered 636 here, the running numbers stand one ahead.
+P2176	1	5	356	ط كب ل = 9 s 22;30	B	probable	Number 9 in the figure (638 here). The sign is faint.
+P2177	2	5	357	ى كه ٠ = 10 s 25;0	B	sure	Rank 971, numbered 652 here.
+P2177	10	5	357	يا ه ج = 11 s 5;3	B	sure	Rank 989, numbered 660 here.
+P2177	10	8	357	يب ٠ = 12;0	B	sure	Same star.
+P2178	9	5	357	ى ل ٠ = 10 s 30;0	N	sure	Number 42 of the figure, mouth of the southern Fish; a ل, clear.
+P2180	11	5	358	٠ يه ل = 0 s 15;30	A	sure	Number 19 in the figure, rank 50, latitude 8;30.
+P2184	1	8	359	ز مه = 7;45	A	sure	First star of Cetus.
+P2186	4	5	360	ب يه ٠ = 2 s 15;0	A	sure	Rank 280.
+P2186	7	5	360	ب يز ك = 2 s 17;20	A	sure	Rank 293.
+P2187	11	5	360	ب ح ل = 2 s 8;30	B	sure	Rank 227.
+P2189	5	5	361	ب ب ن = 2 s 2;50	A	sure	Latitude 31;30. The rank seems to be 251 here.
+P2191	7	5	361	٠ كو ن = 0 s 26;50	B	sure	Number 15 in the figure.
+P2191	1-12	2	361-362	numbers 8-20 of the figure: 156, 138, 127, 123, 125, 102, 91, 82, 73, 55, 56, 68, 88	B	sure	One row too high here too: 156 at number 8, 91 at 14, 68 at 19.
+P2192	3	5	362	ا د ك = 1 s 4;20	A	sure	Number 23 in the figure, latitude 41;20.
+P2193	1	5	362	ب ب ٠ = 2 s 2;0	B	sure	Star 808, latitude 35;0.
+P2193	3	5	362	ب د ك = 2 s 4;20	A	sure	Star 810.
+P2193	4	5	362	ب د ك = 2 s 4;20	A	sure	Star 811.
+P2194	3	5	363	ب ٠ ٠ = 2 s 0;0	B	sure	Star 818.
+P2195	4	8	363	كز مه = 27;45	B	sure	Star 823.
+P2195	7	5	363	ج يط ى = 3 s 19;10	N	sure	Star 826. Degrees as in our sources, but sign 3; the next star has sign 2.
+P2196	5	8	363	مو ٠ = 46;0	B	sure	Star 832.
+P2196	13	8	363	يح مه = 18;45	B	probable	Rank 306. No dot on the first letter, where 56 below it is dotted.
+P2197	4	8	364	يز م = 17;40	B	probable	Star 844, no dot.
+P2197	5	5	364	ب ح ك = 2 s 8;20	B	sure	Star 845.
+P2197	6	8	364	يط م = 19;40	B	probable	Star 846, no dot; the first letter is short.
+P2197	7	8	364	يز م = 17;40	B	probable	Star 847, no dot.
+P2197	8	5	364	ب ٠ ى = 2 s 0;10	B	sure	Star 848.
+P2197	8	8	364	يط ل = 19;30	B	probable	Star 848; a dot is not certain.
+P2199	2	5	364	ج كز ك = 3 s 27;20	A	sure	Star 852; its rank is left empty.
+P2200	4	8	364	نح م = 58;40	A	sure	Star 862, with the dot of ن.
+P2200	7	8	364	نز يه = 57;15	A	sure	Star 865, dotted.
+P2200	5-8	2	364	stars 862-867: 366, 394, 400, 410, 423, 432	B	sure	One row too high here too: 400 at 864, 410 at 865.
+P2201	7	5	365	د يح ى = 4 s 18;10	B	sure	Star 877.
+P2201	12	5	365	د ٠ ل = 4 s 0;30	B	sure	Star 882.
+P2202	1	5	365	د كز ى = 4 s 27;10	N	sure	Star 883, rank 391. Sign as in our sources, degrees 27.
+P2202	4	5	365	د كا ل = 4 s 21;30	A	sure	Star 886.
+P2202	10	5	365	ه يز ٠ = 5 s 17;0	B	sure	Star 892.
+P2202	11	5	365	ه ج ى = 5 s 3;10	B	sure	Star 893.
+P2203	4	5	366	ج كه ل = 3 s 25;30	B	sure	Star 899.
+P2206	6	8	367	يز ى = 17;10	B	sure	Star 928.
+P2207	1	5	367	ه كج ك = 5 s 23;20	B	sure	Star 930; short form of the last letter.
+P2208	2	8	367	يح ى = 18;10	B	sure	Star 938.
+P2215	6	5	370	ح ٠ ٠ = 8 s 0;0	B	sure	Star 1005.
+P2216	1	8	370	يد ك = 14;20	B	sure	Star 1008.
+P2216	2	8	370	يه ن = 15;50	B	sure	Star 1009.
+P2216	4	8	370	يه ى = 15;10	B	sure	Star 1011.
+P2220	5	8	371	يو ٠ = 16;0	B	sure	Star 1028.
+P2373	2	5	397	ا ل = 1;30	B	sure	Row 92.
+P2377	2-18	9	398	row 151: 3;19, 152: 3;18, 153: 3;13, 154: 3;7, 168: 1;34	B	sure	One line too low from 152 on here too, after the extra 3;18.
+P2378	1-12	9	398	row 169: 1;27, 170: 1;20, 178: 0;23, 179: 0;16, 180: 0;8	B	sure	Same shift to the end; 0;8 stands at 180.
+P2387	7	5	400	نا م = 51;40	B	sure	Row 37.
+P2392	11	9	401	ى كج = 10;23	B	sure	Row 119; short form of the last letter.
+P2393	4	5	402	كح مه = 28;45	B	sure	Row 124; the row before has 28;54.
+P2394	6	5	402	مز د = 47;4	B	sure	Row 144.
+P2394	9	5	402	مط ه = 49;5	B	sure	Row 147.
+P2394	11	5	402	ن ك = 50;20	B	sure	Row 149.
+P2409	8	5	405	٠ ٠ = 0;0	B	sure	Row 98; zeros of the usual form, unlike his م. Below them the word زايد.
+P2412	2	5	406	لط كد = 39;24	B	sure	Row 140.
+P2414	5	7	406	ب م = 2;40	B	sure	Row 173.
+P2416	1-15	2	407	last two places يج نط = 13;59 in all 15 rows	B	sure	The column of years is empty except for the word الاصل at the first row.
+P2417	13	2	407	مه ك ب يا لا مه ك = 45;20;2;11;31;45;20	B	sure	Year 13.
+P2423	7-18	9	408	row 37: 15;13, 38: 15;23, 39: 15;46, 48: 19;27, 49: 19;51	B	sure	One line too low from 37 on here too, after the extra 15;13.
+P2423	6	9	408	يد ن = 14;50	B	sure	Row 36.
+P2424	1-12	9	408	row 50: 20;15, 58: 23;27, 59: 23;51, 60: 24;14 (or 24;44, blotted)	B	sure	Same shift to the end; 24;38 is missing here too.
+P2428	12	11	409	٠ ٠ = 0;0	B	sure	Row 120; the row before has 0;57.
+P2430	11	5	410	ن مج = 50;43	B	sure	Row 149; short form of the last letter.
+P2432	10	9	410	و ح = 6;8	B	sure	Row 178.
+P2435	1-15	10	411	years 16-25: 143, 197, 251, 304, 358, 52, 106, 160, 214, 268; 26-30: 265, 320, 16, 70, 124	B	probable	As the print: right in rows 1-10, one row too low from the eleventh (year 26); 178 is lost.
+P2568	11	23	434	نط, the seconds left empty = 59; -	N	sure	Row 170. In the row before (169) both places are empty.
+P2570	7	21	434	٠ ج = 0;3	B	sure	Row 178.
+P2656	5	7	448	قك ا يد مط = 120;1;14;49	B	sure	Row 2;30. The second of the two readings of our copies.
+P2656	6	7	448	قك ب لح يح = 120;2;38;18	B	sure	Row 3;0.
+P2656	8	7	448	قك د يا كح = 120;4;11;28	B	sure	Row 4;0.
+P2656	10	7	448	قك ز له يح = 120;7;35;18	B	sure	Row 5;0.
+P2656	11	7	448	قك ط يب ا = 120;9;12;1	B	sure	Row 5;30.
+P2656	13	7	448	قك يب يا مج = 120;12;11;43	B	sure	Row 6;30.
+P2656	19	7	448	قك كز يط و = 120;27;19;6	B	sure	Row 9;30. The second of the two readings of our copies.
+P2666	9	3	449	س ه و ط = 60;5;6;9	B	sure	Row 4;30.
+P2666	10	3	449	س و يج و = 60;6;13;6	B	sure	Row 5;0.
+P2666	15	7	449	ج مد كز مد = 3;44;27;44	A	sure	Row 7;30. With the print and our line, against the manuscript of 1108.
+P2724	12	14	463	ز ط يا مط = 7;9;11;49	B	sure	Row 87. With the print, against the manuscript of 1108 (51).
+P2725	15	14	464	ز يز كد لح = 7;17;24;38	B	sure	Row 105.
+P2727	6	14	465	ا كز كج لج = 1;27;23;33	B	sure	Row 126.
+P2735	4	14	469	ط كا ط د = 9;21;9;4	B	sure	Row 244; the sign is 9, see the next remark. The degrees are damaged, only their end is left.
+P2735	1-15	14	469	signs of rows 241-255: 3, 9, 3, 9, 3, 9, 3, 9, 3, 9, 3, 9, 3, 9, 3	B	sure	Exchanged here too; the row 241 has 3, the row 242 has 9.
+P2736	1-16	14	469	signs of rows 256-271: 9, 3, 9, 3, 9, 3, 9, 4, 10, 4, 10, 4, 10, 4, 10, 4	B	sure	Exchanged here too, to the end of the page of 271.
+P2738	14	14	470	د يو يج ب = 4;16;13;2	B	sure	Row 300.
+P2740	6	14	471	ى كز كب كح = 10;27;22;28	B	sure	Row 323.
+P2755	1	2	474	صه ز ٠ = 95;7,0	B	sure	Saturn.
+P2755	4	5	474	صا يط ج = 91;19,3	B	sure	Sun; no dot of ن.
+P2755	5	5	474	صب كج يز = 92;23,17	A	probable	Venus; 17, no dot of ن.
+P2755	1	8	474	صب يا يح = 92;11,18	B	sure	Saturn.
+P2755	2	8	474	صه كط يح = 95;29,18	B	sure	Jupiter; no dot of ن.
+P2755	5	8	474	قيا د يح = 111;4,18	B	sure	Venus; no dot of ن.
+P2755	6	8	474	ق مز كه = 100;47,25	B	sure	Mercury.
+P2755	4	11	474	صا يط ج = 91;19,3	B	sure	Sun; no dot of ن.

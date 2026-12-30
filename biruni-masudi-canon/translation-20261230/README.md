@@ -1,0 +1,12 @@
+# How the English of *The Canon of Masʿūd* was made
+
+1. **The Arabic.** Two readers typed all 1,486 pages of the print, each without the other's text; a program compared them, and every difference was looked up on the scan (`../method/`, `../text/`).
+2. **First translation.** `instructions.txt` is what OpenAI GPT-6.2 Sol (reasoning effort max) was told, with the list of words; `instructions-for-the-tables.txt` the same for the words of the tables. The result, before anybody had read it, is `first-translation.tsv`.
+3. **First reading.** Seventeen readers (Claude Opus 5.6, effort medium) read the English beside the Arabic (`brief-for-the-first-reading.md`). 138 mistakes had been put into their copies (`hidden-mistakes.tsv`); they found 133. What they found besides is in `findings-of-the-first-reading.tsv`.
+4. **The manuscript of 1108.** Forty-five readers (effort high) compared the text (`brief-for-the-manuscript-of-1108.md`) and the tables (`brief-for-the-tables.md`) with it, and settled the drawings.
+5. **The copies of 1082 and 1167.** Thirteen readers (effort medium) looked up the places where the print and the manuscript of 1108 are both wrong or doubtful. After the last reading of the English (7), forty-two read the whole text beside these two copies, line by line: treatises 1 to 6 beside that of 1082, the rest, and what is lost there, beside that of 1167. 166 words and clauses had been changed or taken out in the text they were given; 7 of them stood where the copy itself has lost a leaf or skips a line, and they found the other 159. All that they found is in `../manuscripts/` (`whole-text.tsv`, `hidden-changes.tsv`).
+6. **The drawings.** `brief-for-the-drawings.md`. A program calculated every drawing from its definition.
+7. **Last reading.** Ten readers (effort medium) read the finished English with its notes (`brief-for-the-last-reading.md`). Forty mistakes had been put into their copies. All were found, but not all by reading: several readers compared their copy with the original by program. What they found besides is in `findings-of-the-last-reading.tsv`.
+8. **Decisions.** Claude Opus 5.6 (effort max) decided every finding. `changes.tsv` has the changes that came from the first reading and from the uniform names, with the reasons; `last-decisions.py` those after the last reading and after the comparison with the copy of 1082, `../manuscripts/decisions-on-the-copy-of-1167.py` those after the other one. What the manuscripts changed is in `../readings.tsv`.
+
+Local paths have been shortened to the names of the files.

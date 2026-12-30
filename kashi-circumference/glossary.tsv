@@ -1,0 +1,69 @@
+group	Arabic	in Latin letters	English	explanation
+The circle	محيط	muḥīṭ	circumference	“That which goes around.” It gives the book its name (3). Also the perimeter of a polygon.
+The circle	قطر	quṭr	diameter	120 parts in the calculations. Its plural *aqṭār* also means regions, and he plays with this in the praise of the Prophet (1).
+The circle	نصف القطر	niṣf al-quṭr	radius	“Half the diameter”; there is no word of its own for it. It is 60 parts, and 1 from the end of the sixth section on (19).
+The circle	قوس	qaws	arc	“Bow.” Measured in parts of which the whole circle has 360 (4, 7).
+The circle	وتر	watar	chord	“Bowstring,” the straight line between the ends of an arc. With the diameter 120 it is 120 times the sine of half the arc (2, 4).
+The circle	سهم	sahm	arrow; sagitta	“Arrow,” the height of an arc above its chord: the radius less the distance of the chord from the center (7).
+The circle	تمام	tamām	supplement; complement	What is missing to the half circle, for an arc (4), or to the radius, for a line (7).
+The circle	نصف الدور	niṣf al-dawr	semicircle	“Half the turn,” the arc of 180 degrees (4).
+The circle	جيب	jayb	sine	Half the chord of twice the arc, a line and not a ratio. Al-Bīrūnī gives it correctly for one degree (2, 36).
+The circle	مماس	mumāss	tangent	A line that touches the circle; it bears the side of the outer polygon (5).
+The circle	مركز	markaz	center	Of the circle (4). In the praise of the Prophet he is the center of the circle of prophethood (1).
+Polygons	مضلع	muḍallaʿ	polygon	“That which has sides,” from *ḍilʿ*, side. All polygons of the book are regular (5).
+Polygons	ضلع	ḍilʿ	side	Of a polygon, “rib” (5). The side of the last polygon is found in the fifth section (16).
+Polygons	الذي في الدائرة	alladhī fī l-dāʾira	the one in the circle	“The one in the circle,” whose corners lie on it. Its perimeter is smaller than the circumference (1, 5).
+Polygons	الذي عليها	alladhī ʿalayhā	the one around it	“The one upon it,” whose sides touch the circle. Its perimeter is larger than the circumference (1, 5).
+Polygons	مشابه	mushābih	similar	Of the same form; the outer polygon has as many sides as the inner one (5).
+Polygons	ضلع المعشر، ضلع المخمس	ḍilʿ al-muʿashshar, ḍilʿ al-mukhammas	side of the decagon; side of the pentagon	The chords of 36 and 72 degrees, the beginning of the proof against his predecessors (32).
+Proof	شكل	shakl	proposition	“Figure.” So the Arabic Euclid calls a theorem together with its drawing (4).
+Proof	الأصول	al-Uṣūl	*Elements*	“The principles,” the great work of Euclid. The Arabic versions number some propositions differently from ours (4, 32).
+Proof	شكل العروس	shakl al-ʿarūs	Figure of the Bride	The Arabic name for the theorem of Pythagoras (5).
+Proof	المجسطي	al-Majisṭī	*Almagest*	The great astronomical work of Ptolemy. From its chapter on chords come the rules for the sum and the difference of two arcs (32, 33).
+Proof	سطح، مسطح	saṭḥ, musaṭṭaḥ	product	The product of two lines, seen as the area of a rectangle (4, 33).
+Proof	نسبة	nisba	ratio	Of two lines or numbers. The ratio of the circumference to the radius, our 2π, is what the tables contain (20).
+Proof	المقدم، التالي	al-muqaddam, al-tālī	antecedent; consequent	The first and the second term of a ratio (5).
+Proof	ذات الوسط والطرفين	dhāt al-wasaṭ wa-l-ṭarafayn	extreme and mean ratio	The golden section: the whole is to the larger part as this is to the smaller (32).
+Proof	برهان	burhān	proof	It follows the claim and ends with “that is what we wanted” (4).
+Proof	الدعوى	al-daʿwā	claim	What is to be proved, said once more for the lines of the drawing (4).
+Numbers in sixties	مرتبة	martaba	place	The rank of a digit in a number: units, sixties, sixtieths, or tenths. Each place is worth sixty, or ten, times the one after it (9, 25).
+Numbers in sixties	مرفوع	marfūʿ	raised	Sixties are raised once, sixties of sixties twice (8). To raise a number by one place is to multiply it by 60 (4, 10).
+Numbers in sixties	منحط	munḥaṭṭ	lowered	By one place: divided by 60 (9, 19).
+Numbers in sixties	جزء، درجة	juzʾ, daraja	part; degree	One of the 360 parts of the circle, or one of the 120 parts of the diameter (2, 6).
+Numbers in sixties	دقيقة، ثانية، ثالثة	daqīqa, thāniya, thālitha	minute; second; third	A sixtieth, a sixtieth of a sixtieth, and so on. He goes down to the eighteenths (6, 11).
+Numbers in sixties	أرقام الجمل	arqām al-jummal	letter numerals	Numbers written with letters in the old order of the alphabet, a 1, b 2, j 3, up to n 50; from right to left (25).
+Numbers in sixties	صفر	ṣifr	zero	“Empty.” A place without a digit. In one table he writes the zeros of empty cells in red (29, 34).
+Decimal fractions	الرقوم الهندية	al-ruqūm al-hindiyya	Indian numerals	The ten digits that came from India, written from left to right (25, 27).
+Decimal fractions	الأعشار	al-aʿshār	tenths	The first place after the units, 1/10, in the fractions that he introduces (24).
+Decimal fractions	ثاني الأعشار، ثالث الأعشار	thānī al-aʿshār, thālith al-aʿshār	second tenths; third tenths	Our hundredths and thousandths, named after the pattern of seconds and thirds (24).
+Decimal fractions	الصحاح، الكسور	al-ṣiḥāḥ, al-kusūr	whole ones; fractions	The “sound” numbers and the “broken” ones, the two parts of a number in the tables (24, 26).
+Decimal fractions	مخرج	makhraj	denominator	The number of parts into which the unit is divided, here 10 with 16 zeros (23).
+Decimal fractions	مكرر	mukarrar	repeated	Of the word thousand: “thousand repeated five times” is a 1 with 15 zeros (23, 27).
+Decimal fractions	حساب النجوم	ḥisāb al-nujūm	the reckoning of the astronomers	The calculating of the astronomers, in sixties. After its pattern he builds the decimal fractions (24).
+Decimal fractions	استنبطناه	istanbaṭnāhu	we have found ourselves	“We have brought it to light.” Said of his layout for the roots (10) and of the decimal fractions (24).
+Calculating	عمل	ʿamal	operation	One of the 28 steps, each a square root with its test (10).
+Calculating	جذر	jadhr	root	Of a square. In each operation it is carried to the eighteenth place (9, 11).
+Calculating	سطر المجذور	saṭr al-majdhūr	the number	The line with the number whose root is drawn (11).
+Calculating	نستقصي	nastaqṣī	carry the calculation	“We follow it to its end,” that is, we calculate down to a given place (6, 9).
+Calculating	ميزان العمل	mīzān al-ʿamal	balance of the operation	The test with the sum of the digits, less all fifty-nines, as we cast out nines (10).
+Calculating	امتحان	imtiḥān	test	Squaring the root and adding what was left over must give the number again (10). At the end also the test of the predecessors (33).
+Calculating	جبر	jabr	rounding up	“Mending” a fraction so that it becomes a whole (18, 21). The same word gave algebra its name.
+Calculating	حذف	ḥadhf	to drop	Dropping what stands beyond a place, the opposite of rounding up (21).
+Calculating	تفاوت	tafāwut	difference	The difference between two values, or between a value and the truth. To make it smaller than a hair is the aim of the book (3).
+Calculating	إهمال	ihmāl	neglecting	Of fractions that are left out. The seventh section counts what this does to the result (21).
+Calculating	زائد، ناقص	zāʾid, nāqiṣ	more; less	The sign of an error: the true value is larger, or smaller, than the written one (21, 22).
+Calculating	دستور	dustūr	model	A model for other calculators; so he calls the tables of the operations (10).
+Calculating	جدول	jadwal	table	“Channel,” a sheet with ruled columns (8, 20).
+Calculating	سطر الخارج	saṭr al-khārij	line of the quotient	The line in which the result of a division is written digit by digit (29).
+Calculating	غلط	ghalaṭ	mistake	Of a mistake in a calculation. The book ends with the proof of two such mistakes (2, 32).
+Measures and the world	فرسخ	farsakh	farsakh	12,000 cubits. The circumference of the Earth has 8,000 of them (6).
+Measures and the world	ذراع	dhirāʿ	cubit	“Forearm,” 24 finger breadths (1).
+Measures and the world	قصبة	qaṣaba	rod	“Reed,” 6 cubits (1).
+Measures and the world	إصبع	iṣbaʿ	finger	The breadth of a finger, 6 grains of barley or 36 hairs (6, 28).
+Measures and the world	شعيرة معتدلة	shaʿīra muʿtadila	medium-sized barleycorn	A grain of barley of middle size, laid on its side; as wide as six hairs (3).
+Measures and the world	شعرة من عرف البرذون	shaʿra min ʿurf al-birdhawn	hair from the mane of a packhorse	The smallest measure. He wants the circumference more exact than its breadth (6).
+Measures and the world	فلك البروج	falak al-burūj	sphere of the zodiac	The sphere of the twelve signs through which the Sun moves in a year (1).
+Measures and the world	الثوابت	al-thawābit	fixed stars	The stars that keep their places among each other, all on one sphere. Its size he takes from al-Shīrāzī (31).
+Measures and the world	الزيجات	al-zījāt	handbooks of astronomy	Books of tables for the motions of the heavenly bodies. In them the radius is 60 (19).
+Verses	مصراع	miṣrāʿ	half-line	Half a line of verse. He puts the digits into one half and says in the other what they mean (19, 24).
+Verses	بيت	bayt	verse	A line of two halves (19).

@@ -1,0 +1,121 @@
+reader	passage	kind	words	put in their place
+01	P1457	sentence	We now need the difference in longitude between Ghazna and Alexandria.	(left out)
+01	P1464	sentence	It happened that Ghazna was at the eastern end and Alexandria at the western end of the places from which reports of solar observations have reached me.	(left out)
+01	P1469	number	ay the 24th of Murdād-month in the year 385 of Yazdgird, at al-Jurjāniyya, whose la	395
+01	P1470	word	he ratio of the corresponding time to a day with its night. That time is 4 1/2 minu	night
+01	P1472	word	er procedures with these values gives a latitude of ⟨42;13⟩ for al-Jurjāniyya and a decl	longitude
+02	P1499	word	As for the motion of the apogee, which Ptolemy did not recognize, it co	perigee
+02	P1504	sentence	The earliest relevant observations that have reached us are Hipparchus’s, as Ptolemy reports them.	(left out)
+02	P1505	word	observations of the autumn equinox from before our time, we put those that have reache	after
+02	P1514	sentence	He said he found the summer solstice about 2 hours after the midnight that led into the 12th day of the 12th month.	(left out)
+02	P1520	number	recisely from his own words, spring has 13 4/5 hours over and above its whole days	43
+03	P1522	word	given as ⟨93;40⟩, and the time from the beginning of autumn to the end of winter as ⟨178;	end
+03	P1534	sentence	Do the calculation with the northern half and you get what we gave above.	(left out)
+03	P1542	word	stars and its returns to each of them. Ptolemy thought Hipparchus was trying to determ	Hipparchus
+03	P1558	sentence	Each of the arcs [KL] and [MN] is therefore smaller than the greatest equation.	(left out)
+03	P1563	number	the mean motion in summer to be exactly 90 degrees. Clearly [H] will then lie on t	100
+04	P1572	sentence	It is the same or less if we take the lead of the zīj to be ⟨0;11,42⟩, as I found more recently in Ghazna. ¶ Question: Is there another way to find these two quantities besides the one already given?	(left out)
+04	P1582	word	is hard to establish what he meant from Ptolemy’s account, especially since Ptolemy dis	Hipparchus
+04	P1584	word	an place, subtract the longitude of the apogee to leave the corrected argument. Multip	perigee
+04	P1587	sentence	Let angle [BTK] measure its motion from that time to the equinox just mentioned, which is ⟨12;50,49,4,49⟩.	(left out)
+04	P1616	number	from 1 if the argument is greater than 90 degrees. Square the resulting number an	120
+05	P1637	sentence	This does away with subtracting one mean from the other and one set of ascensions from the other.	(left out)
+05	P1640	sentence	Let the ascensions of its true place be [KE]. ¶ In the interval in which the motion was [BD], the times of rotation were [GE].	(left out)
+05	P1646	word	han the time it spends moving fast. For Ptolemy the only difference was that the patter	Hipparchus
+05	P1655	word	Draw Ptolemy’s figure for this. The epicycle [ABG] h	Hipparchus
+05	P1661	number	e 6th of Isfandārmadh-month in the year 1751 of Nabonassar. The full corrected date	1771
+06	P1665	word	f Tīr-month in the year 1752. Ghazna is east of al-Jurjāniyya by ⟨1;42,12⟩. The corr	west
+06	P1685	sentence	The moon returns in latitude at [H] and to the same longitude at [M].	(left out)
+06	P1696	number	ria. Its date, corrected for Ghazna, is 573 years and ⟨206;42,2,9,16⟩ days. The moo	583
+06	P1697	sentence	If the two equations were equal, point [S] would coincide with point [L], and the revolutions in mean motion would be whole as well.	(left out)
+06	P1709	word	turns on the latitude of the moon. The latitude at any particular point is worked out f	longitude
+07	P1710	number	at Damascus that measured 10 cubits by 10. It has the added advantages of being s	30
+07	P1711	sentence	That is the moon’s greatest latitude.” ¶ That being so, let us work it out from our own base values.	(left out)
+07	P1715	word	f the ecliptic. Thus [TK] is the moon’s latitude at the middle of the eclipse, and [K] i	longitude
+07	P1718	sentence	In the longest month the moon moves slowly and the sun fast, so that halfway through the month the sun is at the perigee opposite its apogee and the moon is at the top of its epicycle.	(left out)
+07	P1726	word	e is in position [MCL], with [L] as its perigee. At opposition its center is at [T] and	apogee
+08	P1737	word	apogee, so angle [HZM] is known. ¶ When Ptolemy had tabulated the equation of the epicy	Hipparchus
+08	P1739	sentence	Enter the first table with arc [AB], which is twice the distance between the two luminaries, and you get arc [KM].	(left out)
+08	P1743	number	subtract it if the anomaly is less than 180 degrees. ¶ Add the result to the moon’s	210
+08	P1772	sentence	What we have put into the third table here, though, is [BZ], the difference between the third-table amount and 5 degrees.	(left out)
+08	P1779	word	have a fixed value at each altitude. So before we tackle it, let us use the preceding	after
+09	P1795	sentence	This gives a sine; keep the sine of the complement of its arc.	(left out)
+09	P1803	word	x, is to the sine of [KH], the apparent latitude, as the sine of [EG], the complement of	longitude
+09	P1817	sentence	The sun’s place was ⟨108;12⟩, the moon’s ⟨288;14⟩, its anomaly ⟨28;5⟩, and its argument of latitude ⟨262;12⟩.	(left out)
+09	P1818	number	ry copy its latitude is given as nearly 12 minutes, when in fact it is 32 minutes.	22
+09	P1825	word	], and [DH] under angle [DEH], which is greater by angle [ZEH]. That is why the moon lo	less
+10	P1856	sentence	What the whole calculation and its accuracy depend on is repeating and testing it several times.	(left out)
+10	P1862	number	quadrature, when the two luminaries are 90 degrees apart on the ecliptic, and by t	100
+10	P1866	word	times for people’s affairs. He gave it latitude and gave its nodes motion so that an ec	longitude
+10	P1874	word	h, as the shadow of the earth does in a day. ¶ Imagine yourself stationed in the ai	night
+10	P1879	sentence	When the moon is at [D], the sun or the shadow is between points [A] and [B].	(left out)
+11	P1884	word	the place of a mean conjunction. At the greater of the two separations of the luminarie	less
+11	P1886	sentence	Add to the first distance from the node 1/12 of the greatest separation of the luminaries at mean conjunction, together with the sun’s greatest equation.	(left out)
+11	P1889	sentence	That leaves the two arcs [ZEM] and [LHN], in which the moon cannot be eclipsed or even touch the shadow. ¶ In 6 mean lunar months, the moon’s motion in the argument of latitude, after complete revolutions have been cast out, exceeds half a revolution.	(left out)
+11	P1894	word	tually was eclipsed: [AO] would then be greater still than if the two circles of the mo	less
+11	P1902	number	shortest 7-month interval, which lasts 205 1/2 days. The degree of the first conju	225
+12	P1919	number	on the scale where the full circle has 360 parts, and we want them on the scales s	380
+12	P1920	sentence	That makes the ratio of diameter to circumference 360 to ⟨1131⟩ and gives a diameter of ⟨114;35,11⟩.	(left out)
+12	P1921	sentence	The sum of the two segment areas gives the area of the fish-shaped figure, but on the area scale set by the moon’s radius.	(left out)
+12	P1948	word	is above [ZK], the moon is seen at the beginning and at all the times that follow. If op	end
+12	P1951	word	the sun’s diameter is eclipsed, just as before. There is no point in going over it aga	after
+13	P1980	number	gain in that interval is approximately 12 degrees. ¶ But there are other factors,	42
+13	P1982	word	with parallax allowed for in the moon’s longitude and latitude. Square the difference in	latitude
+13	P1986	word	mean distance, and at the bottom it is larger by 1/18 of that amount. The correction	smaller
+13	P1996	sentence	Take the arc of the result and use its tangent where the tangent of the latitude of the clime of sight was used before.	(left out)
+13	P2006	sentence	Then raise the remainder to degrees for the incomplete mansion.	(left out)
+14	P2033	word	the sun is at [G] and the moon at [Z], subtract [AG] from [AGZ] and you are left with [	add
+14	P2039	word	6 signs. If it is greater than 9 signs, subtract it from 12 signs. ¶ Compare the result,	add
+14	P2049	sentence	If you take the two luminaries out of the moving stars, the rest are called wandering stars.	(left out)
+14	P2054	number	rs, which Ptolemy put at 1 degree every 100 years. ¶ To verify that the stars are c	110
+14	P2056	sentence	For he goes on to say explicitly that the fixed stars take 600 years to pass through each mansion of the moon.	(left out)
+15	P2073	number	bring it up to 13 degrees takes another 21 years, 5 months, 20 days, and 1/3 plus	31
+15	P2079	word	n the terrestrial equator, a star whose latitude equals the complement of the greatest d	longitude
+15	P2080	sentence	In the segment between the two, a star changes sides: at one time its amplitude of rising and its meridian altitude are both to the north, and at another time both are to the south.	(left out)
+15	P2089	word	Now draw about pole [H], at a distance greater than [DH], the difference just mentione	less
+15	P2101	sentence	None of them is any use once the body is broken down and life is crumbling.	(left out)
+16	P2237	word	e ecliptic at the moment star [K] rises above the horizon. Let [KO] be the declinatio	below
+16	P2241	sentence	Take the difference between that amplitude and the distance of the circle of depression from the east–west line if they are on the same side; add them if they are on opposite sides.	(left out)
+16	P2243	number	a nakṣatra in their language. They use 800 minutes for it. The mansions are divisi	810
+16	P2251	word	inds bawāriḥ because they come from the north, on the left of the door of the Kaʿba.	south
+16	P2253	sentence	Some assigned it only what happened at the beginning, because of the changeover.	(left out)
+17	P2265	sentence	But the fixed stars share a single sphere, its motion is simple, and they have an affinity with the sun in marking out the belt of the signs.	(left out)
+17	P2268	number	us and Mars, since Venus is one part in 80-odd of Mars’s bulk.	100
+17	P2273	sentence	When it reaches [C], the sun has reached the line [OZF] in the direction opposite to [S] as reckoned from [Z], that is, toward [F].	(left out)
+17	P2295	word	and angle [TEZ], the complement of the longitude. The angles of triangle [ZEH] are there	latitude
+17	P2306	word	the center [E], and the two motions in longitude when measured about the center [T]. Sin	latitude
+18	P2335	word	TB]. Then angle [KTE] measures the mean longitude. The angles of triangle [TKE] are known	latitude
+18	P2336	sentence	This gives us angle [THE], which is the equation for the center when it is on its deferent. ¶ In the second table Ptolemy entered the difference between angles [THE] and [TBE].	(left out)
+18	P2340	sentence	In the sixth table he had already entered the ratio of the difference between the equations at [M] and [S] to the difference between the equations at [N] and [S].	(left out)
+18	P2348	word	about 2 fourths for each of Saturn and Jupiter, and about 7 seconds for Mars. And this	Saturn
+18	P2350	number	ivide the result by 1,461 multiplied by 100. This gives the motion of the apogees a	130
+19	P2461	sentence	If, for any of the planets in the cases we have considered, the ratio of [AZ] to [ZE] were equal to that of the mean motion to the motion in anomaly, the planet would stand still at [Z] without turning back, and would move direct on either side.	(left out)
+19	P2494	word	to the result, making ⟨88;30⟩. Next he subtracted 3 parts from the mean distance and then	added
+19	P2495	word	t ratio makes the farthest 1,216 ⟨5⟩. ¶ Ptolemy gave no date for the observation in whi	Hipparchus
+19	P2502	number	1/2; and those of the sixth, 1 part in 36. He credits these figures neither to hi	66
+19	P2512	sentence	Picture a parecliptic sphere for Mercury, as for the other planets.	(left out)
+20	P2516	word	ays seen in line with the sun, although Mercury’s revolution on the circle of the apoge	Venus
+20	P2520	word	1/3 plus 1/5 plus 1/10 of a degree for Jupiter, and 6 degrees plus 1/10 and 1/6 of 1/1	Saturn
+20	P2532	number	is less than 90 degrees or greater than 270 and the anomaly is likewise, this latit	290
+20	P2578	sentence	In each case Mercury’s latitude is a little over 3 parts south.	(left out)
+20	P2581	sentence	Add or subtract the two results as the time and the circumstances require, and you get what you were looking for from both.	(left out)
+21	P2598	sentence	Its latitude is the perpendicular [TC], and the sine of [DT] is to its sine as the sine of angle [C] is to the sine of angle [TDC], which equals angle [TDM].	(left out)
+21	P2600	word	re on opposite sides. If we take [D] as north, [EH] is the amplitude of rising on tha	south
+21	P2606	word	ero. If 30 exceeds the reference parts, add the first equation to the degrees kept.	subtract
+21	P2608	number	kept and the second equation. ¶ Now add 30 parts to the reference parts and multip	60
+21	P2628	sentence	If the planet with the smaller latitude is moving faster and its latitude is decreasing, it is separating.	(left out)
+22	P2643	sentence	This is how we take the corresponding arc, since it has the force of the horizon.	(left out)
+22	P2652	word	e belt [AEG]. For this example, let its latitude from the belt be [AK], northward. Draw	longitude
+22	P2682	word	he whole ones. Once you have the times, add them to the ascension of the preceding	subtract
+22	P2683	number	e sum in the oblique ascensions and add 180 degrees to the result. That gives the s	190
+22	P2701	sentence	Nobody noticed this except Abū Bakr Muḥammad ibn ʿUmar ibn al-Farrukhān, who pointed out that it had to be done.	(left out)
+23	P2705	word	gns and the planet is in direct motion, add those days to the given time, and you g	subtract
+23	P2744	sentence	The second runs from there to the nearest distance, and the third from there to the second mean distance.	(left out)
+23	P2767	word	looks as small as it ever does; at the perigee or the bottom it looks as large as it e	apogee
+23	P2779	sentence	With this goes an increase in its meridian altitude in the ascending half of the circle and a decrease in the descending half.	(left out)
+23	P2786	number	ing, they could have compounded it from 18 to 25 and 2 to 9.	48
+24	P2788	word	divisor is what you get by dividing the greater of the two sines of their full equation	less
+24	P2810	word	m an assumed date that other dates came before. Singling out that point as the start a	after
+24	P2818	sentence	He first assigned 1,000 years to each degree and called the resulting position the greatest division.	(left out)
+24	P2819	number	11;19,10,8⟩ in Taurus. Then he assigned 10 years to each degree. This is the middl	20
+24	P2826	sentence	Divide the elapsed days by the number of days in 360 years, which is ⟨131493;14,24⟩.	(left out)

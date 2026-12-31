@@ -579,9 +579,12 @@ passage	words of the English	note
 1455	the Shāhī ring	The name means the royal ring.
 1455	at their standard length	The conventional farsakh, as opposed to the unusually long farsakhs quoted for this route.
 1456	the chord of [GD] is ⟨0;10,3,50⟩	So the manuscript of 1108 (f. 91v); the print has a zero too many. The quotient uses the radius of Ghazna’s parallel instead of al-Jurjāniyya’s, although al-Jurjāniyya was assigned [A]. The copies of 1167 and 1082 agree with the manuscript of 1108.
+1457	Muḥammad ibn ʿAbd al-ʿAzīz al-Hāshimī	An astronomer of the first half of the tenth century, at Raqqa.
 1468	a side of the inscribed square	The spherical distance spanned by the side is a quarter circle.
+1469	Thursday the 24th of Murdād-month in the year 385 of Yazdgird	2 August 1016.
 1469	midsummer	Here the midpoint of the zodiacal summer, 15° into Leo, not the summer solstice.
 1469		Linear interpolation for the time \(t_*\) of a specified noon altitude \(h_*\), using two successive noons. \(\displaystyle \frac{t_*-t_1}{t_2-t_1}=\frac{h_*-h_1}{h_2-h_1},\qquad t_2-t_1=1\,\mathrm{day}\)
+1470	Thursday the 25th of Ābān-month	1 November 1016.
 1475		The solstice is midway between equal shadow positions; \(t'_G\) is the return time found by interpolation. \(\displaystyle t_{\mathrm{sol}}=\frac{t_G+t'_G}{2},\qquad t'_G=t_T+\Delta t_{TG}\ \text{or}\ t_K-\Delta t_{KG}\)
 1477		Solstice from two observations using equal declinations on either side of \(E\); \(v\) is the sun’s rate of motion used to time the arc \(AB\). \(\displaystyle t_E=t_A+\frac12\left(t_G-t_A+\frac{2\lambda_E-\lambda_G-\lambda_A}{v}\right)\)
 1480	optics	The mathematical study of sight and apparent size.
@@ -590,24 +593,36 @@ passage	words of the English	note
 1481	awj (from ucca), and the nearest nīca	Awj is the Arabic form of Sanskrit ucca, “high”; nīca is “low.” From awj come the apogee of the Arabic books and the aux of the Latin ones.
 1483		At a fixed mean argument, the apparent angle and equation depend on the ratio of the offset to the radius, not on their scale. \(\angle AEB=\operatorname{atan2}\bigl(\sin(\angle DTH),\,\cos(\angle DTH)+ET/TH\bigr),\qquad \angle THE=\angle DTH-\angle AEB.\)
 1490		In the construction of passage 1487–passage 1488, the eccentric and epicycle give the same solar position by exchanging the roles of a fixed offset and a rotating radius. \(\overrightarrow{EL}=\overrightarrow{EM}+\operatorname{Rot}_{\angle AEB}(\overrightarrow{EA})=\overrightarrow{EB}+\overrightarrow{BL}.\)
+1496	Sunday, 12 Ardībihisht in the year 245 of Yazdgird	27 May 876. By calculation the sun was eclipsed on this day.
+1496	Muḥammad ibn Isḥāq al-Sarakhsī	An astronomer of the ninth century, from Sarakhs in Khurasan.
+1496	Tuesday, 29 Ramaḍān in the year 259 of the Hijra	28 July 873. By calculation the sun was eclipsed in the morning of this day.
+1496	Abū al-ʿAbbās al-Īrānshahrī	A philosopher and astronomer of Nishapur, in the ninth century.
 1498	radial thickness	The depth of the spherical layer, measured in the radial direction.
 1500	sawn sections	The bands left when the parts of the spheres not traversed by the stars are cut away.
 1500	a curved, looping motion	The path produced by the combined motion, rather than either of its circular components. The word الالتفاف, “winding,” so in the manuscript of 1108 (f. 94v); the print has الالتفات, “turning around.”
 1502	when they cross	The manuscript of 1108 (f. 94v) has no dot on the last letter; it can also be read مع التجاور, “side by side.”
+1510	the 21st day of the 7th Coptic month	27 June 432 BC.
+1511	on the Friday mentioned	Friday was 15 June 1016 (passage 1477), and so the solstice fell in the morning of 16 June.
 1511	⟨185;55,42,12⟩	The whole days, here and in the next intervals (351, 313, and 210), are by calculation. The numbers for the whole days are damaged in the print and in the manuscript of 1108 (f. 95v) and f. 96r: 5 for 185, and the others in letters that do not make the number. For 210 the manuscript has a letter that can be read ر, 200, and a zero.
+1511	Naẓīf ibn Yumn the Greek	A Christian priest and physician in Baghdad, who translated Greek mathematics into Arabic. He died about 990.
+1511	a sixth of a circle 80 cubits in diameter	The sextant that al-Khujandī built at Rayy in 994. It was named after the ruler Fakhr al-Dawla.
 1511	nearly 2 1/2 minutes	Minutes of the day. By passage 1455 Rayy lies 8;5,20 times east of Baghdad, which makes only 1;21.
 1512	⟨29;52⟩	The numbers before it, and the 39 minutes that follow, require about ⟨29;48⟩.
+1516	the 17th year of Hadrian was the year 880 of Nabonassar	Ptolemy’s observation of the autumn equinox in this year is of 25 September 132.
 1517		Year length and mean daily motion from an interval \(\Delta t\) in days containing \(N\) full revolutions. \(Y=\Delta t/N,\qquad \bar\omega=360^\circ N/\Delta t\)
 1519	correcting the time	Conversion of observed solar-time intervals to a uniform time reckoning.
 1520	the point of tangency	The point so designated here is the apogee.
 1520		For successive mean motions \(m_1,m_2\), the two legs are \(u,v\), the center distance is \(e\), and \(d\) is the apogee’s distance from the start of the first quarter. \(\eta=(m_1+m_2-180^\circ)/2,\quad u=\sin|\eta|,\quad v=\sin(\max(m_1,m_2)-\eta-90^\circ),\quad e=\sqrt{u^2+v^2}=\sin q_{\max},\quad \sin d=u/e\)
 1522	How the others did their work is hidden from us; how these men did theirs we know well enough.	So the copies of 1167 and 1082: “and how these men worked is sufficient for us.” Above the line the copy of 1167 has the variant خافية, “hidden”; so has the manuscript of 1108 (f. 97v). The print has هو لا خافية.
+1522	Khālid al-Marwarrūdhī, ʿAlī ibn ʿĪsā al-Ḥarrānī	Astronomers of Baghdad in the first half of the ninth century. ʿAlī ibn ʿĪsā was known for his astrolabes, too.
 1522	⟨0;2,10,44,19⟩	The same calculation gives about ⟨0;2,7,47⟩ here, ⟨2;2,3⟩ for the greatest equation, and nearly the same apogee as before. The numbers he has do not go with a summer that is shorter by half a minute of the day.
+1522	the book on the year of the sun by the sons of Mūsā	In Latin it was known as *De anno solis*, a work of Thābit ibn Qurra. O. Neugebauer translated it into English in 1962.
 1523	Then al-Battānī, in Raqqa	al-Battānī himself, in chapter 28 of his Zīj, gives 2;4,45 for the distance of the centers when the radius is 60, about 1;59 for the greatest equation, and 82;17 for the apogee. al-Bīrūnī calculates anew from the same two seasons.
 1527		Division of the base by the perpendicular from \(B\). \(x=(AB^2-BG^2)/AG,\qquad AT=(AG+x)/2,\qquad TG=(AG-x)/2\)
 1527	broken line	Two chord segments joined at \(T\), not a continuous curve.
 1527		The three calculations of the squared distance between the centers. \(ET^2=AE^2-AT\cdot TG=AE^2+AT^2-TA\cdot AG=EG^2-TG^2-2TG\cdot TZ\)
 1530	the fixed signs	Taurus, Leo, Scorpio, and Aquarius; their middles are the seasonal midpoints used here.
+1531	3 Day in the year 200 of Yazdgird	30 January 832. The next two days are 1 May and 3 August 832.
 1532	time left uncorrected	The time as reckoned before applying the equation of time.
 1532	⟨0;2,8,19,27⟩	The manuscript of 1108 (f. 98r) has ⟨0;2,8,59,27⟩. The corrected intervals are not in the text, so the number cannot be checked.
 1534	⟨94;9,7,30⟩	So the three manuscripts. With this number the calculation gives ⟨0;2,4,58⟩ for the distance between the centers, with ⟨94;9,30⟩ it would give ⟨0;2,5,14⟩, which is closer to his.
@@ -620,14 +635,19 @@ passage	words of the English	note
 1540	⟨84;59,51,9⟩	So the copy of 1167, and so by calculation; that of 1082 has ⟨84;59,51⟩. The print and the manuscript of 1108 (f. 98v) have 11 for 51.
 1544	quadrature	An exact quarter circle of ecliptic longitude from the apogee.
 1544		Opposite true longitudes have equal and opposite signed equations \(q\); \(\lambda\) is the true longitude at \(B\). \(q(\lambda+180^\circ)=-q(\lambda),\qquad \widehat{AB}-\widehat{DO}=2|q(\lambda)|\)
+1548	the slowing down and speeding up follow	W. Hartner and M. Schramm translated a part of this chapter in 1963. They count it among the first studies of a speed that changes from moment to moment.
 1552		The apparent rate equals the mean rate where the equation reaches its greatest magnitude; \(m\) is mean longitude. \(\frac{d\lambda}{dt}=\frac{dm}{dt}\quad\text{at the maximum of }|q|,\qquad q=\lambda-m\)
 1558	winter and spring are equal	The copies have “winter and summer.” Summer belongs to the shorter pair, as the next sentence and passage 1555 have it.
 1560		At a seasonal boundary, \(j\) is the quarter beginning at the apogee, \(M_j\) is its mean motion, and \(Q\) is the greatest equation. The quarter indices are cyclic. \(M_{j-1}=M_j=90^\circ+Q,\quad M_{j+1}=M_{j+2}=90^\circ-Q\)
 1560		The shortest and longest quarters as the apogee longitude \(\omega\) varies; \(\lambda_{j,\mathrm{mid}}\) is the longitude of the quarter’s midpoint. \(\operatorname*{arg\,min}_{\omega}M_j(\omega)=\lambda_{j,\mathrm{mid}}+180^\circ,\quad \operatorname*{arg\,max}_{\omega}M_j(\omega)=\lambda_{j,\mathrm{mid}}\pmod{360^\circ}\)
 1563		The advance of the apogee needed to make the summer mean motion exactly 90 degrees. \(\angle BEK=\arctan(EY/YH)\)
+1565	Bāb al-Tibn	The Straw Gate, a quarter of Baghdad.
+1565	al-Muʿtaḍid	Caliph in Baghdad from 892 to 902.
 1565	the structure of the heavens	The geometrical arrangement and motions of the celestial spheres.
 1565	al-Nayrīzī’s fancy	The wording echoes Qurʾan 22:52, where satan casts something into a person’s umniyya.
 1565	Spica	The Arabic star name distinguishes the “unarmed Simāk” from the “lance-bearing Simāk,” Arcturus.
+1565	the 21st of the month Tīr, the day called Rām, in the year 378 of Yazdgird	2 July 1009.
+1565	Timocharis’s observation at Alexandria	9 March 294 BC; *Almagest* 7.3.
 1565	was occulted by the moon	An eclipse of a star in the author’s terminology; an occultation in modern astronomy.
 1565	the Lion’s Heart	The bright star on the heart of the Lion, Regulus (α Leonis).
 1565	⟨16;13,30⟩ in Leo ... 25,540 days	So the manuscript of 1108 (f. 100v); the print has ⟨16;33,30⟩. The number is still not quite right: it gives about 25,350 days per degree, and 25,540 days would need a longitude near 16 degrees 6 minutes of Leo.
@@ -638,6 +658,7 @@ passage	words of the English	note
 1568		The square of the perpendicular from the diameter to the circle equals the product of the two portions of the diameter. \(KO^2=MO(2HM-MO)\)
 1568	the point of tangency	Literally “the point that has the force of touching”: the place of the apogee, as in passage 1520.
 1570	the position of the greatest equation	The greatest equation itself must be meant, since both are called smaller.
+1571	the 1st of the month Tīr in the year 385 of Yazdgird	10 June 1016.
 1573		Finding the eccentricity and the apsidal angle when the first and third sightings are diametrically opposite. \(TE=\sqrt{(TG-\sin(a/2))^2+\cos^2(a/2)},\quad \sin\angle ETZ=|\cos(a/2)|/TE,\quad a=\widehat{AG}\)
 1575		The two chords on the provisional scale, from the observed angles and the arcs of mean motion in the stated configuration. \(\frac{AD}{TD}=\frac{\sin\angle ATB}{\sin(\angle ATB-\widehat{AB}/2)},\quad \frac{DG}{TD}=\frac{\sin\angle BTG}{\sin(\angle BTG-\widehat{BG}/2)}\)
 1575	angle [ATD], the supplement of the first half	[ATD] is supplementary to [ATB], not to half of arc [AB].
@@ -646,6 +667,8 @@ passage	words of the English	note
 1582		\(M_{\mathrm{aps}}\) is the mean motion over a quarter bounded by the apogee and its square, \(Q\) is the greatest equation, and \(e\) is the distance between the centers in radius units. \(Q=M_{\mathrm{aps}}-90^\circ,\quad e=\sin Q\)
 1584	break the equation into parts	The name of a later procedure for arranging the calculation of the solar equation.
 1584		Conversion from true longitude \(\lambda\) to mean longitude \(M\); \(\omega\) is the apogee longitude, and \(e=ET\) with unit radius. The signed sine incorporates the rule for adding and subtracting. \(M=\lambda+\arcsin\!\bigl(e\sin(\lambda-\omega)\bigr)\pmod{360^\circ}\)
+1587	the beginning of the year 400 of Yazdgird	9 March 1031. All tables of motion in the book start from here.
+1587	the year the king returned to his throne at Ghazna	Masʿūd, for whom the book is named. After the death of their father Maḥmūd in April 1030 his brother Muḥammad had ruled for some months.
 1590		For either quantity \(F\), \(G,S,M,D\) are the collected-year, single-year, month, and day tables; \(f_j\) are the fractional day digits. \(F\equiv G(Y_c)+S(Y_s)+M(m)+D(d)+\sum_{j\ge1}60^{-j}D(f_j+1)\pmod{360^\circ}\)
 1590		Before epoch \(t_0\), remove the base \(F_0\) from the lookup \(U\) for the interval, then subtract the remainder from the base. \(F(t_0-\tau)\equiv F_0-\bigl(U(\tau)-F_0\bigr)\pmod{360^\circ}\)
 1600	computing the equation at intervals	The equation is evaluated at successive arguments for tabulation.
@@ -662,9 +685,13 @@ passage	words of the English	note
 1646	the axis of the shadow	Here سهم is the centerline of the shadow, not a versed sine.
 1646	diametrically opposite the sun	مقاطرة here denotes opposition along a diameter.
 1646	a common cycle	A period in which whole numbers of the specified returns and of days coincide.
+1647	the very ancient book of Puliśa the Greek	In his book on India (chapter 14) al-Bīrūnī says that this Greek came from the city of Saintra, and that he takes it for Alexandria.
 1651		\(N\) is the whole number of lunar longitude turns, \(s\) the residual solar mean motion, and \(D\) the cycle in days. \(n_{\rm Moon}=\frac{360^\circ N+s}{D}\)
 1652		\(M\) is the synodic month in days and \(n_\odot\) the mean daily solar motion. \(n_{\rm Moon}=n_\odot+\frac{360^\circ}{M}\)
 1654	the moon’s inequality of motion	The departure from uniform motion that either lunar model must account for.
+1654	The first was an eclipse at Babylon on Monday	19 March 721 BC; *Almagest* 4.6.
+1654	The second eclipse was on Friday	8 March 720 BC.
+1654	The third eclipse was on Sunday	1 September 720 BC.
 1655	the first remainder	The angle left after subtracting the first equation from the inscribed angle.
 1656	Together with the second equation it equals the exterior angle [EGH]	It is the supplement of [BEG] that must be added to the second equation.
 1656	the outside distance	The part of the secant from the point of observation to its nearer intersection with the epicycle.
@@ -673,20 +700,29 @@ passage	words of the English	note
 1658		Compound ratio of the two chords by the sine rule. \(\frac{GE}{EA}=\frac{\sin\angle EDG}{\sin\angle EGD}\frac{\sin\angle EAD}{\sin\angle EDA}\)
 1661		Ptolemy’s theorem for the inscribed quadrilateral. \(BG\cdot AE+AB\cdot GE=BE\cdot AG\)
 1661		Rule for finding the chord from the outside distance and the auxiliary segment. \(ME=\sqrt{\frac{CE\cdot ED}{KD}}\quad(KM=1)\)
+1661	the night leading into Saturday, the 14th of Rabīʿ II in the year 393	19 February 1003. By calculation the middle of the eclipse was at Gurgan about seven in the evening, and about 1/7 of the moon’s diameter was in the shadow.
 1661	Sirius and Procyon	The two stars called al-Shiʿrā in Arabic.
+1664	the night leading into Sunday, the 13th of Shawwāl in the year 393	14 August 1003. By calculation the middle was at Gurgan about half past eleven at night, a few minutes from his time, and about 1/8 of the diameter was in the shadow.
 1664	Vega, Altair, and Capella	The first two are the two Eagles; the third is al-ʿAyyūq.
+1665	the night leading into Wednesday, the 14th of Ramaḍān in the year 394	5 July 1004. By calculation the middle was at al-Jurjāniyya about 12 minutes after his time, and about 1/6 of the diameter was in the shadow.
 1667	⟨261;57,33,39,33⟩	The subtraction gives ⟨261;57,38,39,34⟩. The daily motion in passage 1668 was calculated with 33.
 1668		Mean daily motion from N full revolutions and the remainder Δ over T days. \(\omega=(360^\circ N+\Delta)/T\)
 1668	it gives a different remainder from ours	After الادوار the manuscript of 1108 (f. 110v) has two letters in red that the print does not have. The second is ل, the first has no dots. They can be read قل, 130, which would be the remainder by Hipparchus’s cycle: its whole numbers give about 129 1/2 degrees. The copy of 1167 has two letters there too; the first has no dots and no loop, so rather يل than قل.
 1685		Rate in argument of latitude; the westward rate of the Head is counted as positive. \(\omega_{\mathrm{lat}}=\omega_\lambda+\omega_{\mathrm{Head}}\)
+1694	The first is one of those observed at Babylon	The night before 26 April 491 BC; *Almagest* 4.9.
+1695	The time between these two eclipses	The second was on 5 April 125.
 1695	motion in latitude	The advance of the argument on the inclined circle, not the change in the latitude angle itself.
 1695		Correct Hipparchus’s daily rate by spreading the discrepancy in the accumulated argument \(u\) over \(T\) days. \(\omega_u=\omega_{u,\mathrm{Hip}}+(\Delta u-\Delta u_{\mathrm{Hip}})/T\)
 1695		The Head’s westward rate is the daily advance in the argument of latitude \(u\) minus the mean rate in longitude. \(-\dot\lambda_{\mathrm{Head}}=\dot u-\dot{\bar\lambda}_{\mathrm{Moon}}\)
+1696	Another eclipse was observed at Alexandria	1 May 174 BC, before sunrise; *Almagest* 6.5.
 1699	interpolation	Obtaining a value by taking a proportional part of a tabular interval.
+1699	The second is a Babylonian eclipse that Hipparchus used	The night before 20 November 502 BC; *Almagest* 4.9.
 1701	⟨4;26,19,45⟩	With this number the place of the Head comes out as it is given below, ⟨163;18,4,30⟩. In the manuscript of 1108 (f. 113v) the 19 has no dots and could also be read 59. The equation calculated for this anomaly is ⟨4;26,50⟩.
 1701		Distance from each node for equal latitudes near opposite nodes, after converting the mean arc to the true arc. \(\widehat{AD}=\widehat{EG}=\tfrac12(180^\circ-\widehat{ZBH}+\widehat{EH}-\widehat{DZ})\)
 1701	diameter [AG]	The copies have [AB]. The diameter that joins the nodes is [AG].
 1701	⟨269;42,4,13,3⟩	So by subtraction, and so his share for one day, which follows, requires. The copies have ⟨269;42,44,17,23⟩.
+1701	an eclipse that Muḥammad ibn Jābir al-Battānī observed at Raqqa	In the night before 3 August 901.
+1701	another eclipse, which I observed at Balkh	In the night before 21 February 1030. By calculation the middle was about three in the morning, and the eclipse was total.
 1701		For a table entry \(D+f\), with \(D\) whole degrees and \(f\) the fractional part, the rule shifts the retrograde increment by \(k\) sexagesimal places. \(\Delta\lambda=\bigl(-(360^\circ-D)+f\bigr)/60^k\)
 1709	anyone doing the work for themselves	Someone who undertakes an independent inquiry rather than accepting a result on trust.
 1710	the two-branched instrument	Ptolemy’s hinged measuring rulers, later called the triquetrum.
@@ -694,6 +730,7 @@ passage	words of the English	note
 1711		The inclination \(i\) from the latitude \(\beta\) and the argument \(u\) measured along the inclined circle from the Head. \(\sin i=\sin\beta/\sin u\)
 1711		At the summer solstice and greatest north latitude, the difference in meridian altitudes gives the greatest lunar latitude; the moon is at the zenith in this case. \(\beta_{\max}=h_{\mathrm{Moon}}-h_{\mathrm{summer}}=\varphi-\varepsilon\quad(h_{\mathrm{Moon}}=90^\circ)\)
 1711	they tried to obtain a zenith distance of the same kind, but by using the shadow	So the copy of 1167, with all dots. The print and the manuscript of 1108 (f. 114v) have ميل, “the declination,” for مثل, “the like of.”
+1711	the 28th of Ābān-month	11 December 870.
 1711	the moon’s degree	The point on the ecliptic at the moon’s longitude, whose altitude can be compared with the moon’s own.
 1715		Projects the inclined-circle argument onto the ecliptic to get the longitude from the node. \(\sin\widehat{AK}=\sin\widehat{TA}\,\sin\widehat{MD}/\sin\widehat{TM}\)
 1718		Mean synodic month from the two mean daily motions. \(T_{\mathrm{month}}=360^\circ/(\omega_{\mathrm{Moon}}-\omega_{\mathrm{Sun}})\)
@@ -705,6 +742,7 @@ passage	words of the English	note
 1719	the variation in the moon’s inequality	The inequality is the departure from mean motion; what varies here is its amount.
 1721	once a month against the order of the signs	The copies have “in the order of the signs” for both motions. The relation to the sun’s motion that he gives below requires opposite directions.
 1721		\(A,M,S\) are the arcs traveled by the apogee, moon, and sun in one month, measured positively in their respective directions. \(A=360^\circ-S,\qquad M=360^\circ+S\)
+1722	two observations, one of them by Hipparchus	*Almagest* 5.3. Hipparchus observed on 5 August 128 BC, Ptolemy on 9 February 139.
 1722	⟨7;48,8,18⟩	So the sum of the two numbers, and so the sine that follows requires. The copies have 22 or 24 in the last place.
 1722	⟨37;45⟩	So also the manuscript of 1108 (f. 116v). The displayed mean and equation give 37°44′, while the difference of 2°57′45″ implies a true place of 37°45′15″. Omitted seconds in the inputs may account for this.
 1722	We had no opportunity to make an observation we could rely on here	The manuscript of 1108 (f. 116v) has فى هذا الكتاب, “in this book.”
@@ -736,6 +774,7 @@ passage	words of the English	note
 1771	the procedure	The working instructions, as distinct from their proof.
 1776	This is the uniform motion of the moon’s apogee.	So also the manuscript of 1108 (f. 122r). The construction is odd; perhaps المنسوبة الى is meant: “the motion ascribed to the moon’s apogee.”
 1778	the inequalities	The departures from mean motion that the equations correct.
+1778	The full date and time of his observation in the era of Nabonassar	1 October 135; *Almagest* 5.13.
 1778	the two-armed instrument	Ptolemy’s instrument for measuring zenith distance, also known as the triquetrum.
 1779	⟨0;1,10,10⟩	So also the manuscript of 1108 (f. 122r). The sine matches the parallax rounded to minutes, ⟨1;7⟩; the sine of the unrounded angle is about ⟨0;1,10,27⟩. The distance below was calculated with ⟨0;1,10,10⟩.
 1779	⟨0;45,49,40⟩, and [ET] is the sine of the altitude, ⟨0;38,43,39⟩	So also the manuscript of 1108 (f. 122r). Both sines match a complement of altitude rounded to ⟨49;48⟩, rather than the unrounded angle.
@@ -755,9 +794,12 @@ passage	words of the English	note
 1807		Parallax with nonzero true latitude, using the arcs of passage 1804–passage 1805. The latitude here is a magnitude; passage 1806 gives its direction. \(\sin(HC)=\sin(KB)\cos(HK),\quad \sin(LO)=\frac{\sin(HC)\cos(LZ)}{\cos(HZ)},\quad \sin(OD)=\frac{\sin(LZ)}{\cos(LO)},\quad \sin(LM)=\cos(LO)\sin|OD-BD|,\quad \sin(MB)=\frac{\sin(LO)}{\cos(LM)},\quad KM=MB-KB\)
 1814	the axis of its shadow	Here سهم is the line along the shadow, not a versed sine.
 1817	at different distances from the earth, with equal amounts darkened	The other way has dropped out of the copies: equal distances and different amounts darkened. That is Ptolemy’s first method.
+1817	The complete, corrected date of the first	22 April 621 BC; *Almagest* 5.14.
 1817	argument of latitude	Position along the inclined circle, here counted from its northern limit, not latitude itself.
+1817	The date of the second eclipse	16 July 523 BC.
 1818		Center separation and lunar latitude from the two right spherical triangles. \(\sin(GE)=\sin(AG)\sin(\angle EAG),\quad \sin(EO)=\sin(AE)\sin(\angle OAE)\)
 1818		Moon’s diameter from eclipses at equal distances, with \(m_1,m_2\) the fractions of the diameter eclipsed. \(d_{\rm moon}=\frac{DB-EG}{m_2-m_1}\)
+1818	The complete date of one of them	23 July 883.
 1818	abjad numerals	Letters of the alphabet used for their numerical values.
 1821		Shadow radius from center separation \(b\) and eclipsed fraction \(m\) of the moon’s diameter. \(\frac{d_{\rm shadow}}{2}=b+(m-\tfrac12)d_{\rm moon}\)
 1822		Cone length and diameter ratio from equal eclipses at different distances. \(AG=\frac{AB\,TD}{OD},\quad HZ=\frac{|DC-DE|}{|m-\tfrac12|},\quad \frac{d_{\rm moon}}{d_{\rm shadow}}=\frac{HZ}{2CD},\qquad m=\frac{CZ}{HZ}\)
@@ -770,6 +812,7 @@ passage	words of the English	note
 1830	the two-armed instrument	Ptolemy’s sighting instrument, named for its two branches.
 1830		Apparent diameters from hourly motions \(u\); the minute multipliers are sexagesimal fractions. \(d_{\rm moon}=\frac{75}{76}u_{\rm moon},\quad d_{\rm sun}=\frac{157}{12}u_{\rm sun}=\frac{785}{60}u_{\rm sun}\)
 1830	1/76	The numbers just given, and the rule in passage 1906, go with 1/77.
+1830	What we have reported from al-Īrānshahrī about a solar eclipse	The eclipse of 28 July 873 (passage 1496).
 1831		Shadow diameter from lunar diameter, using Ptolemy’s or al-Battānī’s ratio. \(d_{\rm shadow}=\frac{156}{60}d_{\rm moon}\quad\text{or}\quad d_{\rm shadow}=\frac{1153}{450}d_{\rm moon}\)
 1831		Shadow correction at lunar distance \(r\) from the excess of the sun’s hourly motion over its motion at apogee. \(d_{\rm shadow}(r,u)=d_{\rm shadow}(r,u_{\rm ap})-10(u-u_{\rm ap})\)
 1834	its axis	Here سهم is the axis of the cone, not the versed sine of an arc.
@@ -781,6 +824,7 @@ passage	words of the English	note
 1841		Rate of change of angular separation \(s\); \(v_1,v_2\) are speed magnitudes. \(\lvert\dot s\rvert=\lvert v_1-v_2\rvert\ \text{in the same direction},\qquad \lvert\dot s\rvert=v_1+v_2\ \text{in opposite directions}\)
 1841		Centered motion \(m_i\) in true longitude and lunar gain \(G\), over an hour or a day \(\tau\). \(m_i(t;\tau)=\lambda_i(t+\tau/2)-\lambda_i(t-\tau/2),\qquad G(t;\tau)=m_{\rm Moon}(t;\tau)-m_{\rm Sun}(t;\tau)\)
 1841		Conversion of tabulated motions \(m\) between a minute of the day, an equal hour, and a full day. \(m_{\rm hour}=\tfrac52m_{\rm day/60},\qquad m_{\rm day}=60m_{\rm day/60}=24m_{\rm hour}\)
+1841	originally bhukti	Sanskrit, literally “enjoying.” In Indian astronomy it is the way that a planet covers in a day.
 1856	subtract the sun’s mean place from the moon’s … subtract the moon’s mean place from the sun’s	Here and at the past event the two subtractions have changed places in the copies. The next conjunction comes when the moon has covered the sun’s place less its own.
 1856		Trial time interval from the remaining angular gap \(\Delta\lambda\) and the corresponding mean or true rates \(v_i\). \(\Delta t=\dfrac{\Delta\lambda}{v_{\rm Moon}-v_{\rm Sun}}\)
 1857	divide it by the sun’s mean daily motion … divide it by the sun’s true daily motion	Here and below the copies have “divide.” The time until the event has to be multiplied by the sun’s motion.
@@ -797,8 +841,10 @@ passage	words of the English	note
 1865	is shorter at the top of the epicycle	The copies have the two the other way round. passage 1817 has them as here.
 1866	the Night of Absolution	The observance at the middle of Shaʿbān.
 1866	the Night of Decree	The night associated with the revelation of the Qur’an, commonly observed on the 27th of Ramaḍān.
+1866	the Night of Decree	One of the last nights of Ramaḍān.
 1868	the cone of sight	The cone with its vertex at the eye and its axis along the central line of sight.
 1870	the bite	The notch in the lit disk made by the shadow; here the author is describing its edge.
+1879	In proposition 5 of his second treatise	So all copies. In the Arabic versions that are printed it is proposition 5 of the third treatise.
 1879	proposition 5	A geometrical proposition numbered by its figure.
 1879		Menelaus’s constant ratio and the condition for the maximum correction. \(\dfrac{\sin(AB+AD)}{\sin(AB-AD)}=\mathrm{constant},\qquad AB-AD\text{ is greatest when }AB+AD=90^\circ.\)
 1879	from [G] to [AB]	The copies have only [A].
@@ -870,13 +916,16 @@ passage	words of the English	note
 1956	through [T], the pole of the belt	The construction requires [T] to lie a quadrant from [B] along [BDT], not at the pole of the ecliptic.
 1956		The times of the fall from the contact distance and the separation at mid-eclipse. \(\cos(GO)=\frac{\cos(BO)}{\cos(BG)}\)
 1962	the basin	A basin in which to look at the sun’s reflection.
+1962	in the days of al-Kindī	The philosopher and astronomer of Baghdad, who died about 870. What was seen was a spot on the sun.
 1964	a benefic	Something credited with bringing good fortune in astrology.
 1965	smoky exhalations	The kind of rising matter held in natural science to produce fiery appearances in the air.
 1967		After \(n\) nights of increase, \(D_n\) is the light in digits and \(H_n\) its duration in seasonal hours. \(D_n\simeq\frac{6n}{7},\qquad H_n\simeq D_n\)
 1968		Moonlight while waxing and early-night darkness while waning; \(\mathcal S_\varphi,\mathcal A_\varphi\) give local settings and ascensions, in times. \(L_{\rm wax}=\mathcal S_\varphi(\lambda_{\rm M,set})-\mathcal S_\varphi(\lambda_\odot),\qquad N_{\rm wane}=\mathcal A_\varphi(\lambda_{\rm M,rise})-\mathcal A_\varphi(\lambda_\odot+180^\circ)\)
 1968	quadrature	The moon’s quarter phase, before or after opposition.
+1971	the false dawn	The zodiacal light.
 1971	the wolf’s tail	The name for the narrow, upright glow of the false dawn.
 1975	the craft of optics	The study of vision, including the conditions of seeing and the intervening medium.
+1979	al-Fazārī, Yaʿqūb ibn Ṭāriq	Both worked in Baghdad in the second half of the eighth century, when an Indian work on astronomy was put into Arabic there.
 1979		Al-Nayrīzī’s test; \(\Delta t\) is the corrected interval from sunset to moonset in equatorial times. \(\text{sighting}=\begin{cases}\text{certain}&\Delta t>12,\\\text{possible}&\Delta t=12,\\\text{impossible}&\Delta t<12.\end{cases}\)
 1982		Al-Battānī’s approximation for the separation \(d\), with apparent lunar coordinates. \(d\simeq\sqrt{(\lambda_{\rm M,app}-\lambda_\odot)^2+\beta_{\rm M,app}^{\,2}}\)
 1982		The magnitude \(p\) of the share; whether it is for an excess or a shortfall depends on the sign of \(d-d_0\). \(p=\frac{(d-d_0)^2}{d_0},\qquad d_0=12^\circ10'\)
@@ -899,6 +948,7 @@ passage	words of the English	note
 2000		The moon’s altitude from the auxiliary arc. \(\sin(MZ)=\sin(AM)\sin(TB),\qquad TB=|DB-TD|\)
 2000		The moon’s azimuth offset from the setting degree. \(\sin(AZ)=\dfrac{\sin(AM)\sin(ET)}{\sin(ME)}\)
 2002	hinge	The joint permits the tube to pivot in altitude without leaving its vertical plane.
+2002	the Indian circle	A circle on level ground with an upright rod at its center. The two points where the tip of the shadow crosses it, before noon and after noon, give east and west.
 2004	mansion days	Days counted by the moon’s progress through the mansions.
 2005		For true longitude \(L\) in arcminutes from Aries, \(n\) is the count of complete Indian mansions and \(r\) the arcminutes into the current one. \((n,r)=\operatorname{divmod}(L,800)\)
 2006		Elapsed minutes \(m\) of a mansion day, from the Indian remainder \(r\). \(m=60r/800\)
@@ -912,10 +962,14 @@ passage	words of the English	note
 2013	it belongs to the turn that follows	Counted in this way the fraction belongs to the turn just named: what comes after 1 belongs to Bava itself.
 2017	the agreement of positions	The matching of diurnal parallels by equal or complementary daytime arcs.
 2020		The longitude tests for conjunction and mean union, respectively. \(\lambda_{\mathrm{Moon}}-\lambda_{\mathrm{Sun}}\equiv0^\circ,\qquad\lambda_{\mathrm{Moon}}+\lambda_{\mathrm{Sun}}\equiv180^\circ\pmod{360^\circ}\)
+2020	We wrote a separate treatise on this subject	In the list of his works it is called *The Phantom of the Two Eclipses among the Indians*.
 2021		Puliśa’s trial procedure with signed latitude \(\beta\), which al-Bīrūnī rejects. \(\delta_{\mathrm{Moon}}^*=\delta_{\mathrm{degree}}+\beta,\qquad\delta_{\mathrm{Sun}}^*=\delta_{\mathrm{Sun}}-\beta,\qquad\delta_{\mathrm{Moon}}^*\stackrel{?}{=}\delta_{\mathrm{Sun}}^*\)
 2021	the time of mean union	The copies have “true.” The declinations of the two degrees are equal at the mean union (passage 2020), and the true one is what he wants to find.
 2022		Puliśa’s latitude rule: \(u\) is the distance from the node, and \(b\) and \(b_0\) are true and mean daily motion. \(\beta_0=\beta_{\max}\sin u,\qquad\beta=\beta_0\,b/b_0\)
+2022	the zīj Khaṇḍakhādyaka	By Brahmagupta, of the year 665.
 2022	declination table	The table relates ecliptic arcs to their declinations; here it is used in reverse.
+2022	the zīj Karaṇatilaka	By Vijayanandin, tenth century.
+2027	In his correction of the zīj Khaṇḍakhādyaka	The second part of Brahmagupta’s book, the *Uttara-Khaṇḍakhādyaka*.
 2033		The longitude tests in the figure; \({\rm M}\) is the moon and \(\odot\) the sun. \(\lambda_{\rm M}-\lambda_\odot\equiv 0^\circ\ \text{(conjunction)},\ 180^\circ\ \text{(opposition)}\pmod{360^\circ};\quad \lambda_{\rm M}+\lambda_\odot=180^\circ\ \text{(solar phantom)},\ 360^\circ\ \text{(lunar phantom)}.\)
 2035		Trial corrections as stated: \(q\) is the trial interval, the \(v\)’s are the magnitudes of the daily motions, and \({\rm H}\) is the Head. \((\Delta\lambda_\odot,\Delta\lambda_{\rm M},\Delta\lambda_{\rm H})=\dfrac{\sigma q}{v_\odot+v_{\rm M}}(v_\odot,v_{\rm M},-v_{\rm H}),\qquad \sigma=+1\ \text{for a forward trial},\ -1\ \text{for a backward trial}.\)
 2035		Linear estimate of the interval \(T\) from the two declination residuals \(K_1,K_2\); the divisor follows the test after the trial. \(K_j=|\delta_{{\rm M},j}-s\delta_{\odot,j}|,\quad s=+1\ \text{(solar)},\ -1\ \text{(lunar)},\qquad T=\dfrac{qK_1}{D},\quad D=\begin{cases}|K_1-K_2|&\text{event still to come},\\K_1+K_2&\text{event passed}.\end{cases}\)
@@ -927,13 +981,18 @@ passage	words of the English	note
 2039		Converting the lunar arc difference into a time and into motions of the sun and Head. The subscripts \(0,*\) mark noon and the event; \(v_X\) is signed. \(\Delta t=\dfrac{\lambda_{{\rm M},*}-\lambda_{{\rm M},0}}{v_{\rm M}},\qquad \lambda_{X,*}=\lambda_{X,0}+v_X\Delta t,\quad X\in\{\odot,{\rm H}\}.\)
 2042	the half-sum of the diameters	The quantities halved after addition are the apparent angular diameters, so the half-sum is the sum of the apparent radii.
 2042		The fall \(F\) in sixtieths of a day; \(d\) denotes angular diameter and \(v\) daily motion. \(F=60\,\dfrac{d_\odot+d_{\rm M}}{2(v_{\rm M}-v_\odot)},\qquad t_{\rm beginning}=t_{\rm middle}-F,\quad t_{\rm end}=t_{\rm middle}+F.\)
+2054	such as Timocharis, Aristyllus, Agrippa, Menelaus	Their observations stand in *Almagest* 7.3. Timocharis and Aristyllus observed at Alexandria early in the third century BC, Agrippa in Bithynia in 92, Menelaus in Rome in 98.
+2054	a number of stars that appear in a straight line	*Almagest* 7.1.
 2054	alignment	Here the word denotes alignment on a great-circle arc, not the direct motion of a planet.
 2054	the advance and retreat of the sphere	The supposed alternating motion also known as trepidation.
 2055	the Lion’s Heart	The bright star on the heart of the Lion, Regulus (α Leonis).
 2056	the Compendium	Varāhamihira’s Bṛhat Saṃhitā.
 2056	the Daughters of the Bier	The seven stars of the Big Dipper, the Seven Seers in the Indian tradition.
 2056	600 years	So also the manuscript of 1108 (f. 140v). The verse as we have it says 100 years (Bṛhatsaṃhitā 13.4).
+2056	the year 1209 of the era of Alexander	From October 897 to September 898.
+2056	the year 1340 of the era of Alexander	From October 1028 to September 1029.
 2058	the two Eagles	The Falling Eagle is Vega, the Flying Eagle Altair.
+2059	Abū al-Ḥusayn ibn al-Ṣūfī	ʿAbd al-Raḥmān al-Ṣūfī (903 to 986), in his *Book of the Fixed Stars*.
 2061	the Tuft	The tuft of coarse hair on a tail; here the star cluster in Coma Berenices.
 2061	the Whorl	Al-Haqʿa, the lunar mansion marked by the three stars of Orion’s head.
 2065	the circle through the four poles	Hipparchus found the star at 29° 50′ of Cancer (passage 1565), 1/6 of a degree before the beginning of Leo. The circle through the four poles goes through the beginning of Cancer; the circle of latitude at the beginning of Leo must be meant.
@@ -942,10 +1001,13 @@ passage	words of the English	note
 2067	the Millstone Pivot	The Arabic figure is named for the pivot of a hand mill; the true pole is inside the figure.
 2068	the angels	In this Indian story the angels are the devas; the holy man in the corresponding tradition is Viśvāmitra.
 2068		The condition for a star’s eastward path to pass through an equatorial pole. \(|\beta|=90^\circ-\varepsilon\quad\Longrightarrow\quad |\delta|=90^\circ\ \text{at passage through the corresponding pole}.\)
+2072	The moon then occulted Spica	9 March 294 BC; *Almagest* 7.3.
 2072	occulted	The moon hid a star by passing in front of it.
 2072	Spica	The Arabic name distinguishes the “unarmed” Simāk from the lance-bearing Simāk, Arcturus.
+2073	Ptolemy observed the Lion’s Heart	23 February 139; *Almagest* 7.2.
 2073	the Lion’s Heart	The bright star on the heart of the Lion, Regulus (α Leonis).
 2073	the motion for that interval comes to ⟨12;41,20,8⟩	The number does not fit. By passage 2072 the stars move ⟨18;53,4,17⟩ in about 475,671 days. At that rate 317,897 days give ⟨12;37,14,46⟩. The rest of the reckoning is right: what is missing from ⟨12;41,20,8⟩ to 13 degrees takes 7,835.46 days, his 21 years, 5 months, 20 days, and 1/3 plus 1/10 of a day, and this leads to the date he names. All copies have it so.
+2073	the 6th day of the month of Day in the year 399 of Yazdgird	14 December 1030.
 2075		Daily visibility at a northern latitude; \(\rho\) is the distance from the nearer celestial pole. \(\rho=90^\circ-|\delta|;\quad \rho<\varphi:\ \text{always visible if }\delta>0,\ \text{always hidden if }\delta<0;\quad \rho=\varphi:\ \text{tangent};\quad \rho>\varphi:\ \text{rises and sets}.\)
 2080	the descending half ... the ascending half	In eastward motion the ecliptic descends southward from the summer to the winter solstice and ascends northward on the other half.
 2080		The rising and setting amplitudes \(a_r,a_s\) and the direction of upper culmination all have the same sign, positive northward. \(\varphi=0,\quad |\beta|>\varepsilon\ \Longrightarrow\ \operatorname{sgn}a_r=\operatorname{sgn}a_s=\operatorname{sgn}\delta=\operatorname{sgn}\beta.\)
@@ -969,6 +1031,7 @@ passage	words of the English	note
 2226	the second and sixth conditions	The copies have “fifth.” Easting is the second condition and westing the sixth.
 2228	circle of light	The vertical circle through the sun and the brightest part of the twilight glow.
 2228	before sunrise or after sunset	The copies have “before sunrise or sunset.” A star that is setting is seen after sunset.
+2228	his book on the risings of the fixed stars and the anwāʾ	The *Phaseis*. The second of its two books has come down in Greek.
 2228		Linear correction: \(x\) is separation along the horizon, \(d_0\) the uncorrected depression, and \(d_{\mathrm{ev}}\) the depression at evening rising half a turn away. \(d=d_0-(d_0-d_{\mathrm{ev}})\dfrac{x}{180^\circ},\qquad d_{\mathrm{ev}}=\dfrac{d_0}{2}\)
 2229		Converts the solar depression to an arc on the ecliptic. \(\sin(HT)=\dfrac{\sin(TE)\sin(ZH)}{\sin(ZB)}\)
 2231		Depression given by the parallel-circle construction, with \(EL=ET/4\). \(CT=ET-\arcsin\!\bigl(\sin(EK)\sin(ET/4)\bigr)\)
@@ -990,15 +1053,19 @@ passage	words of the English	note
 2251	watcher	The mansion reckoned to fall when its counterpart rises.
 2251	barḥ	The word carries a sense of hardship or severity, taken up here in the name of the hot winds.
 2253	It came up altogether empty	Said when the expected rain or wind fails to come within the assigned period.
+2253	Abū Maʿshar	The astrologer from Balkh, who worked in Baghdad and died in 886.
 2253		\(N\) is the count of days from 1 Aylūl; the lunar phase is an additional condition. \(N\equiv 0\pmod{13}\)
 2254	between one rising and the next even if the mansion stars lay right on the boundaries	The print has the Arabic of these words, down to “Nor would the days,” in brackets. The manuscript of 1108 (f. 163v) has them in its text.
+2254	22 Nīsān in the year 1330 of Alexander	22 April 1019.
 2259	waʿkāt	Bouts of feverish, oppressive heat.
 2259	wagharāt	Spells of searing heat; the author connects their name with seething anger.
 2259	Orion	The old Arabic asterism here, not the zodiacal sign Gemini.
 2260	the flare-up	A late return of strong heat associated with the rising of Canopus.
 2260	its muʿtadhilāt	The dotted dhāl links the name to ʿadhala, “to blame,” not to muʿtadil, “temperate.”
+2260	Al-Kisāʾī	A grammarian of Kufa, who died about 805.
 2260	the scorpions of winter	Named spells of winter cold.
 2260	the Three Embers	Three traditional stages of warming near the end of winter.
+2260	on which ʿĀd was destroyed	A people of old times. The Quran tells of the wind that blew against them for seven nights and eight days (69:6–7).
 2261	ʿajuz	The reference is to the “Old Woman’s Days”; the philologists connect the name with the tail end of winter.
 2261	the embers	Three named intervals in the traditional reckoning of the end of winter.
 2261	the Lion’s Forehead	An anatomical name for one of the mansions of the moon.
@@ -1007,6 +1074,8 @@ passage	words of the English	note
 2261	the Sheath	An anatomical name used here for the part of the Lion associated with al-Ṣarfa.
 2261	wasmī	The first seasonal rain, named for the mark it leaves on the ground.
 2261	the Bucket	Here a mansion name in the reckoning of anwāʾ, not the zodiac sign Aquarius.
+2261	as Quṭrub reports	A grammarian of Basra, who died in 821.
+2261	Al-Naḍr ibn Shumayl	A philologist of Basra and Marw, who died about 819.
 2261	the two Spouts	The two outlets of the Bucket, reckoned as separate mansions.
 2261	the two Simāks	Arcturus and Spica. Arcturus is the Spear-Bearing Simāk named below.
 2261	ṣafariyya	A named interval in the Bedouin seasonal reckoning.
@@ -1070,6 +1139,7 @@ passage	words of the English	note
 2485	this ratio is not close	The double negative is kept; the manuscript of 1108 (f. 182v) has it too. The sense calls for وليست هذه النسبة بعيدة: 3,927/1,250 lies between Archimedes’ bounds. All copies have it so.
 2485		Mean orbital circumference \(C_i\) on the equal-speed assumption; \(N\) counts revolutions in the common period. \(C_i=C_{\rm Moon}\,\dfrac{N_{\rm Moon}}{N_i}\)
 2487		Distance scaling for touching spheres; \(q_j\) is the model’s nearest-to-farthest ratio for body \(j\). \(d_{i+1,\min}=d_{i,\max},\qquad d_{i+1,\max}=d_{i+1,\min}/q_{i+1}\)
+2490	ʿAbd al-ʿAzīz al-Qabīṣī	An astrologer of the tenth century, in the service of Sayf al-Dawla of Aleppo. In Latin he was called Alcabitius.
 2495	187 to 1,245	The stated distances 15;35 and 104;25 give 187 to 1,253. The slip is al-Bīrūnī’s own: his next result, 1,095;52, comes from 1,245. The manuscript of 1108 (f. 183r) has 124, without the last digit.
 2495	dropped both fractional parts	That is, he took 16 and 104.
 2495	the farthest distance of Venus is 1,134 ⟨28⟩	The ratio 187 to 1,245 and the stated nearest distance give about 1,134;22. But 1,134;28 is al-Bīrūnī’s own number: the results 1,232;46 and 1,216;5 below come from it. The manuscript of 1108 (f. 183r) has it too.
@@ -1082,6 +1152,8 @@ passage	words of the English	note
 2500		Half the diameter from the visual angle and mean distance. \(DH=ED\tan\!\bigl(\tfrac12\angle HEZ\bigr)\)
 2503		Sphere volumes \(V_i\) are proportional to the cubes of their diameters \(d_i\). \(V_1/V_2=(d_1/d_2)^3\)
 2505		Scale the mean diameter \(\bar\theta\) by the whole sine \(R\) over the distance \(d(t)\) on its scale. \(\theta(t)=\bar\theta R/d(t)\)
+2506	In the Ghurrat al-Zījāt	al-Bīrūnī’s own Arabic version of the *Karaṇatilaka* of Vijayanandin.
+2507	The zīj called *The Extract*	By Vaṭeśvara (passage 2056).
 2507	3,270 for Brahman	This is the number of Brahmagupta.
 2507	200 in the Ghurrat al-Zījāt	The manuscript of 1108 (f. 184r) has 220. Which of the two is right is not settled.
 2509	rising and setting	Ghiyār is the going down of the sun, from غارت الشمس. The manuscript of 1108 (f. 184r) has the same word.
@@ -1100,6 +1172,7 @@ passage	words of the English	note
 2572		Greatest elongation \(\eta_{\max}\) for epicycle radius \(r\) and distance \(d\) to its center. \(\eta_{\max}=\arcsin(r/d)\)
 2575	visibility distance	The sun–planet separation at the threshold of visibility, as distinct from the sun’s depression below the horizon.
 2575	a sinking out of sight	A name associated with going down or setting, which the author distinguishes from merely disappearing in the sun’s rays.
+2575	the inhabitants of Hellas	The copies have Lādhā. We read the Greek name, as Rosenfeld and Akhmedov do.
 2577		Solar depression \(LO\) from ecliptic distance \(TO\), with \(\varphi_{\mathrm{sight}}\) the latitude of the clime of sight. \(\sin LO=\sin TO\,\cos\varphi_{\mathrm{sight}}\)
 2577	visibility depression	The arc of the sun’s depression below the horizon required for first or last visibility.
 2579	occultation	One body covering part or all of another body as seen by the observer.
@@ -1116,6 +1189,7 @@ passage	words of the English	note
 2590		Trisect the two successive ecliptic arcs, with \(\lambda_j\) the longitude of the beginning of house \(j\). \(\lambda_{1+k}=\lambda_1+\frac{k}{3}(\lambda_4-\lambda_1),\quad \lambda_{4+k}=\lambda_4+\frac{k}{3}(\lambda_7-\lambda_4),\quad k=1,2;\qquad \lambda_{j+6}\equiv\lambda_j+180^\circ\pmod{360^\circ}\)
 2595		Ascensions for houses 2–6, with \(\alpha\) the ascendant’s right ascension, \(a\) its local ascension, and \(q\) one-sixth of its night arc. \(q=30^\circ-\frac{\alpha-a}{3},\qquad(\alpha_2,\alpha_3,\alpha_4,\alpha_5,\alpha_6)=(\alpha+q,\alpha+2q,\alpha+3q,\alpha+2q+60^\circ,\alpha+q+120^\circ)\)
 2595	upright … leaning … slipped	Names for the cardines according to the sign occupied by the degree of house 10.
+2597	Draw circles through the divisions from its two poles	In Europe this division is known under the name of Campanus of Novara, who lived in the thirteenth century.
 2598	angle [TDS]	The copies have a single letter, perhaps [N]; the figure has no such point.
 2598		Latitude \(\varphi_j\) of a place whose horizon is the house circle, tilted by \(\theta_j\) from the local horizon. \(\sin\varphi_j=\sin\varphi\cos\theta_j,\qquad \theta_2=\theta_{12}=30^\circ,\quad\theta_3=\theta_{11}=60^\circ\)
 2600	a quadrant’s distance	The 90-degree arc subtended by a side of the inscribed square.
@@ -1147,6 +1221,7 @@ passage	words of the English	note
 2625		Thresholds in the convention described: \(d\) is the separation, \(\theta\) the exact aspect interval, and \(b_1,b_2\) the full angular “bodies.” \(d_{\rm start}=\theta-m,\quad d_{\rm end}=\theta+m,\qquad m=\tfrac12(b_1+b_2)\)
 2631		The shortest arc to the meridian from the hour arc; [TM] is a quadrant. \(\dfrac{\sin\widehat{TK}}{\sin\widehat{KO}}=\dfrac{\sin\widehat{TM}}{\sin\widehat{AM}},\qquad \sin\widehat{KO}=\cos\delta\,\sin\widehat{AM}\)
 2631		Distances from the meridian and horizon in seasonal hours; [AL] is the half-arc used here. \(t_{\rm mer}=6\,\dfrac{\widehat{AM}}{\widehat{AL}},\qquad t_{\rm hor}=6-t_{\rm mer}=6\,\dfrac{\widehat{ML}}{\widehat{AL}}\)
+2634	the places where the planets’ rays fall	Ptolemy’s word is *aktinobolia*, “casting of rays.”
 2638		Casting the rays at the cardines; \(\lambda\) is the cardine’s longitude, \(q_\varphi\) gives ascensions at the place, and \(\theta\) is the signed aspect interval, positive for a left-hand ray. \(\lambda_{\rm ray}=\begin{cases}\alpha^{-1}(\alpha(\lambda)+\theta)&\text{meridian},\\ q_\varphi^{-1}(q_\varphi(\lambda)+\theta)&\text{ascendant},\\ q_\varphi^{-1}(q_\varphi(\lambda-180^\circ)+\theta)+180^\circ&\text{setting point}.\end{cases}\)
 2639	the two circles of times	The meridian and horizon, which give the two limiting sets of ascensions.
 2643		The procedure assumes the same interpolation fraction for the equation of the day and for the ray’s position. \(\dfrac{\widehat{AT}}{\widehat{AC}}=\dfrac{\widehat{HT}}{\widehat{DT}}=\dfrac{\widehat{OX}}{\widehat{YO}}\)
@@ -1160,6 +1235,7 @@ passage	words of the English	note
 2659	diametrical opposition	The two points are at opposite ends of a diameter.
 2662		The latitude of the sextile and the two equivalent rules for its longitude offset. \sin(ZE)=\frac{\sin(KA)}2,\quad \cos(AE)=\frac{\cos(KA)}{2\cos(ZE)},\quad \sin(AE)=\frac{\sin60^\circ}{\cos(ZE)}
 2665	Here is the table.	After these words the print has in brackets بحسب ما رآه صاحب الكتاب, “according to the view of the author of the book.” the manuscript of 1108 (f. 194v) does not have them. The heading of its table is in his own voice: “Table for the casting of the rays, according to what I hold.”
+2668	a direction	In Ptolemy’s Greek *aphesis*, in Latin *directio*.
 2668	the preceding point ... the following point	The preceding point is ahead in the first motion; the following point is carried to its circle.
 2668	the following point reaches	The copies have “the first point,” but that is the preceding one itself.
 2670	the 10th-house cusp; the 4th-house cusp	The cardines at midheaven and at the bottom of the sky.
@@ -1176,6 +1252,7 @@ passage	words of the English	note
 2684	from the 10th-house cusp ... if it is below	Below the earth the distance should be taken from the 4th-house cusp, as in the preceding methods. The manuscript of 1108 (f. 195v) does not say so either.
 2699	its degree of fall	The degree opposite the planet’s exaltation.
 2700		The assigned years decrease linearly with the shorter distance from exaltation. Y(\lambda)=Y_{\mathrm{exalt}}\left(1-\frac{\min(d,360^\circ-d)}{360^\circ}\right),\qquad d=(\lambda-\lambda_{\mathrm{exalt}})\bmod 360^\circ
+2701	Abū Bakr Muḥammad ibn ʿUmar ibn al-Farrukhān	An astrologer of the ninth century, the son of the ʿUmar who is named in passage 2788.
 2701	If you let the number climb again from the center of the cadent house	The Arabic words from “If” to “the largest number” stand in brackets in the print. The manuscript of 1108 (f. 197v) does not have them, and its sentence is broken here.
 2702		Linear interpolation between the two positions and their assigned numbers of years. Y(\lambda)=Y_1+\frac{\lambda-\lambda_1}{\lambda_2-\lambda_1}(Y_2-Y_1)
 2705		Repeat with the true longitude \(\lambda(t_n)\) and signed daily motion \(v(t_n)\) on the intended passage through \(\lambda_*\). t_{n+1}=t_n+\frac{\lambda_*-\lambda(t_n)}{v(t_n)}
@@ -1198,20 +1275,25 @@ passage	words of the English	note
 2754		The distance-sector boundary reckoned from the deferent’s center; \(d\) is the distance from the center of the world to the equant point in units of the deferent’s radius. \(\theta_2-90^\circ=\arcsin(d/4)\)
 2772	things that come to be and pass away	The Aristotelian category of things subject to generation and decay.
 2781	in the string	The designation for radial rising and sinking on the epicycle, explained by the imagined tether to the sun.
+2783	“passage” has several senses	He wrote a book of its own about them. In English it is called *On Transits* (M. Saffouri and A. Ifram, with a commentary by E. S. Kennedy, Beirut 1959).
 2786	orb	Here jirm is a measure of astrological reach, not the physical body of a planet. It is the word translated as “body” in passage 2625 and passage 2626.
 2787	“strings of the apogee”	Abū Maʿshar’s names for the two values, one for the circle of the apogee and one for the epicycle, echoing the astrological “string.”
 2787		\(k\) is the stated ratio, \(Q\) the equation in use, and \(Q_{\max}\) its full value. \(\Delta=k(Q_{\max}-Q)\)
+2788	ʿUmar ibn al-Farrukhān, Māshāʾallāh	Astrologers in Baghdad in the second half of the eighth century.
 2788		\(Q_i\) is each equation’s magnitude, \(Q_{i,\max}\) its full value, and \(s_i\) is \(+1\) for rising and \(-1\) for sinking. \(\Delta=\frac{|s_1Q_1-s_2Q_2|}{D},\qquad D=\frac{\max(\sin Q_{1,\max},\sin Q_{2,\max})}{\min(\sin Q_{1,\max},\sin Q_{2,\max})}\)
 2789		Here \(r\) is the planet’s distance from the earth. The magnitude \(|R|\) gives rising for \(R>0\) and sinking for \(R<0\). \(R=r/r_{\mathrm{mean}}-1\)
 2791	depth	The radial dimension in which a planet moves nearer to or farther from the center.
 2795		Radial separation; each \(r_i\) is the planet’s distance in units of its mean distance. \(u=\bigl|(r_1-1)-(r_2-1)\bigr|=\lvert r_1-r_2\rvert\)
+2795	the radius is 57 parts and 3/11 of a part	So long is the arc that has the length of the radius. Today it is called a radian; 3/11 comes from 22/7 as the ratio of the circle to its diameter.
 2795		Converts the radial separation \(u\) into equatorial times \(T\), using the stated radius. \(T=\dfrac{630}{11}u\)
 2797	the configurations the planets make	The relative arrangements of the planets, including conjunction and opposition.
+2799	that sign’s triplicity	The three signs that lie 120 degrees apart, such as Aries, Leo, and Sagittarius.
 2799	to where we first supposed the conjunction to be	It is back in the first triplicity then, but 120 degrees farther on.
 2801	the unequal motion	Motion as corrected to give the observed positions, as opposed to uniform mean motion.
 2804	about 8 degrees	The stated interval is 14 mean conjunction intervals, giving a backward shift of about 16 degrees. A forward shift of about 8 degrees belongs to 15 intervals, or about 30 years and 1 1/2 months. All copies have it so.
 2808	a revelation sent down to a prophet sent by God	The manuscript of 1108 (f. 204v) has على بنى اسرايل, “a revelation sent down to the Children of Israel.” Without dots the two readings look much alike. The next sentence turns to the ancient revealed books.
 2809	matched what we see or came close to it	The two words are not clear. The manuscript of 1108 (f. 204v) has the same letters.
+2812	Kayūmarth, Hūshang, Jam, Bīwarāsp, and Afrīdūn	Kings of the oldest times in the Persian epic.
 2815	rules for calculating it	Instructions for using the base value in a calculation.
 2815		\(A\) is complete years of Alexander; \(d_i\) is the lord’s term, \(S_i\) the sum of preceding terms from the sun, and \(e\) elapsed years in the current term. \(r=(A-15)\bmod 75,\quad S_i\le r<S_i+d_i,\quad e=r-S_i\)
 2817	He uses this reckoning	The manuscript of 1108 (f. 204v) has the verb without dots. It can also be read نستعمله: “we use this reckoning only because his schemes are based on it.”

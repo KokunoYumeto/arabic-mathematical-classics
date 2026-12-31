@@ -2,7 +2,7 @@
 
 > **How the English was checked.** OpenAI GPT-6.2 Sol (reasoning effort max) translated the whole book from the Arabic in December 2026. Seventeen readers, Claude Opus 5.6 (effort medium), read the English beside the Arabic; 138 mistakes had been hidden in their copies to measure the reading, and they found 133. Forty-five more (effort high) compared the Arabic text and the 85,261 cells of the tables with a manuscript of 1108, and forty-two (effort medium) compared the text line by line with the copies of 1082 and 1167. Claude Opus 5.6 (effort max) decided every finding, calculated the examples and the tables again, drew the figures, and revised the English. Ten readers went through the finished English once more. No person has checked all of it yet. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
 
-[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,288 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 752 pages
+[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,293 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 757 pages
 
 About 1030 al-Bīrūnī gave the sultan of Ghazna a book that holds all of astronomy as it was known from Greece, India, Iran, and the lands of Islam: eleven treatises, 516 tables, 287 drawings. He takes nothing on trust. He reports what others measured and what he measured himself, gives the reason for every calculation, and says where he does not know. This is, as far as we could find, the first complete English translation.
 
@@ -18,12 +18,13 @@ Some places to begin with (the numbers are those of the passages; they stand at 
 | 1273–1276 | The size of the earth from the height of one mountain |
 | 1501–1508 | How long is a year? 23 observations of the autumn equinox, from Hipparchus to his own |
 | 1518–1541 | The sun's apogee moves |
+| 1654–1701 | Eclipses of the moon from Babylon in 721 BC to his own at Balkh in 1030. We calculated all fifteen in the book again: thirteen of his times are within 26 minutes of ours ([eclipses-of-the-moon.tsv](eclipses-of-the-moon.tsv)) |
 | 2100–2220 | A catalog of 1,029 stars, with the magnitudes of Ptolemy and of al-Ṣūfī |
 | 2453–2457 | Why the planets turn back |
 
 ## Who worked on this book before
 
-The whole book exists in Russian: *Kanon Masʿuda*, by P. G. Bulgakov, B. A. Rosenfeld, A. Akhmedov, and others (Tashkent 1973 and 1976), and, by the account of Jan Hogendijk ([2024](https://biruni-meros.uz/index.php/meros/article/download/5/8)), in Uzbek. Parts of it: treatise 3 in German, by Carl Schoy (1927), with three chapters more in *Isis* 5 ([1923](https://doi.org/10.1086/358120)); treatise 8 in English, by Norzakiah Saparmin (*Al-Bīrūnī's Treatise on Eclipses*, Kuala Lumpur 2014); chapter 6 of treatise 10 in French, by Guillaume Loizelet ([2021](https://theses.hal.science/tel-03620292v1)). E. S. Kennedy gave the contents of all chapters in English ([1971](https://doi.org/10.1163/2589997x-0240104010)). [Source Library](https://sourcelibrary.org/book/al-biruni-canon-masudicus-1108) has the manuscript of 1108 with an AI translation of 22 of its pages. We read Schoy's article of 1923 beside our English, and the three corrections of the Russian translators that Hogendijk describes. The other works we could not see. If you have one of them at hand and find a place where it understands the text better, please tell us. The book has a page with more titles.
+The whole book exists in Russian: *Kanon Masʿuda*, by P. G. Bulgakov, B. A. Rosenfeld, A. Akhmedov, and others (Tashkent 1973 and 1976), and, by the account of Jan Hogendijk ([2024](https://biruni-meros.uz/index.php/meros/article/download/5/8)), in Uzbek. Parts of it: treatise 3 in German, by Carl Schoy (1927), with three chapters more in *Isis* 5 ([1923](https://doi.org/10.1086/358120)); treatise 8 in English, by Norzakiah Saparmin (*Al-Bīrūnī's Treatise on Eclipses*, Kuala Lumpur 2014); chapter 6 of treatise 10 in French, by Guillaume Loizelet ([2021](https://theses.hal.science/tel-03620292v1)). E. S. Kennedy gave the contents of all chapters in English ([1971](https://doi.org/10.1163/2589997x-0240104010)). [Source Library](https://sourcelibrary.org/book/al-biruni-canon-masudicus-1108) has the manuscript of 1108 with an AI translation of 22 of its pages. We read the Russian of treatises 6 to 11 (Rosenfeld and Akhmedov, 1976) beside our English from beginning to end, and Schoy's article of 1923. The first volume of the Russian translation and the other works we could not see. If you have one of them at hand and find a place where it understands the text better, please tell us. The book has a page with more titles.
 
 ## What is here
 
@@ -33,13 +34,14 @@ The whole book exists in Russian: *Kanon Masʿuda*, by P. G. Bulgakov, B. A. Ros
 | [tables.json](tables.json) | the 516 tables, cell by cell, in the Arabic letters and in English, with remarks |
 | [table-readings.tsv](table-readings.tsv) | the 4,745 cells in which the print or the manuscript of 1108 differs from our tables |
 | [drawings.json](drawings.json) | the 287 drawings: lines and points as they were calculated, and what the print has otherwise |
-| [notes.tsv](notes.tsv) | 1,231 notes, with the words to which they belong; the formulas are in LaTeX |
-| [readings.tsv](readings.tsv) | 2,693 places where the copies differ or are wrong |
+| [notes.tsv](notes.tsv) | 1,313 notes, with the words to which they belong; the formulas are in LaTeX |
+| [readings.tsv](readings.tsv) | 2,694 places where the copies differ or are wrong |
+| [eclipses-of-the-moon.tsv](eclipses-of-the-moon.tsv) | every dated eclipse of the moon: the day in our calendar, his time, and the calculated one |
 | [glossary.tsv](glossary.tsv) | 185 rows of words: one English for every word of astronomy |
 | [his-own-words.tsv](his-own-words.tsv) | 143 sentences in which al-Bīrūnī explains a word himself |
 | [reader/](reader/) | the LaTeX source of the book; compile `main.tex` with pdfLaTeX, three times |
 | [text/](text/), [method/](method/) | the print as it was typed, page by page, before anything was corrected, and how that was done |
-| [translation-20261230/](translation-20261230/) | how the English was made: instructions, first translation, briefs for the readers, their findings, all changes |
+| [translation-20261230/](translation-20261230/) | how the English was made: instructions, first translation, briefs for the readers, their findings, the reading beside the Russian translation, all changes |
 | [manuscripts/](manuscripts/) | what the readers found in the copies of 1082 and 1167, place by place |
 
 To translate the book into another language, start from `passages.tsv`, `tables.json`, and `notes.tsv`. Build a list of words first; `his-own-words.tsv` tells what he means by them. Translate from the Arabic, with the English beside it. In the LaTeX source the texts stand in `body.tex`, `notes.tex`, `words.tex`, `front.tex`, and `back.tex`.

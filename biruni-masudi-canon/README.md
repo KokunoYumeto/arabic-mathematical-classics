@@ -4,6 +4,8 @@
 
 [PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,292 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 757 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Biruni_The_Canon_of_Masud_Arabic_and_English.epub) (EPUB, 8.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Biruni_The_Canon_of_Masud_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 About 1030 al-Bīrūnī gave the sultan of Ghazna a book that holds all of astronomy as it was known from Greece, India, Iran, and the lands of Islam: eleven treatises, 516 tables, 287 drawings. He takes nothing on trust. He reports what others measured and what he measured himself, gives the reason for every calculation, and says where he does not know. This is, as far as we could find, the first complete English translation.
 
 Some places to begin with (the numbers are those of the passages; they stand at the left of the text):

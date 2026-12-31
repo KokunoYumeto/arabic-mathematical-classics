@@ -4,6 +4,8 @@
 
 [PDF, Arabic and English](../kashi-circumference-ar-en.pdf), 133 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Kashi_The_Treatise_on_the_Circumference_Arabic_and_English.epub) (EPUB, 0.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Kashi_The_Treatise_on_the_Circumference_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 How exactly can one know the circumference of a circle? Al-Kāshī sets himself a measure: in a circle 600,000 times as wide as the Earth the error shall be less than the breadth of a horsehair. He begins with the hexagon, doubles its sides 27 times, and comes to a polygon with 805,306,368 sides. For this he draws 28 square roots, one from the other, each to twenty places in the reckoning by sixties, and he writes all of them down so that others can check them. The result is right in every digit: 6.2831853071795865 for the radius one. For 172 years nobody is known to have come further. On the way he explains fractions in tenths, hundredths, and thousandths, which he calls his own invention, puts the digits into verses, and shows where two great predecessors went wrong.
 
 Here the treatise is complete, with all 28 root tables, cell by cell as he wrote them. 195 notes explain it and give every step in today's notation.

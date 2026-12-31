@@ -158,6 +158,34 @@ def cell(a, r, c, v, x):      # a number that only the copy of 1167 (Berlin) has
 cell('P1042', 2, 8, 'ج', 'So the copy of 1167. The print and the manuscript of 1108 have 8 minutes. The calculation from his other tables gives 17;3,27,24.')
 cell('P0973', 3, 5, 'نج', 'So the copy of 1167, with the dot. The print and the manuscript of 1108 have 13. The calculation from his other tables gives 144;23,45,56.')
 cell('P0977', 3, 13, 'نج', 'So the copy of 1167, with the dot. The print and the manuscript of 1108 have other thirds. The calculation from his other tables gives 324;23,45,56.')
+# latitudes of stars: 125 that are not Ptolemy's were looked up in the copy of 1167 by three readers who did not know our numbers (31 December 2026, witness/stars/)
+def lat(n, d, m, x, src='copy of 1167'):
+    for a in OUT:
+        if 'P2105' <= a <= 'P2220':
+            for i, r in enumerate(OUT[a]['rows']):
+                if see.tab.num(r[0]) == n or r[0] == ind(n):
+                    for c, v in ((8, d), (9, m)):
+                        if r[c - 1] == v: continue
+                        put(a, i + 1, c, v, src); e = list(VAR[-1])
+                        if v == e[4]: e[6] = 'print'; VAR[-1] = tuple(e); OUT[a]['marks']['%d,%d' % (i + 1, c)] = 'p'
+                    OUT[a]['remarks'] = [y for y in OUT[a]['remarks'] if not (int(y[0]) == i + 1 and int(y[2]) in (8, 9))] + [[str(i + 1), str(i + 1), '8', x]]; return a, i + 1
+    raise KeyError(n)
+lat(50, 'عح', 'يه', 'So Ptolemy, 78;15. The copy of 1167 has 73, the same letters with one dot too many; the manuscript of 1108 has 83, the print 43.', 'Almagest')
+lat(399, 'ج', '٠', 'So the copy of 1167 and the print, and al-Battānī. The manuscript of 1108 has 4;0.')
+lat(408, 'د', 'يه', 'So the copy of 1167 and the print. The manuscript of 1108 has 7;15.')
+lat(409, 'د', 'مه', 'So the copy of 1167 and the print. The manuscript of 1108 has 2;45.')
+lat(459, '٠', 'م', 'So the copy of 1167 and the print. In the manuscript of 1108 the letter can also be read as 47.')
+lat(582, 'د', 'ل', 'So the copy of 1167, as in Ptolemy. The others have 3;30.')
+lat(623, 'د', 'ى', 'So the copy of 1167 and the print. The manuscript of 1108 has 7;10, Ptolemy 2;10.')
+lat(732, 'ط', 'م', 'So the copy of 1167, as in Ptolemy. The others have 9;0.')
+lat(866, 'نز', 'يه', 'So the copy of 1167. The others have 17 degrees; Ptolemy has 57;50.')
+lat(935, 'يا', 'مه', 'So the copy of 1167, as in Ptolemy. The others have 19;45.')
+lat(971, 'ما', 'ى', 'So the copy of 1167, as in Ptolemy. The others have 41;2.')
+lat(1015, 'كب', 'ل', 'So the copy of 1167, as in Ptolemy. The others have 24;30.')
+lat(138, 'ع', 'يه', 'The copies have 70;18; Ptolemy has 70;15, one letter of like shape.', 'Almagest')
+lat(713, 'يب', 'ك', 'The copies have 12;2 (that of 1167 perhaps 12;7); Ptolemy has 12;20.', 'Almagest')
+lat(835, 'نه', 'ى', 'The copies have 55;2; Ptolemy has 55;10, one letter of like shape.', 'Almagest')
+lat(856, 'مز', 'يه', 'The print and the manuscript of 1108 have 47;16, the copy of 1167 perhaps 46;16; Ptolemy has 47;15.', 'Almagest')
 if __name__ == '__main__':
     json.dump(OUT, open(H / 'final_tables.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); (H / 'variants.tsv').write_text('table\trow\tcolumn\tfinal\tprint\tmanuscript\tfrom\n' + '\n'.join('\t'.join(v) for v in VAR) + '\n', encoding='utf-8', newline='\n')
     print('out of sequence:', len(SEQ), '| heads not entered:', HEADS)

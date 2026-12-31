@@ -104998,7 +104998,7 @@
 "ط",
 "يه",
 "ك",
-"فج",
+"عح",
 "يه",
 "\"",
 "د",
@@ -105112,7 +105112,7 @@
 "9",
 "15",
 "20",
-"83",
+"78",
 "15",
 "\"",
 "4",
@@ -105139,6 +105139,12 @@
 2,
 8,
 "The copies have 73;30; Ptolemy has 78;30, the same letters with other dots."
+],
+[
+7,
+7,
+8,
+"So Ptolemy, 78;15. The copy of 1167 has 73, the same letters with one dot too many; the manuscript of 1108 has 83, the print 43."
 ]
 ],
 "red": []
@@ -107992,7 +107998,7 @@
 "كح",
 "ك",
 "ع",
-"يح",
+"يه",
 "\"",
 "و",
 "و"
@@ -108162,13 +108168,20 @@
 "28",
 "20",
 "70",
-"18",
+"15",
 "\"",
 "6",
 "6"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+12,
+12,
+8,
+"The copies have 70;18; Ptolemy has 70;15, one letter of like shape."
+]
+],
 "red": []
 },
 "2121": {
@@ -117223,7 +117236,7 @@
 "ا",
 "كه",
 "٠",
-"د",
+"ج",
 "٠",
 "\"",
 "ه",
@@ -117407,14 +117420,21 @@
 "1",
 "25",
 "0",
-"4",
+"3",
 "0",
 "\"",
 "5",
 "4"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+13,
+13,
+8,
+"So the copy of 1167 and the print, and al-Battānī. The manuscript of 1108 has 4;0."
+]
+],
 "red": []
 },
 "2151": {
@@ -117545,7 +117565,7 @@
 "ا",
 "يه",
 "يه",
-"ز",
+"د",
 "يه",
 "\"",
 "ه",
@@ -117559,7 +117579,7 @@
 "ا",
 "يو",
 "ه",
-"ب",
+"د",
 "مه",
 "\"",
 "ه",
@@ -117729,7 +117749,7 @@
 "1",
 "15",
 "15",
-"7",
+"4",
 "15",
 "\"",
 "5",
@@ -117743,7 +117763,7 @@
 "1",
 "16",
 "5",
-"2",
+"4",
 "45",
 "\"",
 "5",
@@ -117798,6 +117818,18 @@
 13,
 5,
 "These two stars are not in the Almagest. In the manuscript they are squeezed into one row with one number. Their ranks ask for longitudes between 15;10 and 15;15 of Taurus."
+],
+[
+9,
+9,
+8,
+"So the copy of 1167 and the print. The manuscript of 1108 has 7;15."
+],
+[
+10,
+10,
+8,
+"So the copy of 1167 and the print. The manuscript of 1108 has 2;45."
 ]
 ],
 "red": []
@@ -119378,7 +119410,7 @@
 "د",
 "م",
 "٠",
-"مز",
+"م",
 "\"",
 "د ص",
 "د"
@@ -119436,7 +119468,7 @@
 "4",
 "40",
 "0",
-"47",
+"40",
 "\"",
 "4 <",
 "4"
@@ -119476,6 +119508,12 @@
 3,
 5,
 "The copies have 4 s 27;0; the rank of the star, and Ptolemy with 13 degrees added, give 3 s 27;0."
+],
+[
+2,
+2,
+8,
+"So the copy of 1167 and the print. In the manuscript of 1108 the letter can also be read as 47."
 ]
 ],
 "red": []
@@ -123442,7 +123480,7 @@
 "ط",
 "ه",
 "ك",
-"ج",
+"د",
 "ل",
 "\"",
 "د",
@@ -123612,7 +123650,7 @@
 "9",
 "5",
 "20",
-"3",
+"4",
 "30",
 "\"",
 "4",
@@ -123735,6 +123773,12 @@
 11,
 5,
 "The copies have 9 s 6;50; the rank of the star, and Ptolemy with 13 degrees added, give 9 s 7;50."
+],
+[
+5,
+5,
+8,
+"So the copy of 1167, as in Ptolemy. The others have 3;30."
 ]
 ],
 "red": []
@@ -124779,7 +124823,7 @@
 "ى",
 "ز",
 "ن",
-"ز",
+"د",
 "ى",
 "\"",
 "ج",
@@ -124893,7 +124937,7 @@
 "10",
 "7",
 "50",
-"7",
+"4",
 "10",
 "\"",
 "3",
@@ -124970,7 +125014,14 @@
 "5"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+3,
+3,
+8,
+"So the copy of 1167 and the print. The manuscript of 1108 has 7;10, Ptolemy 2;10."
+]
+],
 "red": []
 },
 "2175": {
@@ -127745,7 +127796,7 @@
 "٠",
 "م",
 "يب",
-"ب",
+"ك",
 "\"",
 "ج",
 "ج"
@@ -127859,7 +127910,7 @@
 "0",
 "40",
 "12",
-"2",
+"20",
 "\"",
 "3",
 "3"
@@ -127955,6 +128006,12 @@
 1,
 8,
 "The copies have 2;45 and 4;45; Ptolemy has 7;45, one letter of like shape."
+],
+[
+2,
+2,
+8,
+"The copies have 12;2 (that of 1167 perhaps 12;7); Ptolemy has 12;20."
 ]
 ],
 "red": []
@@ -128144,7 +128201,7 @@
 "يز",
 "ك",
 "ط",
-"٠",
+"م",
 "\"",
 "ج ص",
 "ج ص"
@@ -128342,7 +128399,7 @@
 "17",
 "20",
 "9",
-"0",
+"40",
 "\"",
 "3 <",
 "3 <"
@@ -128362,7 +128419,14 @@
 "3 >"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+13,
+13,
+8,
+"So the copy of 1167, as in Ptolemy. The others have 9;0."
+]
+],
 "red": []
 },
 "2186": {
@@ -131682,7 +131746,7 @@
 "و",
 "٠",
 "نه",
-"ب",
+"ى",
 "\"",
 "د",
 "ج"
@@ -131866,7 +131930,7 @@
 "6",
 "0",
 "55",
-"2",
+"10",
 "\"",
 "4",
 "3"
@@ -131954,6 +132018,12 @@
 13,
 8,
 "The copies have 18;45; Ptolemy has 58;45, the same letters with other dots."
+],
+[
+8,
+8,
+8,
+"The copies have 55;2; Ptolemy has 55;10, one letter of like shape."
 ]
 ],
 "red": []
@@ -132562,7 +132632,7 @@
 "يط",
 "ك",
 "مز",
-"يو",
+"يه",
 "\"",
 "د",
 "د ك"
@@ -132676,7 +132746,7 @@
 "19",
 "20",
 "47",
-"16",
+"15",
 "\"",
 "4",
 "4 >"
@@ -132716,6 +132786,12 @@
 2,
 5,
 "The copies have 3 s 20;20; the rank of the star, and Ptolemy with 13 degrees added, give 3 s 27;20."
+],
+[
+6,
+6,
+8,
+"The print and the manuscript of 1108 have 47;16, the copy of 1167 perhaps 46;16; Ptolemy has 47;15."
 ]
 ],
 "red": []
@@ -132834,8 +132910,8 @@
 "ج",
 "كط",
 "ل",
-"يز",
-"له",
+"نز",
+"يه",
 "\"",
 "د",
 "د"
@@ -133004,8 +133080,8 @@
 "3",
 "29",
 "30",
-"17",
-"35",
+"57",
+"15",
 "\"",
 "4",
 "4"
@@ -133085,6 +133161,12 @@
 8,
 2,
 "Both copies have the ranks of the stars 863 to 866 one row too high."
+],
+[
+8,
+8,
+8,
+"So the copy of 1167. The others have 17 degrees; Ptolemy has 57;50."
 ]
 ],
 "red": []
@@ -135221,7 +135303,7 @@
 "و",
 "٠",
 "٠",
-"يط",
+"يا",
 "مه",
 "\"",
 "د",
@@ -135321,7 +135403,7 @@
 "6",
 "0",
 "0",
-"19",
+"11",
 "45",
 "\"",
 "4",
@@ -135348,6 +135430,12 @@
 1,
 5,
 "The copies have 5 s 23;20; the rank of the star, and Ptolemy with 13 degrees added, give 5 s 28;20."
+],
+[
+6,
+6,
+8,
+"So the copy of 1167, as in Ptolemy. The others have 19;45."
 ]
 ],
 "red": []
@@ -136428,7 +136516,7 @@
 "كا",
 "ك",
 "ما",
-"ب",
+"ى",
 "\"",
 "ا",
 "ا"
@@ -136500,7 +136588,7 @@
 "21",
 "20",
 "41",
-"2",
+"10",
 "\"",
 "1",
 "1"
@@ -136534,7 +136622,14 @@
 "4 <"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+3,
+3,
+8,
+"So the copy of 1167, as in Ptolemy. The others have 41;2."
+]
+],
 "red": []
 },
 "2212": {
@@ -138113,7 +138208,7 @@
 "ى",
 "يح",
 "م",
-"كد",
+"كب",
 "ل",
 "\"",
 "د",
@@ -138227,7 +138322,7 @@
 "10",
 "18",
 "40",
-"24",
+"22",
 "30",
 "\"",
 "4",
@@ -138304,7 +138399,14 @@
 "5"
 ]
 ],
-"remarks": [],
+"remarks": [
+[
+3,
+3,
+8,
+"So the copy of 1167, as in Ptolemy. The others have 24;30."
+]
+],
 "red": []
 },
 "2218": {

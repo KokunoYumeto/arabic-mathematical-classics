@@ -667,6 +667,7 @@ passage	words of the English	note
 1582		\(M_{\mathrm{aps}}\) is the mean motion over a quarter bounded by the apogee and its square, \(Q\) is the greatest equation, and \(e\) is the distance between the centers in radius units. \(Q=M_{\mathrm{aps}}-90^\circ,\quad e=\sin Q\)
 1584	break the equation into parts	The name of a later procedure for arranging the calculation of the solar equation.
 1584		Conversion from true longitude \(\lambda\) to mean longitude \(M\); \(\omega\) is the apogee longitude, and \(e=ET\) with unit radius. The signed sine incorporates the rule for adding and subtracting. \(M=\lambda+\arcsin\!\bigl(e\sin(\lambda-\omega)\bigr)\pmod{360^\circ}\)
+1586	the autumn equinox we observed in Ghazna	18 September 1019, by the interval that he gives in passage 1587.
 1587	the beginning of the year 400 of Yazdgird	9 March 1031. All tables of motion in the book start from here.
 1587	the year the king returned to his throne at Ghazna	Masʿūd, for whom the book is named. After the death of their father Maḥmūd in April 1030 his brother Muḥammad had ruled for some months.
 1590		For either quantity \(F\), \(G,S,M,D\) are the collected-year, single-year, month, and day tables; \(f_j\) are the fractional day digits. \(F\equiv G(Y_c)+S(Y_s)+M(m)+D(d)+\sum_{j\ge1}60^{-j}D(f_j+1)\pmod{360^\circ}\)
@@ -730,7 +731,7 @@ passage	words of the English	note
 1711		The inclination \(i\) from the latitude \(\beta\) and the argument \(u\) measured along the inclined circle from the Head. \(\sin i=\sin\beta/\sin u\)
 1711		At the summer solstice and greatest north latitude, the difference in meridian altitudes gives the greatest lunar latitude; the moon is at the zenith in this case. \(\beta_{\max}=h_{\mathrm{Moon}}-h_{\mathrm{summer}}=\varphi-\varepsilon\quad(h_{\mathrm{Moon}}=90^\circ)\)
 1711	they tried to obtain a zenith distance of the same kind, but by using the shadow	So the copy of 1167, with all dots. The print and the manuscript of 1108 (f. 114v) have ميل, “the declination,” for مثل, “the like of.”
-1711	the 28th of Ābān-month	11 December 870.
+1711	in the year 239 of Yazdgird	11 December 870.
 1711	the moon’s degree	The point on the ecliptic at the moon’s longitude, whose altitude can be compared with the moon’s own.
 1715		Projects the inclined-circle argument onto the ecliptic to get the longitude from the node. \(\sin\widehat{AK}=\sin\widehat{TA}\,\sin\widehat{MD}/\sin\widehat{TM}\)
 1718		Mean synodic month from the two mean daily motions. \(T_{\mathrm{month}}=360^\circ/(\omega_{\mathrm{Moon}}-\omega_{\mathrm{Sun}})\)
@@ -839,6 +840,7 @@ passage	words of the English	note
 1862	quadrature	Here the configuration in which the luminaries are a quarter revolution apart.
 1864	dense bodies	Compact bodies that do not transmit the incident rays.
 1865	is shorter at the top of the epicycle	The copies have the two the other way round. passage 1817 has them as here.
+1866	marked out its place	So the print and the copy of 1167. In the manuscript of 1108 (f. 129r) the word has no dot and can also be read as “lowered its place,” under the sun. That is what gives the moon its shapes.
 1866	the Night of Absolution	The observance at the middle of Shaʿbān.
 1866	the Night of Decree	The night associated with the revelation of the Qur’an, commonly observed on the 27th of Ramaḍān.
 1866	the Night of Decree	One of the last nights of Ramaḍān.

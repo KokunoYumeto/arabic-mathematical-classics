@@ -2921,7 +2921,6 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 2110	1	8	عو	عه	عو	manuscript
 2110	2	8	عح	عج	عج	neither
 2110	6	4	اشمل ثلاثة مصطفة فى العنق عند الالتوء الاول	اشمل ثلاثة معطفة فى العنق عند الالتوء الاول	اشمل ثلاثة مصطفة فى العنق عند الالتوء الاول	manuscript
-2110	7	8	فج	مج	فج	manuscript
 2111	1	4	تالى لها من جهة المشرق	تالى من جهة الشرق	تالى لها من جهة المشرق	manuscript
 2111	3	4	اشملهما	اشملها	اشملهما	manuscript
 2111	3	11	د	ج	د	manuscript
@@ -3142,12 +3141,9 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 2150	11	5	ب	ا	ب	manuscript
 2150	11	12	د	ج	د	manuscript
 2150	12	12	ج	د	ج	manuscript
-2150	13	8	د	ج	د	manuscript
 2151	3	4	تاليها	تاليهما	تاليها	manuscript
 2151	5	4	أشملها	أشملهما	أشملها	manuscript
 2151	9	2	١٥٤	١٥٢	١٥٤	manuscript
-2151	9	8	ز	د	ز	manuscript
-2151	10	8	ب	د	ب	manuscript
 2151	11	12	ج	ج	د	print
 2152	4	2	٢٤٨	١٤٨	١٤٨	neither
 2152	5	9	ك	ك	ج	print
@@ -3177,7 +3173,6 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 2156	9	12	-	د	-	manuscript
 2157	1	11	د ص	ص	د ص	manuscript
 2157	2	7	م	٠	م	manuscript
-2157	2	9	مز	م	مز	manuscript
 2157	3	5	ج	د	د	neither
 2157	3	11	ه	ه	د	print
 2158	1	5	د	د	ج	print
@@ -3277,7 +3272,6 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 2173	11	12	د	ج	د	manuscript
 2174	2	2	٩١٢	٩٠٣	٩١٢	manuscript
 2174	2	8	د	ج	د	manuscript
-2174	3	8	ز	د	ز	manuscript
 2174	5	10	٠	"	٠	manuscript
 2174	7	11	ه	ه	د	print
 2174	7	12	ه	ه	ج	print
@@ -3489,7 +3483,6 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 2200	7	2	٤٠٠	٤١٠	٤١٠	neither
 2200	7	8	نز	يز	يز	neither
 2200	8	2	٤١٠	٤٢٣	٤٢٣	neither
-2200	8	9	له	يه	له	manuscript
 2200	10	4	متقدم الخفيين تحت النير	متقدم الخفيتين تحت النير	متقدم الخفيين تحت النير	manuscript
 2200	12	4	متقدم اثنين تحت هذا النير	أشمل ثلاثة قرب الدقل	متقدم اثنين تحت هذا النير	manuscript
 2201	1	4	تاليهما	أوسطها	تاليهما	manuscript
@@ -4744,3 +4737,20 @@ table	row	column	our table	print	manuscript of 1108	where our cell comes from
 1042	2	8	ج	ا	ح	copy of 1167
 973	3	5	نج	يج	يج	copy of 1167
 977	3	13	نج	لج	يج	copy of 1167
+2110	7	8	عح	مج	فج	Almagest
+2150	13	8	ج	ج	د	print
+2151	9	8	د	د	ز	print
+2151	10	8	د	د	ب	print
+2157	2	9	م	م	مز	print
+2170	5	8	د	ج	ج	copy of 1167
+2174	3	8	د	د	ز	print
+2185	13	9	م	٠	٠	copy of 1167
+2200	8	8	نز	يز	يز	copy of 1167
+2200	8	9	يه	يه	له	print
+2207	6	8	يا	يط	يط	copy of 1167
+2211	3	9	ى	ب	ب	copy of 1167
+2217	3	8	كب	كد	كد	copy of 1167
+2120	12	9	يه	يح	يح	Almagest
+2184	2	9	ك	ب	ب	Almagest
+2196	8	9	ى	ب	ب	Almagest
+2199	6	9	يه	يو	يو	Almagest

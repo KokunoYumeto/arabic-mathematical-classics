@@ -217,6 +217,8 @@ def berlin():      # what the copy of 1167 has in the tables with remarks: (tabl
             r = [x.strip() for x in l.rstrip('\r').split('\t')]
             if len(r) > 6: W[r[0], re.split('[-–]', r[1])[0], r[2]] = (r[5][:1], r[4], r[7] if len(r) > 7 else '')
     return W
+def other(s):      # the number that the copy of 1167 alone has
+    m = re.search(r'\(([\d;,]+)', s) or re.search(r'= (\d+ s [\d;]+)', s) or re.search(r'= (\d+)', s); return ' The copy of 1167 has %s.' % m[1].rstrip(';,').replace(' s ', '\u00a0s ') if m else ''
 def table_notes():
     """what is to be said about single numbers of the tables: the table, the line, the column, the note"""
     o = []; BL = berlin()
@@ -232,7 +234,7 @@ def table_notes():
                 if l != f: where = ('stars %s to %s' % (f, l) if star else 'at %s to %s' % (f, l) if num else '%s to %s' % (f, l))
                 if t['n'] == 599: where = 'column ' + str(TT[0]['heads_en'][0][c]); w = []      # the Christian fast: the columns have numbers
                 if t['n'] == 1040 and a == 9: where = 'at 9 to 30'; x = x.replace(' from here to row 13 of the next page', '')
-                v = BL.get(('P%04d' % t['n'], str(a), str(c + 1))); x += {'A': ' The copy of 1167 has it right.', 'B': ' The copy of 1167 has the same.'}.get(v[0] if v else '', '')
+                v = BL.get(('P%04d' % t['n'], str(a), str(c + 1))); x += {'A': ' The copy of 1167 has it right.', 'N': other(v[1]) if v else ''}.get(v[0] if v else '', '')
                 L.append((where + (', ' + low(w[0]) if w and c else ''), x, t['n']))
         if L:
             s = table_title(g); o.append(r'\Nh{\Go{b%d}{%s}\enspace\normalfont\color{Dim}\fontsize{9.2}{12.4}\selectfont %d}' % (g['n'], tex(s), g['n']))

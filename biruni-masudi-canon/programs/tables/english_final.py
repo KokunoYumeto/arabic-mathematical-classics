@@ -97,5 +97,10 @@ for _t in OUT.values():
         for _r in _t['rows_en']:
             for _j, _x in enumerate(_r):
                 for a_, b_ in SWAP: _r[_j] = _r[_j].replace(a_, b_)
+# 31 December 2026: azman, the parts of the equator, are time-degrees
+def _deg(ar, en): return {'Times': 'Time-degrees', 'Times of the hours': 'Time-degrees of the hours', 'Their share of the times': 'Their share of the time-degrees'}.get(en, en) if 'زمان' in str(ar) else en
+for _t in OUT.values():
+    _t['heads_en'] = [[_deg(a, e) for a, e in zip(ha, he)] + list(he[len(ha):]) for ha, he in zip(_t['heads'], _t['heads_en'])] + list(_t['heads_en'][len(_t['heads']):])
+    _t['inner'] = [[x[0], x[1], [_deg(a, e) for a, e in zip(x[1], x[2])] + list(x[2][len(x[1]):])] for x in _t['inner']]
 if __name__ == '__main__':
     json.dump(OUT, open(H / 'final_tables_en.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(OUT), 'tables,', sum(len(t['rows']) for t in OUT.values()), 'entries, cells without English', len(miss)); c = collections.Counter(m[0][:5] for m in miss); print(c.most_common(60)); print(miss[:80])

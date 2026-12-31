@@ -275,7 +275,7 @@ def write():
 \makeatother'''), encoding='utf-8', newline='\n')
     for f in ('style.tex', 'page.tex', 'devasource.sty'): shutil.copyfile(D.SMALL / 'src' / f, OUT / f)
     shutil.copyfile(D.SMALL / 'src/glyphsource_ar.sty', OUT / 'glyphsource.sty'); shutil.copyfile(D.SMALL / 'preamble.tex', OUT / 'preamble.tex'); shutil.copyfile(H / 'src/canon.tex', OUT / 'canon.tex')
-    (OUT / 'own.tex').write_text((D.SMALL / 'own.tex').read_text(encoding='utf-8') + small.AR_OWN + '\n\\input{canon}\n', encoding='utf-8', newline='\n')
+    (OUT / 'own.tex').write_text('\n'.join(l for l in (D.SMALL / 'own.tex').read_text(encoding='utf-8').split('\n') if not l.startswith(('% two small figures side by side', '\\newcommand{\\FigOne}', '\\newcommand{\\FigPair}'))) + small.AR_OWN + '\n\\input{canon}\n', encoding='utf-8', newline='\n')
     (OUT / 'canon-of-masud.tex').write_text((H / 'src/main.tex').read_text(encoding='utf-8').replace('@ORIGINAL@', '' if ENONLY else X.ORIGINAL).replace('@READINGS@', '' if ENONLY else X.READINGS.replace('@TABLES@', tex(X.P.TABLES_INTRO)).replace('@DRAWINGS@', tex(X.P.DRAWINGS_INTRO))), encoding='utf-8', newline='\n')
     files = [f for f in OUT.glob('*.tex') if f.name not in ('sa-glyphs.tex', 'chars.tex', 'figures.tex')]; txt = ''.join(f.read_text(encoding='utf-8') for f in files); have = set(re.findall('[^\x00-\x7f]', txt)); scr = re.compile('[' + ''.join(small.SCRIPT.values()) + ']')
     left = sorted(c for c in have if c not in rc.C and c not in rc.SPACES and not scr.match(c) and c not in '“”‘’—–áéíóúàèìòùäëïöüçâêîôûñÑÁÉÍÓÚÄÖÜßæœ§¶'); print('letters without a form:', ' '.join('%s U+%04X' % (c, ord(c)) for c in left))

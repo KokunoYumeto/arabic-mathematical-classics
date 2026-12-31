@@ -2,7 +2,7 @@ group	Arabic	in Latin letters	English	explanation
 The book and the way he argues	القانون المسعودى	al-Qānūn al-Masʿūdī	the Canon of Masʿūd	*Qānūn* is the Greek *kanōn*, the rule to which everything is brought back.
 The book and the way he argues	مقالة؛ باب؛ فصل	maqāla; bāb; faṣl	treatise; chapter; section	
 The book and the way he argues	الصناعة؛ اهل الصناعة	al-ṣināʿa; ahl al-ṣināʿa	the craft; the people of the craft	Astronomy, and those who know it.
-The book and the way he argues	المنجمون	al-munajjimūn	the astronomers	
+The book and the way he argues	المنجمون	al-munajjimūn	the astronomers	In treatises 10 and 11 the astrologers too: he has one word for both.
 The book and the way he argues	الرياضيون	al-riyāḍiyyūn	the mathematicians	Against those who study natural philosophy.
 The book and the way he argues	علة	ʿilla	reason	What he promises with every calculation.
 The book and the way he argues	برهان	burhān	proof	
@@ -34,7 +34,7 @@ The sky and its circles	الكرة المنتصبة، المستقيمة	al-kura
 The sky and its circles	الكرة المائلة	al-kura al-māʾila	the leaning (oblique) sphere	The sky as it turns over any other place.
 The sky and its circles	فلك البروج؛ منطقة البروج	falak al-burūj; minṭaqat al-burūj	the ecliptic; the belt of the signs	
 The sky and its circles	برج؛ درجة؛ دقيقة؛ ثانية	burj; daraja; daqīqa; thāniya	sign; degree; minute; second	
-The sky and its circles	ازمان	azmān	times	The 360 parts of the equator; 15 of them pass in an hour.
+The sky and its circles	ازمان	azmān	time-degrees	The 360 parts of the equator; 15 of them pass in an hour. He says simply “times.”
 The sky and its circles	اجزاء	ajzāʾ	parts; degrees	“Parts” where he sets them against the degrees of the ecliptic and the times of the equator.
 The sky and its circles	ميل؛ الميل الاعظم	mayl; al-mayl al-aʿẓam	declination; the greatest declination	The greatest declination is our obliquity of the ecliptic.
 The sky and its circles	الميل الاول؛ الميل الثانى	al-mayl al-awwal; al-mayl al-thānī	the first declination; the second declination	The first is measured on a circle of declination, the second on a circle of latitude.
@@ -43,7 +43,7 @@ The sky and its circles	طول؛ عرض	ṭūl; ʿarḍ	longitude; latitude
 The sky and its circles	دائرة الميل؛ دائرة العرض	dāʾirat al-mayl; dāʾirat al-ʿarḍ	circle of declination; circle of latitude	
 The sky and its circles	الدائرة المارة على الاقطاب الاربعة	al-dāʾira al-mārra ʿalā al-aqṭāb al-arbaʿa	the circle through the four poles	Through the poles of the equator and of the ecliptic.
 The sky and its circles	الاعتدال الربيعى، الخريفى	al-iʿtidāl al-rabīʿī, al-kharīfī	the spring equinox, the autumn equinox	
-The sky and its circles	المنقلب الصيفى، الشتوى	al-munqalab al-ṣayfī, al-shatwī	the summer solstice, the winter solstice	
+The sky and its circles	المنقلب الصيفى، الشتوى	al-munqalab al-ṣayfī, al-shatwī	the summer solstice, the winter solstice	*Munqalab* is the place where something turns.
 The sky and its circles	الافق؛ فلك نصف النهار	al-ufuq; falak niṣf al-nahār	the horizon; the meridian	
 The sky and its circles	خط نصف النهار؛ خط الاعتدال	khaṭṭ niṣf al-nahār; khaṭṭ al-iʿtidāl	the meridian line; the east–west line	The second joins the rising and the setting point of the equinoxes.
 The sky and its circles	سمت الرأس؛ سمت الرجل	samt al-raʾs; samt al-rijl	the zenith; the nadir	The points over the head and under the feet.
@@ -60,7 +60,7 @@ The sky and its circles	وسط السماء؛ وتد الارض	wasaṭ al-samā
 The sky and its circles	درجة الطلوع؛ درجة الغروب؛ درجة الممر	darajat al-ṭulūʿ; darajat al-ghurūb; darajat al-mamarr	the degree of rising; the degree of setting; the degree of passage	The degree of the ecliptic that rises, sets, or crosses the meridian together with a star.
 The sky and its circles	مدار	madār	parallel	The circle that a star or a point draws in the daily motion.
 The sky and its circles	توالى البروج	tawālī al-burūj	the order of the signs	From west to east.
-The sky and its circles	نظير	naẓīr	counterpart	The point opposite on the circle.
+The sky and its circles	نظير	naẓīr	counterpart	The point opposite on the circle. Our word *nadir* comes from it.
 The earth	البلد؛ عرض البلد	al-balad; ʿarḍ al-balad	the place; the latitude of the place	
 The earth	العمارة، المعمورة؛ الربع المسكون	al-ʿimāra, al-maʿmūra; al-rubʿ al-maskūn	the inhabited part of the earth; the inhabited quarter	
 The earth	اقليم	iqlīm	clime	One of the seven zones of the inhabited part.
@@ -71,11 +71,11 @@ The earth	ميل؛ فرسخ؛ ذراع	mīl; farsakh; dhirāʿ	mile; farsakh; cu
 Day, hour, and shadow	يوم؛ نهار؛ يوم بليلته	yawm; nahār; yawm bi-laylatihi	day; daytime; a day with its night	
 Day, hour, and shadow	الساعات المستوية	al-sāʿāt al-mustawiya	equal hours	A twenty-fourth of a day with its night.
 Day, hour, and shadow	الساعات الزمانية، المعوجة	al-sāʿāt al-zamāniyya, al-muʿwajja	seasonal hours, crooked hours	A twelfth of the daytime or of the night, whatever its length.
-Day, hour, and shadow	ازمان الساعات	azmān al-sāʿāt	the times of the hours	What one seasonal hour is worth in times.
+Day, hour, and shadow	ازمان الساعات	azmān al-sāʿāt	the time-degrees of the hours	What one seasonal hour is worth in time-degrees.
 Day, hour, and shadow	دقائق الايام	daqāʾiq al-ayyām	minutes of the day	Sixtieths of a day with its night, 24 of our minutes.
 Day, hour, and shadow	تعديل الايام بلياليها	taʿdīl al-ayyām bi-layālīhā	the equation of time	“The equation of the days with their nights.”
 Day, hour, and shadow	قوس النهار؛ قوس الليل	qaws al-nahār; qaws al-layl	the arc of the day; the arc of the night	
-Day, hour, and shadow	تعديل النهار	taʿdīl al-nahār	the equation of the day	By how much half the arc of the day is more or less than 90 times.
+Day, hour, and shadow	تعديل النهار	taʿdīl al-nahār	the equation of the day	By how much half the arc of the day is more or less than 90 time-degrees.
 Day, hour, and shadow	الدائر	al-dāʾir	the elapsed arc	The times that have passed since rising.
 Day, hour, and shadow	سهم النهار؛ ترتيب	sahm al-nahār; tartīb	the versed sine of the day; the ranked sine	
 Day, hour, and shadow	ظل؛ مقياس	ẓill; miqyās	shadow; gnomon	The shadow is also our tangent and cotangent.
@@ -119,12 +119,12 @@ Chords, sines, and calculating	زائد؛ ناقص	zāʾid; nāqiṣ	to be added
 Chords, sines, and calculating	جدول؛ سطر العدد؛ بازاء	jadwal; saṭr al-ʿadad; bi-izāʾ	table; the column of numbers; beside it	
 Chords, sines, and calculating	تعديل ما بين السطرين	taʿdīl mā bayna al-saṭrayn	interpolation	“Equation of what lies between two rows.”
 Sun, moon, and planets	النيران	al-nayyirān	the two luminaries	Sun and moon.
-Sun, moon, and planets	الكواكب السيارة؛ المتحيرة	al-kawākib al-sayyāra; al-mutaḥayyira	the moving stars; the wandering stars	All seven; the five without sun and moon.
+Sun, moon, and planets	الكواكب السيارة؛ المتحيرة	al-kawākib al-sayyāra; al-mutaḥayyira	the moving stars; the wandering stars	All seven; the five without sun and moon. *Mutaḥayyira* is stronger than wandering: bewildered, at a loss for the way.
 Sun, moon, and planets	العلوية؛ السفليان	al-ʿulwiyya; al-sufliyān	the upper planets; the two lower planets	Saturn, Jupiter, and Mars; Venus and Mercury.
 Sun, moon, and planets	الوسط	al-wasaṭ	the mean place; the mean	
 Sun, moon, and planets	المقوم؛ تقويم	al-muqawwam; taqwīm	the true place; working out the true place	Literally “set straight.”
-Sun, moon, and planets	تعديل؛ معدل	taʿdīl; muʿaddal	equation; corrected	What is added to the mean or taken from it.
-Sun, moon, and planets	الاوج؛ الحضيض	al-awj; al-ḥaḍīḍ	the apogee; the perigee	
+Sun, moon, and planets	تعديل؛ معدل	taʿdīl; muʿaddal	equation; corrected	What is added to the mean or taken from it. *Taʿdīl* is making even, and so is the Latin *aequatio*, from which our word comes.
+Sun, moon, and planets	الاوج؛ الحضيض	al-awj; al-ḥaḍīḍ	the apogee; the perigee	*Awj* is an Indian word, as he says himself; *ḥaḍīḍ* is Arabic, the foot of a mountain.
 Sun, moon, and planets	فلك الاوج، الفلك الخارج المركز	falak al-awj, al-falak al-khārij al-markaz	the circle of the apogee, the eccentric	
 Sun, moon, and planets	ما بين المركزين	mā bayna al-markazayn	the distance between the centers	The eccentricity.
 Sun, moon, and planets	فلك التدوير؛ الذروة؛ السفل	falak al-tadwīr; al-dhirwa; al-sufl	the epicycle; its top; its bottom	
@@ -134,8 +134,8 @@ Sun, moon, and planets	الفلك الممثل	al-falak al-mumaththal	the parecl
 Sun, moon, and planets	الفلك المائل	al-falak al-māʾil	the inclined circle	The circle of the moon or a planet that leans away from the ecliptic.
 Sun, moon, and planets	مركز معدل المسير، نقطة استواء المسير	markaz muʿaddil al-masīr, nuqṭat istiwāʾ al-masīr	the equant point	The point about which the motion is even.
 Sun, moon, and planets	المديرة	al-mudīra	the director	The sphere that turns Mercury’s deferent.
-Sun, moon, and planets	الخاصة	al-khāṣṣa	the anomaly	The body’s own motion on its epicycle, counted from the top.
-Sun, moon, and planets	الحصة	al-ḥiṣṣa	the argument; the share	The distance from the apogee, or whatever one enters a table with.
+Sun, moon, and planets	الخاصة	al-khāṣṣa	the anomaly	The body’s own motion on its epicycle, counted from the top. The Arabic says only “its own.”
+Sun, moon, and planets	الحصة	al-ḥiṣṣa	the argument; the share	The distance from the apogee, or whatever one enters a table with. Literally a share.
 Sun, moon, and planets	البعد المضعف	al-buʿd al-muḍaʿʿaf	the doubled distance	Twice the mean distance of the moon from the sun.
 Sun, moon, and planets	مسير؛ بهت؛ سبق	masīr; buht; sabq	motion; daily motion; gain	*Buht* is the Indian *bhukti*.
 Sun, moon, and planets	استقامة؛ رجوع؛ مقام	istiqāma; rujūʿ; maqām	direct motion; retrograde motion, turning back; station	
@@ -143,15 +143,15 @@ Sun, moon, and planets	العقدتان؛ الجوزهر	al-ʿuqdatān; al-jawza
 Sun, moon, and planets	الرأس؛ الذنب	al-raʾs; al-dhanab	the Head; the Tail	The ascending and the descending node.
 Sun, moon, and planets	البعد الابعد؛ الاقرب؛ الاوسط	al-buʿd al-abʿad; al-aqrab; al-awsaṭ	the farthest distance; the nearest distance; the mean distance	
 Sun, moon, and planets	الميل؛ الانحراف؛ الالتواء	al-mayl; al-inḥirāf; al-iltiwāʾ	inclination; slant; twist	In the latitudes of the planets.
-Sun, moon, and planets	النطاقات؛ الصعود؛ الهبوط	al-niṭāqāt; al-ṣuʿūd; al-hubūṭ	the sectors; rising; sinking	The four parts of the circle of the apogee and of the epicycle.
-Sun, moon, and planets	احتراق؛ تحت الشعاع	iḥtirāq; taḥta al-shuʿāʿ	combustion; under the rays	
+Sun, moon, and planets	النطاقات؛ الصعود؛ الهبوط	al-niṭāqāt; al-ṣuʿūd; al-hubūṭ	the sectors; rising; sinking	The four parts of the circle of the apogee and of the epicycle. *Niṭāq* is a belt.
+Sun, moon, and planets	احتراق؛ تحت الشعاع	iḥtirāq; taḥta al-shuʿāʿ	burning, combustion; under the rays	A figure of speech, he says: the sun is likened to a fire.
 Sun, moon, and planets	تشريق؛ تغريب	tashrīq; taghrīb	easting; westing	First seen in the east before sunrise; last seen in the west after sunset.
-Conjunctions, eclipses, and the crescent	الاجتماع؛ الاستقبال	al-ijtimāʿ; al-istiqbāl	conjunction; opposition	Of sun and moon.
+Conjunctions, eclipses, and the crescent	الاجتماع؛ الاستقبال	al-ijtimāʿ; al-istiqbāl	conjunction; opposition	Of sun and moon. For two planets in one degree he has another word, *muqārana*.
 Conjunctions, eclipses, and the crescent	الاجتماع المرئى	al-ijtimāʿ al-marʾī	the apparent conjunction	As seen from the surface of the earth.
 Conjunctions, eclipses, and the crescent	كسوف	kusūf	eclipse	Of the sun and of the moon alike.
-Conjunctions, eclipses, and the crescent	السقوط؛ المكث؛ الانجلاء	al-suqūṭ; al-makth; al-injilāʾ	the fall; the stay; the clearing	Of an eclipse: from the first touch to the middle or the stay; totality; the coming out.
-Conjunctions, eclipses, and the crescent	اصابع	aṣābiʿ	digits; fingers	Twelfths of the diameter or of the disk; of the gnomon, fingers.
-Conjunctions, eclipses, and the crescent	اختلاف المنظر	ikhtilāf al-manẓar	parallax	
+Conjunctions, eclipses, and the crescent	السقوط؛ المكث؛ الانجلاء	al-suqūṭ; al-makth; al-injilāʾ	the falling in; the stay; the clearing	Of an eclipse: from the first touch to the middle or the stay; totality; the coming out.
+Conjunctions, eclipses, and the crescent	اصابع	aṣābiʿ	fingers	Twelfths of the diameter or of the disk, which looks a span across; also the twelfths of the gnomon.
+Conjunctions, eclipses, and the crescent	اختلاف المنظر	ikhtilāf al-manẓar	parallax	Literally the difference of the sight.
 Conjunctions, eclipses, and the crescent	عرض اقليم الرؤية	ʿarḍ iqlīm al-ruʾya	the latitude of the clime of sight	The arc from the zenith to the ecliptic; it equals the altitude of the pole of the ecliptic.
 Conjunctions, eclipses, and the crescent	الهلال؛ المحاق	al-hilāl; al-muḥāq	the crescent; the dark of the moon	
 Conjunctions, eclipses, and the crescent	قوس الرؤية	qaws al-ruʾya	the arc of sight	
@@ -159,7 +159,7 @@ Conjunctions, eclipses, and the crescent	خيال الكسوف؛ الاتحاد�
 Fixed stars and seasons	الكواكب الثابتة	al-kawākib al-thābita	the fixed stars	
 Fixed stars and seasons	صورة؛ عظم؛ سحابى؛ المجرة	ṣūra; ʿiẓam; saḥābī; al-majarra	constellation, figure; magnitude; nebulous; the Milky Way	
 Fixed stars and seasons	ابدى الظهور؛ ابدى الخفاء	abadī al-ẓuhūr; abadī al-khafāʾ	always visible; always hidden	
-Fixed stars and seasons	منازل القمر	manāzil al-qamar	the mansions of the moon	
+Fixed stars and seasons	منازل القمر	manāzil al-qamar	the mansions of the moon	*Manzil* is where a traveler halts for the night.
 Fixed stars and seasons	نوء، انواء؛ بارح، بوارح	nawʾ, anwāʾ; bāriḥ, bawāriḥ	nawʾ, anwāʾ; bāriḥ, bawāriḥ	The rains and the hot winds that the Arabs counted by the setting and the rising of the mansions.
 Fixed stars and seasons	رقيب	raqīb	watcher	The mansion that sets while another rises.
 What the astrologers calculate	صناعة احكام النجوم	ṣināʿat aḥkām al-nujūm	the craft of the judgments of the stars, astrology	
@@ -168,8 +168,8 @@ What the astrologers calculate	وتد؛ ما يلى الوتد؛ زائل	watad;
 What the astrologers calculate	نظر، منظر	naẓar, manẓar	aspect	The look that one star gives another.
 What the astrologers calculate	مقارنة؛ تسديس؛ تربيع؛ تثليث؛ مقابلة	muqārana; tasdīs; tarbīʿ; tathlīth; muqābala	conjunction; sextile; square; trine; opposition	
 What the astrologers calculate	مطرح الشعاع	maṭraḥ al-shuʿāʿ	the casting of the rays, the place where a ray falls	
-What the astrologers calculate	اتصال؛ انصراف	ittiṣāl; inṣirāf	application, approach; separation, departure	
-What the astrologers calculate	تسيير؛ المتقدم؛ التالى	tasyīr; al-mutaqaddim; al-tālī	direction; the preceding point; the following point	
+What the astrologers calculate	اتصال؛ انصراف	ittiṣāl; inṣirāf	joining, application; separation, departure	
+What the astrologers calculate	تسيير؛ المتقدم؛ التالى	tasyīr; al-mutaqaddim; al-tālī	sending on, direction; the preceding point; the following point	In Latin books *directio*.
 What the astrologers calculate	انتهاء	intihāʾ	arrival	Called profection in the books in Latin: one sign for one year.
 What the astrologers calculate	تحويل السنة؛ سنو العالم؛ المواليد	taḥwīl al-sana; sinū al-ʿālam; al-mawālīd	the turn of the year; the years of the world; nativities	
 What the astrologers calculate	قران؛ مثلثة؛ ممر	qirān; muthallatha; mamarr	conjunction; triplicity; passage	*Qirān*: of Saturn and Jupiter.

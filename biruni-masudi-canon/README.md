@@ -2,11 +2,11 @@
 
 > **How the English was checked.** OpenAI GPT-6.2 Sol (reasoning effort max) translated the whole book from the Arabic in December 2026. Seventeen readers, Claude Opus 5.6 (effort medium), read the English beside the Arabic; 138 mistakes had been hidden in their copies to measure the reading, and they found 133. Forty-five more (effort high) compared the Arabic text and the 85,261 cells of the tables with a manuscript of 1108, and forty-two (effort medium) compared the text line by line with the copies of 1082 and 1167. Claude Opus 5.6 (effort max) decided every finding, calculated the examples and the tables again, drew the figures, and revised the English. Ten readers went through the finished English once more. No person has checked all of it yet. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
 
-[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,292 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 757 pages
+[PDF, Arabic and English](../biruni-canon-of-masud-ar-en.pdf), 1,293 pages · [PDF, English alone](../biruni-canon-of-masud-en.pdf), 758 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Biruni_The_Canon_of_Masud_Arabic_and_English.epub) (EPUB, 8.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/al-Biruni_The_Canon_of_Masud_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
-About 1030 al-Bīrūnī gave the sultan of Ghazna a book that holds all of astronomy as it was known from Greece, India, Iran, and the lands of Islam: eleven treatises, 516 tables, 287 drawings. He takes nothing on trust. He reports what others measured and what he measured himself, gives the reason for every calculation, and says where he does not know. This is, as far as we could find, the first complete English translation.
+About 1030 al-Bīrūnī dedicated to the sultan of Ghazna a book on astronomy that draws on Greek, Indian, Iranian, and Islamic sources: eleven treatises, 516 tables, 287 drawings. He reports what others measured and what he measured himself, gives reasons for his calculations, and says where he does not know. This is, as far as we could find, the first complete English translation.
 
 Some places to begin with (the numbers are those of the passages; they stand at the left of the text):
 
@@ -61,6 +61,8 @@ The print of Hyderabad (Dāʾirat al-Maʿārif al-ʿUthmāniyya, three volumes, 
 
 ## Rights
 
-The text is in the public domain. Where we hold rights, in the AI-produced translation, notes, tables, drawings, programs, and typesetting, they are dedicated to the public domain under [CC0 1.0](../LICENSE). The outlines of the Arabic letters in `reader/sa-glyphs.tex` come from the font Amiri and stay under the SIL Open Font License 1.1 (its text stands in that file).
+**The Arabic text.** Al-Bīrūnī died about 1050. His words are in the public domain, and printing them from manuscripts in 1954 to 1956 gave nobody a right in them that still lasts. What the editors of the print added is left out: the introductions, the footnotes with their variants, and the corrections in brackets. The text was compared line by line with manuscripts of 1082, 1108, and 1167, and [readings.tsv](readings.tsv) names the source of every word in which it leaves the print. In the European Union a critical edition of a work in the public domain can be protected for at most thirty years after it appears ([Directive 2006/116/EC](https://eur-lex.europa.eu/eli/dir/2006/116/oj), article 5), here until 1986. No picture of the print or of a manuscript is reproduced.
+
+**Our part.** Where we hold rights, in the AI-produced translation, notes, tables, drawings, programs, and typesetting, they are dedicated to the public domain under [CC0 1.0](../LICENSE). The outlines of the Arabic letters in `reader/sa-glyphs.tex` come from the font Amiri and stay under the SIL Open Font License 1.1 (its text stands in that file).
 
 Arabic text typed by Anthropic Claude Opus 5.6 and Claude Sonnet 5.6 (effort low), differences settled by Claude Opus 5.6 (effort medium). First English translation: OpenAI GPT-6.2 Sol (reasoning effort max). Readings of the English: Claude Opus 5.6 (effort medium). Comparison with the manuscript of 1108, tables, first form of the drawings: Claude Opus 5.6 (effort high). Copies of 1082 and 1167: Claude Opus 5.6 (effort medium). Decisions, revision of the English, notes, words, calculations, drawings, and typesetting: Claude Opus 5.6 (effort max).

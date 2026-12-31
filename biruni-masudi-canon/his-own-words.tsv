@@ -15,7 +15,7 @@ passage	English word	in Latin letters	Arabic word	his sentence	in English
 271	the solstices	nuqṭatā al-munqalabayn	نقطتا المنقلبين	ثم يتباعدان غاية البعد … من جهة الى اخرى	The two belts reach their greatest separation … toward the other.
 271	minute, second, third	daqīqa, thāniya, thālitha	دقيقة، ثانية، ثالثة	معنى اسمائها راجع … دقائق ثالثة	The names all go back to minutes … of a third division.
 272	Aries, Gemini, Virgo …	al-ḥamal, al-jawzāʾ, al-sunbula …	الحمل، الجوزاء، السنبلة	وهذه اسماؤها بالحقيقة … والسمكتان بالحوت	These are their proper names … for the Two Fishes.
-272	times (of the equator)	azmān	ازمان	فسميت اقسام معدل النهار … بكيل او عد	The parts of the equator were called times … counted it off.
+272	time-degrees	azmān	ازمان	فسميت اقسام معدل النهار … بكيل او عد	The parts of the equator were called times … counted it off.
 273	degrees	daraj	درج	وسميت اقسام منطقة البروج … وتنحدر منه	The divisions of the belt of the signs … descends from it.
 273	parts	ajzāʾ	اجزاء	ثم سميت اقسام ما سوى … اجزاء باطلاق	The divisions of all other circles … called parts.
 273	the ecliptic	falak al-burūj	فلك البروج	فاما فلك البروج فانه اسم … التعريف للمواضعة	As for the ecliptic, it is a name … mean by them.
@@ -41,7 +41,7 @@ passage	English word	in Latin letters	Arabic word	his sentence	in English
 1126	the equation of the day	taʿdīl al-nahār	تعديل النهار	وهذه الزيادة والنقصان يسمى … يسمى تعديل النهار	This excess or shortfall is called … the equation of the day.
 1126	the arc of the day	qaws al-nahār	قوس النهار	ومقدار كل النهار يسمى قوسا له … ليس بقطر	The extent of the whole daytime is called its arc … being a diameter
 830	the reversed shadow	al-ẓill al-maʿkūs	الظل المعكوس	ويسمى معكوسا … نحو السفل	called reversed because … points downward.
-830	fingers, digits	aṣābiʿ	اصابع	فان كان مستويا كانت اقسام … ام صغرت	For a level shadow, the gnomon … large or small.
+830	fingers	aṣābiʿ	اصابع	فان كان مستويا كانت اقسام … ام صغرت	For a level shadow, the gnomon … large or small.
 849	the ladder shadow	ẓill al-sullam	ظل السلم	وما اظل من اقسامه يسمى … نحو اصله	The shaded part is called the ladder shadow … original position.
 1050	the cone of rays, the cone of shadow	makhrūṭ al-shuʿāʿ, al-ẓill	مخروط الشعاع، مخروط الظل	رسم شعاعها الذى بين رأس المقياس … مخروط الظل	its ray, running between the tip … the cone of shadow.
 1077	the altitude that has no azimuth	irtifāʿ lā samt lahu	الارتفاع الذى لا سمت له	ومتى عدمت حصة السمت … لا سمت له	Whenever the azimuth share is zero … that has no azimuth.
@@ -109,7 +109,7 @@ passage	English word	in Latin letters	Arabic word	his sentence	in English
 2512	the director	al-mudīra	المديرة	وتسمى الكرة المديرة للحاملة … تماسها لتديرها	It is called the sphere that turns the carrying sphere … turned by it.
 2744	the sectors	al-niṭāqāt	النطاقات	وبهذه الابعاد انقسم كل واحد … سميت نطاقات	These distances divide each circle into four parts called sectors.
 2758	in excess, in deficit; increasing, decreasing	zāʾid, nāqiṣ; mutazāyid	زائد، ناقص؛ متزايد	وبين السرعة مسير اوسط … وبين المتزايد	A planet has a mean rate … from increasing.
-1937	the fall	al-suqūṭ	السقوط	ومابين بدو الكسوف الى وسطه … يسقط القمر فى الكسوف	The interval from the beginning to the middle … before opposition.
+1937	the falling in	al-suqūṭ	السقوط	ومابين بدو الكسوف الى وسطه … يسقط القمر فى الكسوف	The interval from the beginning to the middle … before opposition.
 1955	the moon’s precise latitude	ʿarḍ al-qamar al-muḥkam	عرض القمر المحكم	وهو الذى يسمى عرض القمر المحكم	This distance is called the moon’s precise latitude.
 1968	half, crescent, gibbous, full	muntaṣif, hilālī, muḥdawdib, mumtaliʾ	منتصف، هلالى، محدودب، ممتلئ	وسماه فى التربيع منتصفا … ممتليا	He calls the moon half at quadrature … full at opposition.
 2017	the phantoms of eclipses	khayāl al-kusūf	خيال الكسوف	باسامى فى لغتهم الغيناها … نهاراهما	We have set those names aside … complement one another.
@@ -134,9 +134,9 @@ passage	English word	in Latin letters	Arabic word	his sentence	in English
 2588	houses	buyūt	بيوت	وكما ان ذلك الاثنا عشر فى المنطقة سميت بروجا … سميت بيوتا	Just as the 12 on the belt were called signs … called houses.
 2617	sextile, square, trine, opposition	tasdīs, tarbīʿ, tathlīth, muqābala	تسديس، تربيع، تثليث، مقابلة	فالكوكب اذا كان مع آخر فى برج … وفى سابعه مقابلا	So when a planet is in the same sign … in opposition.
 2618	out of sight	suqūṭ	سقوط	ولما سموا هذا نظرا … سقوطا	Having called this an aspect … out of sight
-2625	approach, departure	ittiṣāl, inṣirāf	اتصال، انصراف	قد سموا الحال بين الكوكبين … انصرافا عنه	The astrologers call it an approach … departure from it
+2625	joining, separation	ittiṣāl, inṣirāf	اتصال، انصراف	قد سموا الحال بين الكوكبين … انصرافا عنه	The astrologers call it a joining … departure from it
 2626	the “body” or “light” of a planet	jirm, nūr	جرم، نور	بل يتحقق انه وضع من اوضاعهم … سموه نورا	It should be clear instead … its “light.”
-2668	direction	tasyīr	تسيير	ويسمون العمل لتحصيل تلك الازمان … شهور او ايام	They call the calculation of those times a direction. … months, or days.”
+2668	sending on	tasyīr	تسيير	ويسمون العمل لتحصيل تلك الازمان … شهور او ايام	They call the calculation of those time-degrees a sending on … months, or days.”
 2708	the year of the world	sanat al-ʿālam	سنة العالم	وهى يستعمل لجملة الربع المسكون فتسمى سنة العالم	When it is used for the inhabited quarter as a whole, it is called a year of the world.
 2793	battle	ḥarb	حرب	وسموا اقتران الكوكبين حربا … فى المنظر	They called a conjunction of two planets a battle … half a degree.
 2800	the smaller, the middle, the greatest conjunction	al-qirān al-aṣghar, al-awsaṭ, al-aʿẓam	القران الاصغر، الاوسط، الاعظم	سموا ما بين القرانين قرانا اصغر … الاقتران	they called the interval between two conjunctions … a single occurrence.

@@ -114,7 +114,7 @@ QUOTES = [
   ('*Watar*, with a vowel on the *t*, is the string of a bow.', J % 'vol. 2, p. 842', 'والوتر بالتحريك: واحد أوتار القوس', 'الجوهري، الصحاح 2، 842'),
   ('Every side of a straight-sided triangle inscribed in a circle is the chord of an arc ... That is why they call the side the chord of that angle.', 'al-Ṭūsī, p. 51', 'كل ضلع من مثلث مستقيم الاضلاع تحيط به دائرة يكون وتر القوس ... ولذلك يعبرون عن ذلك الضلع بانها وتر تلك الزاوية', 'الطوسي، ص 51')]),
  ('shadow', 'ẓill', 'الظل', [
-  ('It is called the first shadow because it begins as soon as the sun or a star rises, and also the reversed or upturned shadow because it lies the wrong way round, with its tip at the bottom.', T % 'vol. 2, p. 1149', 'ويسمى بالظل الأول لابتدائه في أول طلوع النير وبالظل المعكوس والمنكوس أيضا لكونه معكوسا في الوضع رأسه إلى تحت', 'التهانوي، الكشاف 2، 1149'),
+  ('It is called the first shadow because it begins as soon as the sun or a star rises, and also the reversed or upturned shadow because it lies the wrong way round, with its tip at the bottom.', T % 'vol. 2, p. 1150', 'ويسمى بالظل الأول لابتدائه في أول طلوع النير وبالظل المعكوس والمنكوس أيضا لكونه معكوسا في الوضع رأسه إلى تحت', 'التهانوي، الكشاف 2، 1150'),
   ('The hypotenuse of the shadow is for them the line of the ray from the tip of the gnomon to the tip of the shadow.', T % 'vol. 2, p. 1332', 'وقطر الظل عندهم هو الخط الشعاعي الواقع بين رأس المقياس ورأس الظل', 'التهانوي، الكشاف 2، 1332'),
   ('I will say what I mean here by the shadow of an arc. At one end of the arc, draw a perpendicular to the diameter through that end. The shadow is the part of this perpendicular cut off by the two diameters through the ends of the arc.', 'al-Ṭūsī, p. 126', 'المراد ههنا من ظل القوس هو ما يفصله قطران يمران بطرفى تلك القوس من العمود الخارج من احد طرفيها على القطر المار بذلك الطرف', 'الطوسي، ص 126')]),
  ('complement', 'tamām', 'تمام', [
@@ -134,7 +134,7 @@ QUOTES = [
   ('*Khalf* is bad talk. One says “this is *khalf*” of a saying that is no good. And there is the proverb: He kept silent about a thousand things, and then he talked nonsense.', 'Ibn Manẓūr, *Lisān al-ʿArab*, about 1300, vol. 9, p. 85', 'والخلف الرديء من القول؛ يقال: هذا خلف من القول أي رديء. ويقال في مثل: سكت ألفا ونطق خلفا', 'ابن منظور، لسان العرب 9، 85')]),
  ('perpendicular', 'ʿamūd', 'عمود', [
   ('The perpendicular is the line that, standing on another line, encloses a right angle with it.', K % 227, 'العمود: الخط الذي إذا قام على خط آخر أحاط معه بزاوية قائمة', 'الخوارزمي الكاتب، مفاتيح العلوم، ص 227'),
-  ('The *ʿamūd* of a tent is of wood and stands upright in the middle.', H % 'vol. 2, p. 56', 'وعمود الخباء من خشب قائم في الوسط', 'الخليل، العين 2، 56')]),
+  ('The *ʿamūd* of a tent is of wood and stands upright in the middle.', H % 'vol. 2, p. 57', 'وعمود الخباء من خشب قائم في الوسط', 'الخليل، العين 2، 57')]),
  ('proof', 'burhān', 'برهان', [
   ('*Burhān* is to make an argument clear and plain.', H % 'vol. 4, p. 49', 'البرهان: بيان الحجة وإيضاحها', 'الخليل، العين 4، 49')]),
 ]

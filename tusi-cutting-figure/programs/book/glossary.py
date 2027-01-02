@@ -79,7 +79,7 @@ TERMS = [
   ('كتاب مانالاوس فى الكرات', 'Kitāb Mānālāwus fī l-kurāt', 'Menelaus’s book on spheres', '', 'مانالاوس'),
   ('المجسطى', 'al-Majisṭī', 'Almagest', 'Ptolemy', 'المجسطى'),
   ('المجسطى الشاهى', 'al-Majisṭī al-shāhī', 'Royal Almagest', 'Abū Naṣr ibn ʿIrāq', 'بالمجسطى الشاهى'),
-  ('مقاليد علم هيئات ما يحدث فى بسيط الكرة', 'Maqālīd ʿilm hayʾāt mā yaḥduth fī basīṭ al-kura', 'Keys to the Science of the Shapes That Arise on the Surface of the Sphere', 'al-Bīrūnī', 'بمقاليد')]),
+  ('مقاليد علم هيأة ما يحدث فى بسيط الكرة وغيره', 'Maqālīd ʿilm hayʾat mā yaḥduth fī basīṭ al-kura wa-ghayrihi', 'Keys to the Science of the Shapes That Arise on the Surface of the Sphere and Elsewhere', 'al-Bīrūnī', 'بمقاليد')]),
 ]
 K, J, H, B, T = 'al-Khwārizmī the scribe, *Keys to the Sciences*, 10th century, p. %s', 'al-Jawharī, *al-Ṣiḥāḥ*, about 1000, %s', 'al-Khalīl, *Kitāb al-ʿAyn*, 8th century, %s', 'al-Bīrūnī, *al-Qānūn al-Masʿūdī*, 1030, p. %s', 'al-Tahānawī, *Kashshāf iṣṭilāḥāt al-funūn*, 18th century, %s'
 QUOTES = [

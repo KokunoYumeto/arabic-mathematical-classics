@@ -10,7 +10,7 @@ if '--hexagon' in sys.argv:      # the copy for Hexagon has its own folder; back
 LAT = dict(zip('ABGDEWZHTYKLMNSOF', 'ابجدهوزحطيكلمنسعف')); ONES = 'ابجدهوزحطي'; pdf = rc.pdfstr
 def abjad(n): return ONES[n - 1] if n <= 10 else 'ي' + ONES[n - 11] if n < 20 else 'كا'
 def digits(n): return str(n).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
-TITLES = r'(?<![A-Za-z*])(Elements|Almagest|Spherics|Royal Almagest|Keys to the Science of the Shapes That Arise on the Surface of the Sphere)(?![A-Za-z*])'
+TITLES = r'(?<![A-Za-z*])(Elements|Almagest|Spherics|Royal Almagest|Keys to the Science of the Shapes That Arise on the Surface of the Sphere and Elsewhere|Keys to the Science of What Arises on the Surface of the Sphere)(?![A-Za-z*])'
 def en(s):
     s = re.sub(r'(?<!\*)' + TITLES, r'*\1*', s).replace('*Royal *Almagest**', '*Royal Almagest*'); s = s.replace('&', r'\&').replace('%', r'\%').replace('#', r'\#').replace('_', r'\_')
     s = re.sub(r'\[([A-Z]+)⟨([A-Z]+)⟩\]', r'\\Pt{\1}\\Sl\\Pt{\2}\\Sr{}', s); s = re.sub(r'\[([A-Z]+)\]', r'\\Pt{\1}', s); s = s.replace('⟨', r'\Sl{}').replace('⟩', r'\Sr{}'); s = re.sub(r'\*([^*]+)\*', r'\\emph{\1}', s); return s.replace('ʿ', r'{\textquoteleft}').replace('ʾ', r'{\textquoteright}')
@@ -103,7 +103,7 @@ def tab(b, lang):
             elif i in (1, 9): out.append(['', '', r[2], r[3], '', ''])
             elif r[0]: out.append([(r[0], 1, 2), (r[1], 1, 2)] + r[2:])
             else: out.append(r)
-        return table([[(low(c[0]), *c[1:]) if isinstance(c, tuple) else low(c) for c in r] for r in out] if e else out, [12, 19, 11, 11, 14, 14] if e else [13, 16, 11.5, 14, 12.5, 13], lang, head=2, rules=(8, 10), hf=None if e else 9.8, tall={i: (4, 15) if e else (8, 21) for i in (0, 1, 8, 9)})
+        return table([[(low(c[0]), *c[1:]) if isinstance(c, tuple) else low(c) for c in r] for r in out] if e else out, [13, 20, 11, 11, 12, 14] if e else [15.5, 18, 11, 12, 12, 12.5], lang, head=2, rules=(8, 10), hf=None if e else 9.8, tall={i: (4, 15) if e else (8, 21) for i in (0, 1, 8, 9)})
     if u == 490:
         w = [26] + [14.6] * 10; out = [[(R[0][0], 1, 2), (R[0][1], 10, 1)], [''] + R[0][2:]]; raw = cells(b, lang)[1:]; two = {'necessary necessary': r'necessary\\necessary', 'necessary possible': r'necessary\\possible', 'possible possible': r'possible\\possible'}
         for r in raw:
@@ -146,7 +146,7 @@ def body(back):
             elif t.startswith('الفصل'): nc += 1; k = 'ch%d.%d' % (nb, nc); out.append(r'\HeadC{1}{%s}{%s}{%s%s}{%s}{%s%s}{%s}' % (k, pdf('%s: %s' % (b['en'], nx['en'])), pe, en(b['en']), en(nx['en']), pa, ar(t), ar(nx['ar']))); chap.append((k, en('%s, %s' % (['', 'Book One', 'Book Two', 'Book Three', 'Book Four', 'Book Five'][nb], b['en'])), ar(t) + ' من ' + ar(['', 'المقالة الاولى', 'المقالة الثانية', 'المقالة الثالثة', 'المقالة الرابعة', 'المقالة الخامسة'][nb]), 1, en(nx['en']), ar(nx['ar']))); i += 1
             elif u in (17, 688) or t.startswith('(') and 'انواع' in t: out.append(r'\HeadE{%s%s}{%s%s}' % (pe, en(b['en'].strip('() ')), pa, ar(t.strip('() '))))
             elif u == 691: k = 'thabit'; out.append(r'\HeadC{0}{%s}{%s}{%s%s}{}{%s%s}{}' % (k, pdf(b['en']), pe, en(b['en']), pa, ar(t))); chap.append((k, 'Thābit ibn Qurra', 'ثابت بن قرة', 0, '', ''))
-            else: nd += 1; k = 'sec%d' % nd; out.append(r'\HeadD{%s}{%s}{%s%s}{%s%s}{}' % (k, pdf(b['en']), pe, en(b['en']), pa, ar(t.strip('() ')) if m else ar(t)))
+            else: nd += 1; k = 'sec%d' % nd; out.append(r'\HeadD{%s}{%s}{%s%s}{%s%s}{}' % (k, pdf(b['en']), pe, en(b['en']), pa, ar(t.strip()[1:-1] if t.strip().startswith('(') and t.strip().endswith('))') else t.strip('() ')) if m else ar(t)))
         elif b['kind'] == 'p':
             pe, pa = first(b); a = b['ar']; marks = sorted(M.get(u, []), reverse=True)
             for pos, p in marks: a = a[:pos] + chr(0xE100 + int(p[1:])) + a[pos:]; page = max(page, p); seen.add(p)

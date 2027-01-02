@@ -1,0 +1,23 @@
+passage	right	changed to	found
+P0064	a third term for the first ratio, after its two terms	a third term for the first ratio, before its two terms	yes
+P0127	“This figure has nine forms, no more and no fewer.”	“This figure has ten forms, no more and no fewer.”	yes
+P0221	Each of these lines is a partner of five lines and has nothing to do with six.	Each of these lines is a partner of six lines and has nothing to do with five.	yes
+P0225	If we put the second ratio before the first, we call it reversed.	If we put the second ratio before the first, we call it jumbled.	yes
+P0254	has six of these twelve figures assigned to it	has three of these twelve figures assigned to it	yes
+P0271	put the completing line after the terms of the first ratio when the parallel is drawn from the first angle	put the completing line after the terms of the first ratio when the parallel is drawn from the second angle	yes
+P0299	when the sum of the two adjoining arcs is half the circle	when the sum of the two adjoining arcs is the whole circle	yes
+P0333	together they are less than half the circumference	together they are more than half the circumference	yes
+P0344	This calculation works here only if the sine of the larger arc is greater than the sine of the smaller one.	This calculation works here only if the sine of the larger arc is smaller than the sine of the smaller one.	yes
+P0381	perpendicular [DT] is greater than perpendicular [EK]	perpendicular [DT] is smaller than perpendicular [EK]	yes
+P0424	we called the first claim in order the root and the rest its branches	we called the second claim in order the root and the rest its branches	yes
+P0427	we explained how to find any one of the six terms of a compound ratio from the other five	we explained how to find any two of the six terms of a compound ratio from the other four	yes
+P0432	The sum of each adjacent pair, one acute and one obtuse, equals a half circle.	The sum of each adjacent pair, one acute and one obtuse, equals a full circle.	yes
+P0465	the other two angles are acute, and the poles lie outside	the other two angles are acute, and the poles lie inside	yes
+P0482	the sides subtending the obtuse angles are greater than a quarter and the side subtending the acute angle is smaller	the sides subtending the obtuse angles are greater than a quarter and the side subtending the acute angle is a quarter	yes
+P0502	Abū al-Rayḥān thinks it most likely that he was the first to find how to use this rule in all cases	Abū al-Rayḥān thinks it unlikely that he was the first to find how to use this rule in all cases	yes
+P0510	So arc [BG] is the first declination of arc [AG] and the second declination of arc [AB]	So arc [BG] is the second declination of arc [AG] and the first declination of arc [AB]	yes
+P0554	as the whole sine is to the sine of the complement of side [AB]	as the sine of the complement of side [AB] is to the whole sine	yes
+P0570	They call [ZE] the hypotenuse of the first shadow and [KE] the hypotenuse of the second shadow.	They call [ZE] the hypotenuse of the second shadow and [KE] the hypotenuse of the first shadow.	yes
+P0623	The two shadows cannot both be greater than the radius	The two shadows cannot both be smaller than the radius	yes
+P0627	arcs shorter than an eighth of the circle	arcs shorter than a quarter of the circle	yes
+P0687	in the last six cases	in the last four cases	yes

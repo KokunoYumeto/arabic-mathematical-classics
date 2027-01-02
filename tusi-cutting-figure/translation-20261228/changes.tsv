@@ -1,4 +1,5 @@
 passage	as returned	in the book
+P0004	Persian. One of my friends among the students of the subject asked me to put	Persian. One of my friends, a seeker of knowledge, asked me to put
 P0012	On Compound Ratios and Their Properties, in Fourteen Propositions	On compound ratios and their properties, in fourteen propositions
 P0018	Proposition (1)	Proposition 1
 P0023	Proposition (2)	Proposition 2
@@ -49,9 +50,11 @@ P0075	other. We have set both sides out in the following	other. We have set them
 P0077	No. | Equal pair on the two sides | Four in proportion	No. | Equal pair in the two groups | Four in proportion
 P0078	(Proposition (12))	Proposition 12
 P0079	two equal magnitudes are on the same side, the compound ratio does	two equal magnitudes are in the same group, the compound ratio does
+P0079	it any simple ratios. The result can also be seen	it any simple ratios. What we set out to prove can also be seen
 P0079	[Z] is equal to B. As for the ratio of [Z]	[Z] is equal to [B]. And the ratio of [Z]
 P0079	ratio of [Z] to [D], the ratio of [Z] to	ratio of [Z] to [D] ⟨is the ratio of [B] to [D]⟩. The ratio of [Z] to
-P0080	// T: [H] | [D] | [Z] //	// T: [H] | ⟨[G]⟩ [D] | [Z] //
+P0080	| [B] // T: [H] | [D] | [Z]	| [B] // T: [G] | [D] | [Z]
+P0080	| [Z] // T: - | [E] | [W]	| [Z] // T: ⟨[H]⟩ | [E] | [W]
 P0081	Again, suppose [B] equals [Z]. Make the ratio of	Again, suppose [B] equals [D]. Make the ratio of
 P0081	[A] in turn equals [G]. But the ratio of	[A] in turn equals [H]. But the ratio of
 P0082	(Proposition (13))	Proposition 13
@@ -65,10 +68,12 @@ P0146	line [KL] at point [H]. That gives four triangles,	line [KL] at point [G].
 P0151	section [GA] of line [KN], the fourth line must	section [GA] of line [KL], the fourth line must
 P0151	[D] lies in section [GB], we get four figures.	[D] lies in section [HB], we get four figures.
 P0161	lies in section [MG]; if instead in section [AL], point	lies in section [MG]; ⟨if in section [GA], point [Z] necessarily lies in section [BG];⟩ if in section [AL], point
+P0218	earlier. He set out what there is to say about classifying the claims, but he did not	earlier. He set out all that is needed to put the claims in order, but he did not
 P0221	jumbled. The three lines on any one side of these ratios always	jumbled. The three lines in any one group of these ratios always
 P0221	as we shall show, inshallah, exalted is He.	as we shall show, inshallah—exalted is He.
 P0225	the first ratio, whose term comes from it. Pillar [AG],	the first ratio, whose two terms come from it. Pillar [AG],
 P0225	first ratio, start at the two points [DG] on the idle pillar	first ratio, start at ⟨point [B], the first angle, and end at the two points [D] and [Z] on the idle pillar. [DA] and [GA], the consequents of the compound ratio and the second ratio, start at⟩ the two points [D] and [G] on the idle pillar
+P0225	point [A], which is its second angle. [ZE], the consequent of	point [A], which is the second angle of the idle triangle. [ZE], the consequent of
 P0233	Identifying the terms in the moods of the	Determining the terms of the moods of the
 P0234	ratio of [DA] to [DE], which lie between pillars	ratio of [DA] to [ZE], which lie between pillars
 P0267	the similarity of triangles [ABH] and [ADG]. So	the similarity of triangles ⟨[EBH] and [EZG]. The ratio of the completing line to the consequent is the compound ratio: in the first figure by the similarity of triangles [BDH] and [ADG], and in the second by the similarity of triangles⟩ [ABH] and [ADG]. So
@@ -77,6 +82,8 @@ P0268	of [DH] to [ZE], by the similarity of triangles [BDZ] and [BHE]. The ratio
 P0271	ratio. The first and second of these three ratios	ratio. The first and third of these three ratios
 P0274	ratio of [BE] to [EG] is compounded of the	ratio of [BE] to [DG] is compounded of the
 P0274	of the ratios of [AD] to [EZ] and of [AB] to	of the ratios of [EZ] to [AD] and of [AB] to
+P0285	As for the seventy-two, the total counting each compound ratio together	As for the seventy-two, which is the number of the sets, I mean of each compound ratio together
+P0286	in all. Taking the converse and the inverse into	in all. Taking the reversed order and the inverse into
 P0286	of any others. In the eleventh kind of Book Two of	of any others. In section eleven of Book Two of
 P0286	and the ratio of [DB] to [AB]. And in	and the ratio of [DA] to [AB]. And in
 P0286	to [AB]. And in the sixth kind of Book Eight he	to [AB]. And in section six of Book Eight he
@@ -85,6 +92,7 @@ P0293	full use of the figure: three chapters	full use of the figure, in three ch
 P0297	Clearly, they are the perpendiculars of the arcs. The	Clearly, they are the sines of the arcs. The
 P0297	each arc and the chord is the ratio of	each arc and the diameter is the ratio of
 P0299	Proof: Draw the perpendiculars [BZGH] to diameter [AD]. They	Proof: Draw the perpendiculars [BZ] and [GH] to diameter [AD]. They
+P0299	is what we wanted. This is what holds if the chord	is what we wanted. The same rule holds if the chord
 P0299	arcs is half the chord. The chord of their	arcs is half the circle. The chord of their
 P0299	[AG] of circle [ABG] [BG] share one end, namely	[AG] of circle [ABG] share one end, namely
 P0299	different other ends, namely [BG]. Chord [BG] meets diameter	different other ends, namely [B] and [G]. Chord [BG] meets diameter
@@ -108,6 +116,7 @@ P0344	then the smaller arc, arc [AB], and the complement of	then the smaller arc
 P0344	the complement of the smaller is the larger arc, arc [AG]. This completes the calculation.	the complement of the smaller, arc [AG], is the larger arc. This completes the calculation.
 P0346	or the chord of their difference, is known.	or the chord of ⟨twice⟩ their difference, is known.
 P0346	the [G] side. In either construction, in the right triangle	the [G] side. In all these cases, in the right triangle
+P0346	the sides enclosing the angle, we find [AB]	the sides enclosing the ⟨right⟩ angle, we find [AB]
 P0346	[BG], which is what we wanted.	[BG], which is what was sought.
 P0354	the given ratio (the diameter of line [AG]) by	the given ratio (the measure of line [AG]) by
 P0354	by the antecedent (the diameter of line [GZ]). Call what comes out	by the antecedent (the measure of line [GB]). Call what comes out
@@ -128,19 +137,23 @@ P0355	Procedure for the Second Calculation	Procedure for the second calculation
 P0356	consequent of the known ratio—the chord, line [AG]—by sixty, the length of the chord [BG], and divide by the	consequent of the known ratio (the measure of line [AG]) by sixty (the radius, which is [BG]), and divide by the
 P0356	divide by the antecedent (chord [GB]). The antecedent must	divide by the antecedent (the measure of [GB]). The antecedent must
 P0356	The result ([AG] with [AZBG] taken as sixty) is	The result ([AG] with [BG] taken as sixty) is
+P0356	[AG]) to the sine of its complement (line [GD]), measuring the complement from the quarter circle. The	[AG]) to the sine (line [GD]) of the complement of the difference to the quarter circle. The
 P0356	It is either the known arc (half of arc [BD]) that corresponds to the	It is either the arc we want (half of arc [BG]), the one that corresponds to the
 P0356	squares of the antecedent (chord [GZ]) and the consequent (chord [AG]). By that root (chord [AB]) divide the product of the antecedent, the radius, and sixty, multiplying the antecedent by sixty. The result is the	squares of the antecedent (the measure of [GB]) and the consequent (the measure of [AG]). Multiply the antecedent by sixty, the radius, and divide the product by that root (the measure of [AB]). The result is the
 P0358	On the Spherical Cutting Figure and the Ratios in It, in Five Chapters	On the spherical cutting figure and the ratios in it, in five chapters
 P0360	What the Spherical Cutting Figure Is, and an Outline of the Claims About Its Ratios	What the spherical cutting figure is, and an outline of the claims about its ratios
+P0361	along their sides, and the triangles do the same. Here is the drawing.	along their sides, and it is the same with the triangles. Here is the drawing.
 P0361	twelve intersections are points [ABGDEZHTKLMN]. Of the twenty-four sides,	twelve intersections are points [A], [B], [G], [D], [E], [Z], [H], [T], [K], [L], [M], and [N]. Of the twenty-four sides,
 P0361	six quadrilaterals are [ADMB], [BL] [TG], [GHEA], [EZND], [MNKL], and	six quadrilaterals are [ADMB], [BLTG], [GHEA], [EZND], [MNKL], and
 P0361	[LKT], [TGH], [HZE], and [LNK]. It is clear that	[LKT], [TGH], [HZE], and [ZNK]. It is clear that
 P0361	triangle [AGB] and quadrilateral [ABDM]. With that established, I	triangle [AGB] and quadrilateral [ABMD]. With that established, I
 P0363	example, quadrilateral [AEHG] forms the cutting figure just shown with the two triangles	example, quadrilateral [AEHG] forms one cutting figure with the two triangles
 P0363	with the two triangles [ABGGHT], a second with triangles	with the two triangles [ABG] and [GHT], a second with triangles
+P0363	equal counterpart of figure [BGHT]. Pillar [MNZ] of the	equal counterpart of figure [KLBGHT]. Pillar [MNZ] of the
 P0363	is equal to pillar [HGZ] of the second. For	is equal to pillar [HGB] of the second. For
 P0363	and the remaining pillar [MDE] is equal to pillar	and the remaining pillar [MNZ] is equal to pillar
 P0366	The General Plan of the Proofs, and a Proof of the Mood of the First Claim Known as Ptolemy’s Separation	The general plan of the proofs, and a proof of the mood of the first claim known as Ptolemy’s separation
+P0367	First we take the proof mood by mood for the first claim in	First we give the proof for the moods of the first claim in
 P0367	be marked with points [ABGDEZ], just as the plane	be marked with points [A], [B], [G], [D], [E], and [Z], just as the plane
 P0367	of arc [EG] to arc [GA]. Arc [DZG]	of arc [EG] to ⟨the sine of⟩ arc [GA]. Arc [DZG]
 P0367	to the three points [DZG] on the idle pillar.	to the three points [D], [Z], and [G] on the idle pillar.
@@ -212,6 +225,7 @@ P0399	kinds in the second division, point [B] is farther	kinds in the second cla
 P0399	distant points [Z] and [N]. The cutting figure chosen	distant points [Z] and [D]. The cutting figure chosen
 P0399	of the two points [DZ] from the plane of	of the two points [D] and [Z] from the plane of
 P0399	parallel. The two points [TK] lie in the planes	parallel. The two points [T] and [K] lie in the planes
+P0399	plane of the idle triangle. First, the line [DZ]	plane of the idle triangle, for three reasons. First, the line [DZ]
 P0399	the idle triangle and the idle circle. So [DL], which is	the idle triangle and circle [DZG]. So [DL], which is
 P0399	to [HG] either, since the latter is parallel to that line. Draw [TM] in the	to [HG] either, since [HG] is parallel to [DZ]. Draw [TM] in the
 P0399	which is parallel to [TD], is parallel to [TN]. But	which is parallel to [TN], is itself parallel to [TN]. But
@@ -248,7 +262,8 @@ P0415	to that of arc [GD]. The ratio of the	to that of arc [GZ]. The ratio of th
 P0415	[GD], which is what we wanted to prove.	[GD], which is what was sought.
 P0418	falls in the third division, the thirteenth of the	falls in the third class, the thirteenth of the
 P0418	lies: [BD] to [HA], [BD] to [HE], and [DZ]	lies: [BD] to [HA], [BZ] to [HE], and [DZ]
-P0418	mentioned, which is what we wanted to prove. This completes the proof	mentioned, which is what was sought. This completes the proof
+P0418	that of arc [GD]. Every ratio of equality is	that of arc [GD]. And every ratio of equality is
+P0418	equality is compounded of the two ratios just mentioned, which is what we wanted to prove. This completes the proof	equality is compounded of two ratios such as these, which is what was sought. This completes the proof
 P0418	known as Ptolemy’s composition. A proof can be given on the same lines for every mood of the claim	known as Ptolemy’s composition.
 P0420	—the first—in which the idle triangle	A proof can be given on the same lines for every mood of the first claim in which the idle triangle
 P0420	in the cutting figure [AGHE], the ratio of arc [HD] to the	in the cutting figure [DGHE], the ratio of ⟨the sine of⟩ arc [HD] to the
@@ -292,6 +307,7 @@ P0498	quarter. A triangle with acute angles and one	quarter. A triangle with two
 P0499	proportional magnitudes. In a triangle with right angles, the right angles are one of the three	proportional magnitudes. In a right triangle, the right angle is one of the three
 P0499	only two things besides them. In the other two	only two things besides it. In the other two
 P0499	to the composition and separation at work. I will set them	to the composition and the separation that occur there. I will set them
+P0502	the Surface of the Sphere, and elsewhere. Some of these methods	the Surface of the Sphere and Elsewhere. Some of these methods
 P0502	another, so I have put the ones that differ	another, so I have chosen the ones that differ
 P0502	the ones that differ most later, to make this book	the ones that differ most, to make this book
 P0505	of the squares on [GE] and [DE]. So the	of the squares on [GD] and [DE]. So the
@@ -299,9 +315,12 @@ P0505	on [GD], [DE], and [DZ]. Subtract the common square	on [GD], [DE], and [EZ
 P0510	are parallel. From points [G] and [E] draw the perpendiculars [ET]	are parallel. From points [E] and [G] draw the perpendiculars [ET]
 P0510	is the line circles [GB] and [AD] have	is the line circles ⟨[ED] and [AD] have in common, and the other the line circles⟩ [GB] and [AD] have
 P0510	[ET], the sine of [EZ], that is, the sine	[ET], the sine of [ED], that is, the sine
+P0516	and their equal angles opposite each other. Let triangles [ABG] and	and their equal angles vertically opposite. Let triangles [ABG] and
 P0517	the plane of circle [A], draw to [AZ] the	the plane of circle [AE], draw to [AZ] the
 P0519	Since the angles at [KT] are right, triangles [GKH]	Since the angles at [K] and [T] are right, triangles [GKH]
 P0523	sphere. Likewise, the points [BKZ] lie on the straight	sphere. Likewise, the points [B], [K], and [Z] lie on the straight
+P0526	[D]. Let them either meet or lie one over	[D]. Let them either touch at [A] or lie one over
+P0526	one over the other at [A]. From the larger arc	one over the other there. From the larger arc
 P0526	of circles [HD] and [HB] are at right angles	of circles [HD] and [GB] are at right angles
 P0526	than a quarter, they meet. For the same reason,	than a quarter, they meet ⟨at [T]⟩. For the same reason,
 P0526	at [K]. Then [TK] lies on the line the plane of triangle [EHG] and the plane of circle [DB] have in common. Draw [TK]. The two lines [HG] and [TK], lying in the plane of [EG], at [K]—[TK] lies on the line	at [K]. Then [TK] lies on the line
@@ -314,6 +333,7 @@ P0537	[AD]. Draw the perpendiculars [HM] and [HT] to the	[AD]. Draw the perpendi
 P0537	the plane of circle [ZE] cuts both, the two	the plane of circle [DE] cuts both, the two
 P0541	and the result is [GB] itself. Thus the	and the result is ⟨the sine of⟩ [GB] itself. Thus the
 P0545	the sine of arc [AGB] as the sine of	the sine of arc [AG] as the sine of
+P0548	way, we have four further magnitudes in proportion in	way, we have four magnitudes in proportion in
 P0550	angle [B] obtuse. Extend [BG] so that each	angle [B] obtuse. Extend [BA] and [BG] so that each
 P0550	radii [ZB], [ZG], [ZD], [ZT], and [ZK]. Each	radii [ZB], [ZG], [ZD], ⟨[ZE],⟩ [ZT], and [ZK]. Each
 P0550	parallel to the diameter line [DZ]. The second is	parallel to the diameter [DZ]. The second is
@@ -325,6 +345,9 @@ P0560	angle [G] is to the right angle [E].	angle [G] is to ⟨the sine of⟩ the
 P0563	arc whose declination, reckoned using the sine of angle [G], is arc	arc whose declination, reckoned according to angle [G], is arc
 P0563	of angle [A]. This version of the figure that suffices gives the relationship between	of angle [A]. This gives the relationship between
 P0564	non-right angle is to the side that subtends	non-right angle is to ⟨the sine of⟩ the side that subtends
+P0564	that suffices and its last two branches it can	that suffices and its other two branches it can
+P0565	to the Science of the Shapes That Arise on the Surface of	to the Science of What Arises on the Surface of
+P0565	“the figure that suffices,” it was Kiyā Kūshyār	“the figure that suffices,” he says, it was Kiyā Kūshyār
 P0566	“He also wrote a treatise on how something of the same kind can suffice in its place (meaning	“He also wrote a fine treatise on what suffices in its place (meaning
 P0570	shadow and sine of arc [AB]. When they	shadow and sine of ⟨the complement of⟩ arc [AB]. When they
 P0570	fingers, and sometimes in nine parts or six and	fingers, and sometimes in seven parts or six and
@@ -341,6 +364,10 @@ P0582	draw perpendiculars [BT] and [BK] to the plane of	draw perpendiculars [BT]
 P0582	perpendicular to [AZ]. And [ZK] and [ZT] are parallel, since both	perpendicular to [AZ]. And [DK] and [BT] are parallel, since both
 P0587	great circles, with their corresponding angles at [A] equal	great circles, with their vertically opposite angles at [A] equal
 P0587	[TH] and [KL]. Since [BH] and [TZ] lie in	[TH] and [KL]. Since [HZ] and [TZ] lie in
+P0587	by the lemma. Since [DL] is also perpendicular to	by the lemma. Since [KL] is also perpendicular to
+P0587	that plane, [TH] and [DL] are parallel. In the	that plane, [TH] and [KL] are parallel. In the
+P0587	show that [BH] and [LK] are parallel, since they	show that [BH] and [DL] are parallel, since they
+P0587	the plane of circle [BE] and are perpendicular to	the plane of circle [BD] and are perpendicular to
 P0590	parallel circles through points [BD]. From those points draw	parallel circles through points [B] and [D]. From those points draw
 P0590	the plane of circle [BE] at points [T] and	the plane of circle [AE] at points [T] and
 P0590	the shadow of arc [DZ]. Hence the sine of	the shadow of arc [DE]. Hence the sine of
@@ -349,13 +376,16 @@ P0596	which is parallel to [ZK], [HL] and [KD] are	which is parallel to [KD], [H
 P0601	goes back to his separation.	goes back to his composition.
 P0603	[A] draw the arc from [A] to [D], cutting the base [BG]	[A] draw the arc [AD], cutting the base [BG]
 P0614	as the shadow of angle [A] is to	as the shadow of ⟨the complement of⟩ angle [A] is to
+P0616	to the shadow of the side between it and the	to the shadow of ⟨the side⟩ between it and the
 P0618	[GE], which is the latitude of arc [ZE], and [ZE] is	[GE], which is the arc whose latitude is [ZE], and [ZE] is
 P0618	[G]. What holds for this branch holds for its counterpart in the	[G]. What holds for its counterpart in the
 P0618	in the figure that suffices.	in the figure that suffices holds for this branch as well.
+P0621	be taken from tables. What is more, we say that the figure can be used with all shadows even if we know only the shadows for	be taken from tables. Even so, we can work with this figure for all shadows while knowing only the shadows for
 P0622	a shadow by a shadow. If it is a	a shadow by a shadow ⟨or by dividing a shadow by a shadow⟩. If it is a
 P0622	shadow by a sine, dividing a shadow by a sine, or dividing a sine	shadow by a sine, or dividing a sine
 P0623	smaller. The first case is the one we are dealing with here. In the second	smaller. The first case needs no discussion here. In the second
 P0625	are multiplying by is smaller than the radius, the	are multiplying by is ⟨smaller⟩ than the radius, the
+P0627	disposes of the objection this has put into the heads of ordinary people about the figure.	disposes of the objection which popular notions had raised against this figure for that reason.
 P0628	Chapter seven	Chapter Seven
 P0630	side. There are six moods. The rule for each	side. There are six cases. The rule for each
 P0632	First mood. Let the known quantities	First case. Let the known quantities

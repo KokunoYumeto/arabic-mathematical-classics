@@ -52,8 +52,9 @@
 \newcommand{\ENhead}[1]{{\ENset\interlinepenalty=10000\raggedright\hyphenpenalty=10000\noindent\strut#1\strut\par}}
 \newcommand{\ARhead}[1]{{\ARset\interlinepenalty=10000\leftskip=0pt plus 1fil\noindent\beginR\strut#1\GS@flush\strut\par}}
 % the pages of the print in the margin
-\newcommand{\PrEn}[1]{\leavevmode\AtKey{en#1}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\scriptsize\color{Ochre}#1\hskip 2.6mm}\hfil}\kern\dp\strutbox}}}
-\newcommand{\PrAr}[1]{\GS@flush\leavevmode\LR{\hbox{\AtKey{ar#1}}}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 2.6mm\fontsize{10}{11}\selectfont\color{Ochre}\AN{#1}}}\kern\dp\strutbox}}}
+\newcommand{\AtOnce}[1]{\ifcsname once@#1\endcsname\else\expandafter\gdef\csname once@#1\endcsname{}\AtKey{#1}\fi}% a page of the print can begin in a paragraph and again at a drawing
+\newcommand{\PrEn}[1]{\leavevmode\AtOnce{en#1}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\scriptsize\color{Ochre}#1\hskip 2.6mm}\hfil}\kern\dp\strutbox}}}
+\newcommand{\PrAr}[1]{\GS@flush\leavevmode\LR{\hbox{\AtOnce{ar#1}}}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 2.6mm\fontsize{10}{11}\selectfont\color{Ochre}\AN{#1}}}\kern\dp\strutbox}}}
 % notes: each column counts its own
 \newcommand{\EnNote}[1]{\footnote{#1}}
 \newcommand{\ArNote}[1]{\GS@flush\begingroup\stepcounter{footnote}\xdef\Ar@n{\arabic{footnote}}\hbox{\raise.75ex\hbox{\fontsize{9}{9}\selectfont\GS@rtlfalse\AN{\Ar@n}}}\insert\footins{\interlinepenalty\interfootnotelinepenalty\splittopskip\footnotesep\splitmaxdepth\dp\strutbox\floatingpenalty\@MM\hsize\columnwidth\@parboxrestore\ARset\fontsize{10.5}{15.5}\selectfont\rule\z@\footnotesep\noindent\beginR\strut\hbox{\AN{\Ar@n}}\ \ #1\GS@flush\strut\par}\endgroup}

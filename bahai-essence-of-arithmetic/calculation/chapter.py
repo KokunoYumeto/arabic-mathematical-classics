@@ -17,6 +17,8 @@ for N in range(1, 53):
     f = next(g for g in fac if abs(g.eval(lo[0])) < 1e-15); d = f.degree()
     R = resolvent(-(9+2*N), -2*N, N*N); easy = d <= 2 or (d == 4 and any(g.degree() == 1 for g, _ in R.factor_list()[1]))
     if easy: ok.append((N, str(f.as_expr())))
+for N in (1, 5, 7, 8, 20):      # squaring lets in a second root; only the one with p^2+p<n will do
+    R = sorted(float(sp.re(r)) for r in sp.Poly(p**4-(9+2*N)*p**2-2*N*p+N*N, p).nroots() if abs(sp.im(r)) < 1e-12 and sp.re(r) > 0); print('   n =', N, 'positive roots', ['%.4f%s' % (r, '' if r*r+r < N else ' (false)') for r in R], 'a second one below 5 while n < 30-10*sqrt5 = %.4f' % (30-10*5**.5))
 print('   whole numbers up to 52 for which square roots are enough:', ok); q = sp.N(5 - sp.sqrt(25 - sp.Poly(p**4-69*p**2-60*p+900, p).nroots()[0]**2)); print('   30: roots p', [sp.N(r, 8) for r in sp.Poly(p**4-69*p**2-60*p+900, p).nroots()], 'resolvent', sp.factor_list(resolvent(-69, -60, 900).as_expr())[1])
 print('3. roots of a^4-20a^2+a+95:', [sp.N(r, 8) for r in sp.Poly(a**4-20*a**2+a+95, a).nroots()], 'resolvent', sp.factor_list(resolvent(-20, 1, 95).as_expr())[1])
 print('7. s^2+t^2=(st-4)^2 with x=(st-4)/2: u^2-(x^2+x+2) =', sp.factor(sp.expand(((s+t)/2)**2 - (((s*t-4)/2)**2 + (s*t-4)/2 + 2)) - sp.Rational(1, 4)*(s**2+t**2-(s*t-4)**2)), '; v^2-(x^2-x-2) =', sp.factor(sp.expand(((s-t)/2)**2 - (((s*t-4)/2)**2 - (s*t-4)/2 - 2)) - sp.Rational(1, 4)*(s**2+t**2-(s*t-4)**2)))
@@ -46,5 +48,5 @@ def back(P):
 G = (F(-1), F(8)); print('   (-1,8) leads to', back(G), '; points left out:', [(A, B) for A in range(-9, 200) for B in range(-4000, 4001) if B*B == A*(A+9)*(A-7) and (A == 0 or back((F(A), F(B))) is None)])
 M = {}; Q = None
 for k in range(1, 41): Q = add(Q, G); M[k] = back(Q); M[-k] = back((Q[0], -Q[1]))
-Q3 = add(add(G, G), G); print('   three times:', Q3); pos = sorted({z for z in M.values() if z and z > 0}, key=lambda z: z.denominator); print('   positive ones among 80 multiples:', len(pos), [str(z) for z in pos[:4]], ['%.4f' % z for z in pos[:6]])
+Q3 = add(add(G, G), G); print('   twice:', add(G, G), 'three times:', Q3); pos = sorted({z for z in M.values() if z and z > 0}, key=lambda z: z.denominator); print('   positive ones among 80 multiples:', len(pos), [str(z) for z in pos[:4]], ['%.4f' % z for z in pos[:6]])
 print('   nearest to 34/15 among them:', sorted('%.6f' % z for z in pos if z != F(34, 15) and abs(z - F(34, 15)) < .4))

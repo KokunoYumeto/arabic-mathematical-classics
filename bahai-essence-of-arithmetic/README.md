@@ -1,12 +1,12 @@
 # بهاء الدين العاملي · Bahāʾ al-Dīn al-ʿĀmilī, *The Essence of Arithmetic* (خلاصة الحساب, before 1586)
 
-> **How the English was checked.** Claude Opus 5.6 (effort max) made it from the Arabic in January 2027. The Arabic had been settled before from the print of 1843, two old manuscripts, and the commentary of the author's pupil. Seven other readers then went through the English: two beside the Arabic, one beside the German, the French, and the English summary, and three beside the Turkish (Claude Opus 5.6, effort high), and one for the calculations in the notes and the proofs (Claude Opus 5.6, effort max). Into four of the copies eight mistakes each had been put on purpose, to measure how closely they were read, and all 32 were found. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
+> **How the English was checked.** Claude Opus 5.6 (effort max) made it from the Arabic in January 2027. The Arabic had been settled before from the print of 1843, two old manuscripts, and the commentary of the author's pupil. Seven other readers then went through the English: two beside the Arabic, one beside the German, the French, and the English summary, and three beside the Turkish (Claude Opus 5.6, effort high), and one for the calculations in the notes and the proofs (Claude Opus 5.6, effort max). Into four of the copies eight mistakes each had been put on purpose, to measure how closely they were read, and all 32 were found. The chapter on the seven problems was written anew after that, and with all new and changed notes it was read once more, with five more hidden mistakes, which were found as well. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues).
 
 [PDF, Arabic and English](../bahai-essence-of-arithmetic-ar-en.pdf), 88 pages
 
 Is one a number? How does one test a long multiplication in a moment? How high is a mountain, and how deep is a basin in which a spear leans over? Bahāʾ al-Dīn al-ʿĀmilī (1547–1621), jurist, poet, and mathematician in Isfahan, put the whole art of reckoning into a small book, from adding to equations of the second degree. Students from Istanbul and Cairo to India learned from it until the nineteenth century. At the end he sets down seven problems on which, he says, the sages had spent their thoughts in vain. One of them asks for a cube that is the sum of two cubes, half a century before Fermat wrote his famous remark about it.
 
-Here the book is complete in Arabic and English, with 184 notes (six of them after notes that the author himself wrote in the margin), a glossary of 104 words, all calculations set as in the old print, drawings after an old manuscript, and a chapter on what is known of the seven problems today, with proofs.
+Here the book is complete in Arabic and English, with 183 notes (six of them after notes that the author himself wrote in the margin), a glossary of 104 words, all calculations set as in the old print, drawings after an old manuscript, and a chapter on what is known of the seven problems today, with proofs.
 
 Some places to begin with:
 
@@ -33,7 +33,7 @@ G. H. F. Nesselmann published the Arabic with a German translation and notes ([B
 | [passages.tsv](passages.tsv) | the 162 passages: number, pieces of the working text, Arabic, English. `@figure:…` stands where a calculation or a drawing stands |
 | [arabic.tsv](arabic.tsv) | the Arabic text in its 237 pieces, with the pages of the prints of 1843 and 1812 |
 | [figures/figures.py](figures/figures.py) | the 22 calculations and drawings |
-| [notes.tsv](notes.tsv) | 184 notes, each with the words on which it hangs |
+| [notes.tsv](notes.tsv) | 183 notes, each with the words on which it hangs |
 | [readings.tsv](readings.tsv) | 71 places where our text differs from the print of 1843, with the witnesses |
 | [manuscripts/](manuscripts/) | what two manuscripts of Columbia University have at every place where they differ from the print, and the wrong words that had been put into the readers' copies |
 | [glossary.tsv](glossary.tsv) | 104 words |

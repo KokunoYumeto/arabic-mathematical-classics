@@ -10,7 +10,7 @@ Mathematics and astronomy that was written in Arabic: whole books, in Arabic and
 
 | Book | Read it |
 |---|---|
-| **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 192 pages<br>[English](tusi-cutting-figure-en.pdf), 121 pages<br>on Hexagon: [2612.10088](https://hexagonmath.org/abs/2612.10088)<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
+| **كتاب الشكل القطاع**<br>Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260) | [Arabic and English](tusi-cutting-figure-ar-en.pdf), 193 pages<br>[English](tusi-cutting-figure-en.pdf), 121 pages<br>on Hexagon: [2612.10088](https://hexagonmath.org/abs/2612.10088)<br>[the text as data, the sources, and how it was made](tusi-cutting-figure/) |
 | **القانون المسعودي**<br>al-Bīrūnī, *The Canon of Masʿūd* (about 1030) | [Arabic and English](biruni-canon-of-masud-ar-en.pdf), 1,293 pages<br>[English](biruni-canon-of-masud-en.pdf), 758 pages<br>[the text, all tables, and the drawings as data, the sources, and how it was made](biruni-masudi-canon/) |
 | **الرسالة المحيطية**<br>Jamshīd al-Kāshī, *The Treatise on the Circumference* (1424) | [Arabic and English](kashi-circumference-ar-en.pdf), 133 pages<br>[the text and all tables as data, the programs, and how it was made](kashi-circumference/) |
 

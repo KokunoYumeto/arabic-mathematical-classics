@@ -169,7 +169,7 @@ def body(back):
                 for r0 in (0, 4):
                     f = lambda C, k, sep: sep.join(C[r0 + q][k] for q in (1, 2, 3)); e = [re.sub(r' We call', '. We call', f(E, k, ' '), count=1) + '.' for k in (0, 1)]; a = [f(A, k, ' ') for k in (0, 1)]
                     out.append(r'\RowC{\hbox to\hsize{\vtop{\hsize=39mm\ENpar{\footnotesize %s%s}}\hfil\vtop{\hsize=39mm\ENpar{\footnotesize %s}}}}{\hbox to\hsize{\vtop{\hsize=38mm\ARpar{\fontsize{11}{16}\selectfont %s}}\hfil\vtop{\hsize=38mm\ARpar{\fontsize{11}{16}\selectfont %s%s}}}}' % (pe, en(e[0]), en(e[1]), ar(a[1]), pa, ar(a[0])))
-            elif u == 490: out.append(r'\Wide{\centerline{%s}}{\centerline{%s}}' % (tab(b, 'e'), tab(b, 'a')))
+            elif u == 490: out.append(r'\WideP{\centerline{%s}}{\centerline{%s}}' % (tab(b, 'e'), tab(b, 'a')))
             else: out.append(r'\RowC{\vskip 3pt\noindent %s\FigE{%s}\vskip 3pt}{\vskip 3pt\noindent %s\FigA{%s}\vskip 3pt}' % (r'\strut ' + pe + r'\par\nobreak\vskip-\baselineskip ' if pe else '', tab(b, 'e'), r'\strut ' + pa + r'\par\nobreak\vskip-\baselineskip ' if pa else '', tab(b, 'a')))
         i += 1
     print('pages of the print without a mark:', [p for p in ('T%03d' % n for n in range(2, 158)) if p not in seen]); return out, chap
@@ -189,7 +189,7 @@ def figures(U, at):
         c = [(r'\CapE{%s}{\LatFig{%d}}' % (CAP[u][0], u), r'\CapA{%s}{\ArFig{%d}}' % (CAP[u][1], u)) if u in CAP else (r'\vtop{\kern0pt\hbox{\LatFig{%d}}}' % u, r'\vtop{\kern0pt\hbox{\ArFig{%d}}}' % u) for u in us]
         W = sum(D[str(u)]['w'] for u in us) + 2; c = [(r'\vtop{\kern0pt\hbox{\scalebox{%.3f}{\LatFig{%d}}}}' % (79 / W, u), r'\vtop{\kern0pt\hbox{\scalebox{%.3f}{\ArFig{%d}}}}' % (79 / W, u)) for u in us] if W > 79 else c
         out.append(r'\RowC{\vbox{\vskip 2pt %s\hbox to\hsize{\hfil %s\hfil}\vskip 2pt}}{\vbox{\vskip 2pt %s\hbox to\hsize{\hfil %s\hfil}\vskip 2pt}}' % (mark(e) + he, r'\hfil '.join(x[0] for x in c), mara(a) + ha, r'\hfil '.join(x[1] for x in c[::-1])))
-    if U == [690]: return [r'\Wide{\centerline{\LatFig{690}}}{\centerline{\ArFig{690}}}']
+    if U == [690]: return [r'\Wide{\centerline{\scalebox{.91}{\LatFig{690}}}}{\centerline{\scalebox{.91}{\ArFig{690}}}}']
     def wide(us, he=''):        # the row of the book in English alone: 138 mm
         e = next((at[u][0] for u in us if u in at), ''); c = [r'\CapE{%s}{\LatFig{%d}}' % (CAP[u][0], u) if u in CAP else r'\vtop{\kern0pt\hbox{\LatFig{%d}}}' % u for u in us]
         alone.append(r'\RowC{\vbox{\vskip 2pt %s\hbox to\hsize{\hfil %s\hfil}\vskip 2pt}}{}' % (mark(e) + he, r'\hfil '.join(c)))

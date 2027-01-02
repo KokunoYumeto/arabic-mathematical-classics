@@ -1,6 +1,6 @@
 # كتاب الشكل القطاع · Naṣīr al-Dīn al-Ṭūsī, *On the Cutting Figure* (1260)
 
-**[بالعربية](README.ar.md)** · [PDF, Arabic and English](../tusi-cutting-figure-ar-en.pdf), 192 pages · [PDF, English](../tusi-cutting-figure-en.pdf), 121 pages
+**[بالعربية](README.ar.md)** · [PDF, Arabic and English](../tusi-cutting-figure-ar-en.pdf), 193 pages · [PDF, English](../tusi-cutting-figure-en.pdf), 121 pages
 
 Al-Ṭūsī finished this book on 21 Jumādā I 658 (4 May 1260). Book One is about compound ratios. Book Two goes through the forms of the figure of four lines in the plane, its claims, and their proofs. Book Three prepares the step to the sphere and shows how the sides and angles of plane triangles are found. Book Four proves the claims on the sphere. Book Five has what the moderns, as he calls them, put in place of the figure around the year 1000: the sine theorem and the rule of tangents, with the proofs of several authors, and then the solution of all triangles on the sphere. After the end come a drawing with words along its arcs and a piece from a book by Thābit ibn Qurra.
 

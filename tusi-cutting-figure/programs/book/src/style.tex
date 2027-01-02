@@ -41,6 +41,7 @@
 \newcommand{\Row}[2]{\ENpar{#1}\vskip\RowGap\ifBoth\switchcolumn\ARpar{#2}\vskip\RowGap\switchcolumn*\fi}
 \newcommand{\RowR}[2]{\ENpar{#1}\vskip\RowGap\ifBoth\switchcolumn{\ARset\leftskip=0pt plus 4em\noindent\beginR\strut#2\GS@flush\strut\par}\vskip\RowGap\switchcolumn*\fi}
 \newcommand{\RowC}[2]{#1\vskip\RowGap\ifBoth\switchcolumn #2\vskip\RowGap\switchcolumn*\fi}                       % anything set by itself
+\newcommand{\WideP}[2]{\ifBoth\end{paracol}\clearpage#1\par\vskip 14pt #2\par\vskip 10pt\begin{paracol}{2}\else#1\par\vskip 8pt\fi}% two large tables on a page of their own: after footnotes in two columns TeX does not see how much room is left
 \newcommand{\Wide}[2]{\ifBoth\end{paracol}\vskip 12pt#1\par\vskip 8pt #2\par\vskip 8pt\begin{paracol}{2}\else#1\par\vskip 8pt\fi}
 % headings: {level}{key}{outline}{English}{English title}{Arabic}{Arabic title}
 \newcommand{\HeadB}[7]{\ifBoth\end{paracol}\fi\par\ifdim\pagetotal>.55\textheight\clearpage\else\vskip 26pt\fi\Drop{#2}{0}{#3}\Rule\vskip 9pt\ifBoth\begin{paracol}{2}\fi

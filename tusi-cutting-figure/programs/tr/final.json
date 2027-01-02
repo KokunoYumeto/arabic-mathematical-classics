@@ -4105,7 +4105,13 @@
 "line": 15,
 "ar": "(4) كل مثلث يكون احد اضلاعه ربعا والباقيان اصغر منه كانت الزاوية الموترة بالربع منفرجة والاخريان حادتان واقطاب الاضلاع خارجة من المثلث ولنقدم على بيانه مقدمة هى ان نقول كل زاوية قائمة او حادة كان ضلعاها اصغر من الربع فوترها ايضا اصغر من الربع فلتكن زاوية [ABG] قائمة وكل واحد من [AB] [BG] اقل من الربع ونرسم وتر [AG] فنقول هو ايضا اقل منه",
 "en": "(4) In every triangle with one side a quarter and the other two smaller, the angle subtended by the quarter is obtuse, the other two angles are acute, and the poles of the sides lie outside the triangle. Before proving this, let us state a lemma: whenever both sides of a right or acute angle are smaller than a quarter, the side subtending it is also smaller than a quarter. Let angle [ABG] be right and each of [AB] and [BG] less than a quarter. Draw the subtending side [AG]. We say that it too is less than a quarter.",
-"notes": []
+"notes": [
+[
+"",
+"The French of 1891 says “inside” here (p. 122), but its own proof puts them outside, as al-Ṭūsī does.",
+"the poles of the sides lie outside the triangle"
+]
+]
 },
 {
 "u": 445,
@@ -5785,7 +5791,13 @@
 "line": 7,
 "ar": "اعلم ان جماعة من الافاضل طعنوا فى هذا الشكل بسبب فرط تزايد اظلال قسى تزيد على ثمن الدور وتزيد تلك الاظلال ضرورة على نصف القطر لان ظل ثمن الدور يساوى نصف القطر واذا وضعت الاظلال فى جداول تتزايد قسيها بمقادير متساوية صارت مقادير ما بين سطورها من الاظلال بعد الثمن متزايدة تزايدا فاحشا ولذلك لم يبق ثقة باخذ الاظلال فيها بتعديل ما بين السطرين المعهود فى سائر الجداول ¶واذا انصفنا من انفسنا لم يجب ان نحكم بالقدح فى هذا الشكل من هذه الجهة لان اخذ الاظلال ليس بواجب ان يكون من الجداول ومع هذا فلنا ان نعمل بهذا الشكل فى جميع الاظلال مع الاقتصار على معرفة اظلال ثمن الدور فقط فان للاظلال خواص دون الجيوب من جهتها يقوم البعض منها مقام البعض الآخر وقد ذكرنا طرفا من ذلك فى صدر هذا الفصل والآن نبين كيف يعمل بجميع الاظلال مع الاختصار على معرفة اظلال ما ينقص عن ثمن الدور",
 "en": "Some distinguished scholars, you should know, have objected to this figure because the shadows of arcs greater than an eighth of the circle increase too rapidly. Those shadows are necessarily greater than the radius, since the shadow of an eighth of the circle equals the radius. When the shadows are put into tables in which the arcs increase by equal amounts, the differences between successive rows of shadows beyond the eighth increase at an excessive rate. So we can no longer count on getting the shadows by interpolating between the two rows in the usual way, as in other tables.\nBut if we are fair, we need not count this against the figure, since shadows do not have to be taken from tables. Even so, we can work with this figure for all shadows while knowing only the shadows for an eighth of the circle. Shadows have properties that sines do not, and these allow some shadows to stand in for others. We mentioned some of this at the beginning of the chapter. Now we will show how to work with all shadows while knowing only the shadows of arcs shorter than an eighth of the circle.",
-"notes": []
+"notes": [
+[
+"",
+"Carathéodory read “the arcs” for “ourselves” and translated: if we divide the arcs into two classes (p. 181).",
+"But if we are fair, we need not count this against the figure"
+]
+]
 },
 {
 "u": 622,
@@ -6434,9 +6446,20 @@
 "kind": "p",
 "page": "T155",
 "line": 2,
-"ar": "فان اطلق لنا ان نأتى ببرهان لما اراد بطلميوس ان يبرهنه من الشكل القطاع من حيث شآء فقد استخرجنا له برهانا اقرب واشمل من برهان بطلميوس لا يحوج الى براهينه له ولا الى شى من الاربع المقدمات التى قدمها من اجله ويعم جميع اقسامه فى باب واحد على جهة التركيب وباب على جهة التفصيل فقط ¶ونقدم لذلك اولا هذه المقدمة دآئرتا [ABGD] [AEGW] من العظام التى فى الكرة وقد تقاطعا على [A] [G] وفصل من دائرة [AEGW] قوسان كل واحدة منهما اقل من نصف دائرة وهما [AE] [AZ] واخرج من نقطتى [E] [Z] عمودان على سطح دائرة [ABGD]",
+"ar": "فان اطلق لنا ان نأتى ببرهان لما اراد بطلميوس ان يبرهنه من الشكل القطاع من حيث شئنا فقد استخرجنا له برهانا اقرب واشمل من برهان بطلميوس لا يحوج الى براهينه له ولا الى شى من الاربع المقدمات التى قدمها من اجله ويعم جميع اقسامه فى باب واحد على جهة التركيب وباب على جهة التفصيل فقط ¶ونقدم لذلك اولا هذه المقدمة دآئرتا [ABGD] [AEGW] من العظام التى فى الكرة وقد تقاطعا على [A] [G] وفصل من دائرة [AEGW] قوسان كل واحدة منهما اقل من نصف دائرة وهما [AE] [AZ] واخرج من نقطتى [E] [Z] عمودان على سطح دائرة [ABGD]",
 "en": "If we are free to prove by any method what Ptolemy set out to prove about the cutting figure, we have worked out a proof that is more direct and more general than Ptolemy’s. It requires neither his proofs of the figure nor any of the four lemmas he set out for it. It covers all the cases in just one section for composition and one for separation.\nFirst we set out this lemma. Let [ABGD] and [AEGW] be great circles of the sphere meeting at [A] and [G]. Mark off two arcs on circle [AEGW], each shorter than a semicircle, namely [AE] and [AZ]. Draw two perpendiculars from points [E] and [Z] to the plane of circle [ABGD].",
-"notes": []
+"notes": [
+[
+"",
+"What follows stands almost word for word in Thābit’s treatise on the cutting figure, which is extant as a whole. We have read it beside the Latin of Gerard of Cremona (twelfth century). Richard Lorch published the Arabic with an English translation in 2001.",
+"If we are free to prove by any method"
+],
+[
+"",
+"Gerard’s Latin has “nearer and easier” (*propinquiorem et leviorem*). In Arabic that is *ashal*, which differs from the *ashmal*, “more general”, of the print in little more than dots.",
+"more direct and more general than Ptolemy’s"
+]
+]
 },
 {
 "u": 693,
@@ -6452,13 +6475,13 @@
 "kind": "p",
 "page": "T155",
 "line": 10,
-"ar": "فاقول ان نسبة جيب قوس [AE] الى جيب قوس [AZ] كنسبة العمود الخارج من [E] الى العمود الخارج من [Z] ¶برهانه ان الفصل المشترك للدائرتين قطر لهما ونخرج من نقطتى [E] [Z] عمودين على [AG] وهما [EH] [ZT] فان كانا عمودين ايضا على سطح دائرة [ABGD] فقد تبين ما اردنا لانهما جيبا قوس [AE] [AZ] ¶وان لم يكونا كذلك اخرجنا من نقطتى [E] [Z] عمودين على سطح دائرة [ABGD] وهما [EK] [ZL] فيكونان متوازيين و [EH] [ZT] ايضا متوازيان فزاويتا [HEK] [TZL] متساويتان وزاويتا [EKH] [ZLT] قائمتان فمثلثا [EHK] [ZTL] متشابهان فنسبة [EH] الى [ZT] اعنى نسبة جيب [AE] الى جيب [AZ] كنسبة عمود [EK] الى عمود [ZL] وبمثله نبين ان كان احد القوسين من جهة [G] او الى جهة [W] وذلك ما اردناه ¶واذ بينا هذه المقدمة فليتقاطع فيما بين قوسى [AB] [BG] قوسا [AD] [GE] على [W] اقول فنسبة جيب [AB] الى جيب [BE] مؤلفة من نسبة جيب [AD] الى ⟨جيب⟩ [DW] ومن نسبة جيب [GW] الى جيب [GE]",
-"en": "I say that the ratio of the sine of arc [AE] to the sine of arc [AZ] is the ratio of the perpendicular from [E] to the perpendicular from [Z].\nProof: The line the two planes have in common is a diameter of both circles. Draw perpendiculars from points [E] and [Z] to [AG], namely [EH] and [ZT]. If these are also perpendicular to the plane of circle [ABGD], we have what we wanted, since they are the sines of arcs [AE] and [AZ].\nIf they are not, draw perpendiculars from points [E] and [Z] to the plane of circle [ABGD], namely [EK] and [ZL]. These are parallel, and [EH] and [ZT] are parallel too. So angles [HEK] and [TZL] are equal, and angles [EKH] and [ZLT] are right. The triangles [EHK] and [ZTL] are therefore similar. So the ratio of [EH] to [ZT], that is, the ratio of the sine of [AE] to the sine of [AZ], is the ratio of the perpendicular [EK] to the perpendicular [ZL]. The same proof works if one of the two arcs lies on the side toward [G] or toward [W]. That is what we wanted.\nNow that we have proved this lemma, let arcs [AD] and [GE] cut one another at [W] between arcs [AB] and [BG]. I say that the ratio of the sine of [AB] to the sine of [BE] is compounded of the ratio of the sine of [AD] to ⟨the sine of⟩ [DW] and the ratio of the sine of [GW] to the sine of [GE].",
+"ar": "فاقول ان نسبة جيب قوس [AE] الى جيب قوس [AZ] كنسبة العمود الخارج من [E] الى العمود الخارج من [Z] ¶برهانه ان الفصل المشترك للدائرتين قطر لهما ونخرج من نقطتى [E] [Z] عمودين على [AG] وهما [EH] [ZT] فان كانا عمودين ايضا على سطح دائرة [ABGD] فقد تبين ما اردنا لانهما جيبا قوس [AE] [AZ] ¶وان لم يكونا كذلك اخرجنا من نقطتى [E] [Z] عمودين على سطح دائرة [ABGD] وهما [EK] [ZL] فيكونان متوازيين و [EH] [ZT] ايضا متوازيان فزاويتا [HEK] [TZL] متساويتان وزاويتا [EKH] [ZLT] قائمتان فمثلثا [EHK] [ZTL] متشابهان فنسبة [EH] الى [ZT] اعنى نسبة جيب [AE] الى جيب [AZ] كنسبة عمود [EK] الى عمود [ZL] وبمثله نبين ان كان احد القوسين من جهة [GA] الى جهة [W] وذلك ما اردناه ¶واذ بينا هذه المقدمة فليتقاطع فيما بين قوسى [AB] [BG] قوسا [AD] [GE] على [W] اقول فنسبة جيب [AB] الى جيب [BE] مؤلفة من نسبة جيب [AD] الى ⟨جيب⟩ [DW] ومن نسبة جيب [GW] الى جيب [GE]",
+"en": "I say that the ratio of the sine of arc [AE] to the sine of arc [AZ] is the ratio of the perpendicular from [E] to the perpendicular from [Z].\nProof: The line the two planes have in common is a diameter of both circles. Draw perpendiculars from points [E] and [Z] to [AG], namely [EH] and [ZT]. If these are also perpendicular to the plane of circle [ABGD], we have what we wanted, since they are the sines of arcs [AE] and [AZ].\nIf they are not, draw perpendiculars from points [E] and [Z] to the plane of circle [ABGD], namely [EK] and [ZL]. These are parallel, and [EH] and [ZT] are parallel too. So angles [HEK] and [TZL] are equal, and angles [EKH] and [ZLT] are right. The triangles [EHK] and [ZTL] are therefore similar. So the ratio of [EH] to [ZT], that is, the ratio of the sine of [AE] to the sine of [AZ], is the ratio of the perpendicular [EK] to the perpendicular [ZL]. The same proof works if one of the two arcs lies on the side of [GA] toward [W]. That is what we wanted.\nNow that we have proved this lemma, let arcs [AD] and [GE] cut one another at [W] between arcs [AB] and [BG]. I say that the ratio of the sine of [AB] to the sine of [BE] is compounded of the ratio of the sine of [AD] to ⟨the sine of⟩ [DW] and the ratio of the sine of [GW] to the sine of [GE].",
 "notes": [
 [
 "",
-"Toward [W]: in the other half of the circle, beyond the diameter [AG].",
-"lies on the side toward [G] or toward [W]"
+"In the other half of the circle, beyond the diameter [AG]. So the French, and Gerard’s Latin: “if one of the two arcs is on the side of [AW].” The print has “on the side of [G] or toward [W]”.",
+"lies on the side of [GA] toward [W]"
 ]
 ]
 },

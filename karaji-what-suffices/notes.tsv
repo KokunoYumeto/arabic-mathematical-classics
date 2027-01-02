@@ -1,0 +1,186 @@
+passage	words of the English	note
+2	Fakhr al-Mulk, the vizier of viziers	Abū Ghālib Muḥammad ibn ʿAlī ibn Khalaf governed Iraq for the Buyid kings. He came to Baghdad in the year 401 of the Hijra (1010/11) and was then given the title Fakhr al-Mulk, “glory of the kingdom” (Ibn al-Jawzī, *al-Muntaẓam*, year 401). Ibn al-Athīr, who tells under the year 406 (1015/16) how he was seized and put to death, calls him *kāfī*, an able man. The same word, “what suffices,” is the title of this book.
+3	Aḥmad ibn ʿAlī al-Battī	The name is vocalized on leaf 8 of the manuscript and leaves no doubt. Hochheim read “Albustî”. Aḥmad ibn ʿAlī al-Battī was a secretary of the caliph al-Qādir, head of his news and post office, and a man of letters. Fakhr al-Mulk favored him, and the biographers tell stories of his wit. He died on Monday, February 14, 1015 (21 Shaʿbān 405; al-Khaṭīb, *Tārīkh Baghdād*). Yāqūt and Ibn al-Jawzī have the year 403, but the day of the week fits 405. Al-Karajī prays that God may long support him, so the book was written before that day; and not before August 1010, when the year began in which the vizier received his title.
+5	they are three: ones, tens, and hundreds	So numbers are spoken, and so they were kept in the head or on the fingers. Al-Karajī writes no numerals at all, although the Indian ones had been known in Baghdad for about two hundred years. (In the manuscript a single 4 stands as a numeral, in a drawing on leaf 39v.)
+10	those say who do not hold that the unit can be divided	Two schools. For the one a number is a multitude of units, and a unit has no parts; this is how Euclid speaks (*Elements* VII). For the other the unit can be divided, and then multiplication has to be explained by a ratio: \(x:a=b:1\). This second definition also covers the multiplication of fractions.
+12	by the number of knots of the multiplier	The “knots” of 30 are 3, those of 200 are 2. The word comes from reckoning on the fingers, where a number is shown by bending or “knotting” them.
+14	six thousand thousand thousand thousand	\(200{,}000{,}000\times30{,}000=6{,}000{,}000{,}000{,}000\).
+21	take 1,000, because the relating was to the thousand	\(125\cdot84=\frac{125}{1000}\cdot84\cdot1000=\frac18\cdot84\cdot1000\). For everything that follows one has to know quickly what part one number is of another. This is “relating”, the heart of the book (chapters 14 to 27).
+24	333 and a third to 1,000, which is a third	\(12{,}833\tfrac13=12{,}500+333\tfrac13\), an eighth of 100,000 and a third of 1,000.
+29	take away from it the square of half the difference	\(ab=\left(\frac{a+b}2\right)^2-\left(\frac{a-b}2\right)^2\), Euclid’s *Elements* II 5. It comes back in passage 314.
+31	take 44 three times	\(33\cdot44=10\,(3\cdot44+4\cdot3)+3\cdot4\).
+34	the 2 excepted by the 3 added, 6 taken away	\((50+3)(50-2)=2{,}500+150-100-6\). The rule of signs is applied here to plain numbers; in passage 284 it is stated for algebra.
+35	because this is to be taken away	The answer, which he does not give, is \(10{,}000+6-300-200=9{,}506\).
+37	one and two fifths and a fifth of a fifth	\(36:25=1+\frac25+\frac1{25}\) and \(25:36=\frac23+\frac1{36}\). The answer is 900 both times.
+39	the multiplication is right	Casting out nines proves a mistake, but it does not prove that a result is right: two digits that have changed places, as in 246,240 for 246,420 (passage 17), leave the same remainder. The balance with eleven (passage 40) finds this mistake.
+42	Those that have a name in Arabic are nine	*Niṣf*, *thulth*, *rubʿ*, and so on to *ʿushr*. Beyond the tenth there are only “parts of eleven”, “parts of thirteen”. Whoever reckons in speech therefore tries to build every fraction out of these nine, by adding and by annexing: a seventh of an eighth, a third of a tenth. How to do it with the fewest words is the subject of chapters 14 to 27.
+44	The dirham is 12 carats	The parts of the dirham and of the dinar have the same names but are not the same: the dirham has 48 grains, the dinar 60, and the dirham 12 carats, the dinar 20. Ten dirhams weigh as much as seven dinars, so a dinar weighs \(1\frac37\) dirhams and a dirham \(\frac12+\frac15\) of a dinar. The *ʿashīr* of the dirham, a 60th, is a unit of reckoning.
+44	24 ounces or 40 *istār*	The ounce is \(7\frac12\) *mithqāl*, the *istār* \(4\frac12\).
+45	the number of *mithqāl* of the *raṭl* by the number of its ounces	The *raṭl* is half a *manā*, 90 *mithqāl* or 12 ounces. Both ways give \(7\frac12\) *mithqāl* to the ounce; and a seventh of a dirham is \(6\frac67\) grains.
+51	take the smaller away from the larger again and again	The method of Euclid, *Elements* VII 1 and 2. In passage 52 the remainders are 22, 14, 8, 6, 2.
+56	This is the smallest number out of which the nine fractions come out whole	\(2{,}520=2^3\cdot3^2\cdot5\cdot7\).
+58	Look for this as was said before	The answer is 180: its fifth, 36, has a sixth, and its quarter, 45, has a ninth.
+59	Another Way	This chapter and the end of the one before it stand in the manuscript in the middle of chapter 20 (leaves 17v to 19r), where they interrupt a sentence. A leaf had come loose in the copy from which our copyist worked. The chapters were numbered only afterward, by a reader; that is why number 21 stands here (Hochheim).
+62	the sort of size that two amounts of one kind have, each beside the other	Euclid’s definition of ratio (*Elements* V, definition 3). To relate \(a\) to \(b\) means to find \(a:b\), and “what comes out” times \(b\) is \(a\).
+63	first, second, and shared	He uses these words in a way of his own. “First” are the primes above 7. “Second” must be the numbers that have no prime factors but 2, 3, 5, and 7, so that every part of them can be said with the nine fractions. “Shared” is a first number times a second one. Products of first numbers alone, such as 121, he leaves out.
+63	none is below ten or equal to it	So the manuscript, but 52 has a half and a quarter. He must mean that not all of its fractions are below ten; perhaps a word has dropped out.
+66	120, from multiplying 3 by 4 and then the result by 10	If \(N=3\cdot4\cdot10\), then \(3:N=\frac14\cdot\frac1{10}\): a factor is related by the fractions named after the other factors. This is the key to everything that follows.
+70	a quarter of a third of a seventh of a tenth	\(\frac{6\cdot2\cdot3}{6\cdot7\cdot8\cdot9\cdot10}=\frac14\cdot\frac13\cdot\frac17\cdot\frac1{10}\).
+74	one of the two pieces is 72	So \(\frac{1000}{30240}=\frac{720+280}{30240}=\frac16\cdot\frac17+\frac12\cdot\frac16\cdot\frac19\).
+75	related by a third of a tenth	\(\frac{1008}{30240}=\frac13\cdot\frac1{10}\).
+78	have the same number of letters	He counts not only words but even letters. The best answer is the shortest one to say.
+83	put a sixth in its place	\(\frac17+\frac16\cdot\frac17=\frac16\); in general \(\frac1n+\frac1{(n-1)n}=\frac1{n-1}\), and \(\frac1n+\frac2{(n-2)n}=\frac1{n-2}\).
+86	955, related to what comes from multiplying 42 by 60	\(\left(22+\frac57+\frac1{42}\right):60=955:2520=191:504\).
+87	they are a seventh, an eighth, and a ninth	\(191=56+63+72\) and \(504=7\cdot8\cdot9\), so \(\frac{191}{504}=\frac19+\frac18+\frac17\). The answer has only three words.
+90	the ancients made relating to 60 a model	The sixtieths come from Babylon; the Greek and the Arab astronomers reckoned with them. Sixty can be divided by 2, 3, 4, 5, 6, and 10, and these are the six fractions that he means.
+91	the half of six is half a tenth of 60	Six is a tenth of 60, so three, the half of six, is half a tenth.
+92	twelve ninths	\(1\frac13:60=12:540=\frac15\cdot\frac19\).
+93	24 ninths to what comes from multiplying 9 by 60	The 540 are ninths too: \(24:540=2:45=\frac25\cdot\frac19\).
+96	The sixth is not related together with any of the whole numbers	That is, no \(n+\frac16\) gives one fraction of two words such as “a fifth of a ninth”. If one allows “five eighths of a ninth”, there is one exception, \(4\frac16\). For the eighth (passage 98) it is \(13\frac18\), “seven eighths of a quarter”, and for seven ninths (passage 99) \(7\frac79\), “seven ninths of a sixth”, and \(17\frac79\), “eight ninths of a third”.
+103	whose denominators add up to a number that is related by one fraction	\(\frac1m+\frac1n=\frac{m+n}{mn}\). Divided by 60 this is \(\frac{m+n}{60}\cdot\frac1m\cdot\frac1n\), and the first factor is one of the nine fractions when \(m+n\) is 6, 10, 12, or 15.
+104	by a fifth of a fifth of a seventh	\(\left(\frac15+\frac17\right):60=\frac{12}{60}\cdot\frac1{35}\).
+105	15 of the 56 parts of one part of the 60 parts of one	Here the 60 is taken as the whole: \(\left(\frac17+\frac18\right):60=\frac{15}{56\cdot60}=\frac1{4\cdot56}\).
+109	like it in brevity of the words	Eight fraction words in four terms, here as there.
+113	a third of an eighth of a ninth	\(\left(\frac14+\frac14\cdot\frac19\right):60=\frac14\cdot\frac{10}{9\cdot60}=\frac14\cdot\frac16\cdot\frac19=\frac13\cdot\frac18\cdot\frac19\).
+114	12 and two thirds, and they are a ninth and a tenth of 60	\(12\frac23=6\frac23+6\).
+121	one of the 60 has been divided into 48 parts	One is a dirham, and the 60 are 60 dirhams. A *dānaq* is a sixth of a dirham, 8 grains or 10 *ʿashīr*.
+124	a third of an eighth of an eighth of a tenth	\(1\frac78:3600=\frac1{1920}\).
+126	I have seen no book by anyone that contains this	The long exercises in relating are written for the secretaries of Baghdad and their taste. He says so openly, here and at the end of the book (passage 378).
+130	25 thirds	A third is here the 60th part of a second, a fourth the 60th part of a third, and so on.
+131	half an eighth of an eighth of an eighth of a ninth	\(\frac1{60^{10}}=\frac12\cdot\frac1{8^3}\cdot\frac1{9^5}\cdot\frac1{10^{10}}\). Twenty words have become nineteen.
+134	a seventh of a tenth and an eighth of a tenth	\(\left(1+\frac47+\frac1{28}\right):60=\frac3{112}=\frac{30}{1120}=\frac{16+14}{1120}\). Only in smaller parts, 1,120ths instead of 112ths, can the fraction be said in a few words.
+135	an eighth of an eighth and a tenth of a tenth	\(\frac{41}{1600}=\frac{25}{1600}+\frac{16}{1600}\).
+137	and this is equal to four sevenths and four ninths	\(\frac{64}{63}=\frac47+\frac49\). So \(13\frac1{63}=8\frac47+4\frac49\), and \(8\frac47\) is a seventh of 60, \(4\frac49\) two thirds of a ninth of it.
+138	35 grains and five ninths of a grain by a ninth of a ninth	The whole is again 60 dirhams of 48 grains. \(45:2880=\frac1{64}\), \(35\frac59:2880=\frac1{81}\).
+140	a seventh of a tenth and an eighth of a tenth and a ninth of a tenth	\(\frac{191}{5040}\). The number 191 has come up before, in passage 87.
+142	because each of the two has six words	\(\frac{57}{1344}=\frac13\cdot\frac18+\frac13\cdot\frac17\cdot\frac18\cdot\frac18\) and \(\frac18\cdot\frac18+\frac17\cdot\frac1{10}+\frac18\cdot\frac1{10}\): six fraction words in each.
+143	half a seventh and a third of a ninth and a quarter of a tenth	\(\frac{1009}{7560}=\frac{540+280+189}{7560}\).
+146	Of whole numbers nothing else is related to it	The list leaves out 88, two thirds of 132, and 99, a half and a quarter.
+147	what comes out is minutes	The whole is taken as one degree: \(a:b=\frac{60a}b\) minutes, and so on. So every ratio can be brought as near to the truth as one likes.
+148	take half of it; it is a sixth and a third of a seventh and an eighth of a seventh	\(\frac12\left(\frac3{14}+\frac3{12}\right)=\frac{13}{56}\). This is too much by \(\frac1{728}\).
+149	What is left after that is the answer	He calls it finer; in truth it is exact. \(\frac12\left(\frac a{n+d}+\frac a{n-d}\right)-\frac{a\,d^2}{(n-d)\,n\,(n+d)}=\frac an\); here \(a=3\), \(n=13\), \(d=1\).
+150	a sixth and half an eighth and an eighth of an eighth of a tenth	\(\frac16+\frac1{16}+\frac1{640}=0.23073\), and \(\frac3{13}=0.23077\).
+153	What comes out is the answer	\(\frac{59}{44}\cdot\frac{83}{65}=\frac{4897}{2860}\).
+155	two fifths of one was expressed by three eighths and a fifth of an eighth	\(\frac38+\frac1{40}=\frac{16}{40}=\frac25\).
+157	what comes out is grains	\(\frac{13}{60}\cdot\frac{12}{48}=\frac{156}{60}\) grains, or \(\frac{156}{48}\) *ʿashīr*. The first of the two ways is missing in the manuscript and has been supplied.
+160	a quarter of a tenth of a tenth	\(1\frac7{60}\cdot1\frac9{20}=\frac{67}{60}\cdot\frac{29}{20}=1.619\ldots\), and in his words \(1+\frac12+\frac1{10}+\frac1{60}+\frac1{400}\), which is exact.
+163	more, or three eighths and half an eighth	\(\frac37+\frac1{32}=\frac{103}{224}\), \(\frac38+\frac1{16}=\frac{98}{224}\).
+167	an amount that, when it is multiplied by the divisor, is equal to the dividend	Three definitions of division: how often, how much for one, and what must be multiplied. The ratios: \(1:b=q:a\) and \(1:q=b:a\).
+170	266 of the 627 parts of one	The two numbers share in a 19th; condensed it is 14 parts of 33. The next passage asks for this.
+177	All these problems go by the first chapter	The answers are \(\frac5{133}\) of a grain and \(4\frac{1117}{1445}\).
+178	how much gold, in the weight of dirhams	\(20:2\frac13\cdot\frac1{24}=\frac5{14}\) *mithqāl*, or \(\frac{25}{49}\) of a dirham. The second answer is \(7\frac17\) dirhams.
+180	because the fourths are as far from the thirds as the minutes are from the degrees	\(\frac5{60}\cdot\frac7{60^3}=\frac{35}{60^4}\). In passage 181 he says it once more: the numbers of the places are added. It is the rule \(60^{-m}\cdot60^{-n}=60^{-(m+n)}\).
+185	20 of the ninth place by 4 thirds	\(\frac{20}{60^9}:\frac4{60^3}=\frac5{60^6}\).
+189	163 times a fifth and a sixth, and 296 of the 308 parts of this amount	840 parts are one; a third, a seventh, and an eighth of it, taken 100 times, are 50,500 parts, and a fifth and a sixth are 308 parts.
+192	speaking and not speaking	In today’s words: rational and irrational. \(10\frac12\) is the root of \(110\frac14\).
+193	among the tens there is nothing that has a root	This is said of simple numbers: none of 10, 20, 30 to 90 is a square, but 16 and 25 are.
+194	whose balance by nine is not one or four or seven or nine	In passage 195 the signs are put to use. A square ends in 1, 4, 5, 6, 9, or 0, and casting out nines leaves 1, 4, 7, or 9 (that is, 0). The signs can only show that a number is mute: 46 has both of them and is no square.
+195	it is equal to what is left. So 256 is the root	\((200+50+6)^2\): first \(200^2\), then \(2\cdot200\cdot50+50^2\), then \(2\cdot250\cdot6+6^2\). “The nearest thing to it” must always be understood from below.
+196	11 and 9 of the 23 parts of one	\(\sqrt{a^2+r}\approx a+\frac r{2a+1}\), a little too small: 11.391 for 11.402. Al-ʿĀmilī still teaches the same rule in the sixteenth century.
+197	the greater the multiplier is, the nearer it comes to what is right	\(\sqrt n=\frac1k\sqrt{k^2n}\). With \(k=5\) the root of 130 becomes 11.40174, the true value to five figures.
+200	it is 23 and an eighth and half a sixth	The rule gives \(23\frac{10}{47}\); he takes 10 of 48, which can be said in words. The manuscript has “23 and an eighth of a sixth”, which would be ten times too little. We take it that the word “half” and the “and” before it have dropped out.
+202	it is 122 minutes	\(4°\,8′\,4″=14{,}884″=(122′)^2\).
+204	they are in proportion also alternately	The names are those of Euclid, *Elements* V, definitions 12 to 16: alternate, compound, separate, inverse, and converted ratio.
+207	never without four amounts	The rule of three. He teaches it with the words of trade and then in two ways, by multiplying and dividing or by “relating”.
+212	it is, by approximation, a tenth	It is an eleventh. The answer also counts the half *qafīz* as four *makkūk*, which are added to the one.
+212	the name of the measure that holds a *raṭl* and a quarter of a *raṭl*	A *makkūk* of 15 *raṭl* has three *kaylaja* of four *rubʿ*, so a *rubʿ* holds \(1\frac14\) *raṭl*.
+216	it is called a diameter	The Arabic has one word, *quṭr*, for the diameter of a circle and the diagonal of a four-sided figure, and he explains it for both together. We keep one word too.
+218	the bow	The “bow” is the piece of a circle between an arc and its chord.
+219	the sum of the squares of the two lines that enclose it	The theorem of Pythagoras. In the figures of the manuscript the two have the sides 10 and 10 and the sides 10 and 15, with the roots of 200 and 325.
+220	These are the figures of the two	The sides of the long one are marked 15 and 6 in the manuscript, the perpendicular 5, and the piece that it cuts off 3. But \(5^2+3^2=34\) and not 36. The figures are not very careful, and Hochheim took them for additions of the copyist; but the text points to them again and again.
+221	a *bāb* by a *bāb* or a cubit by a cubit	A *bāb* is a rod of six cubits (passage 365).
+223	cut them into two triangles	For this one needs a diagonal besides the four sides.
+228	multiply 13, which is the shorter leg	The triangle with the sides 13, 14, and 15, known since Antiquity; al-Khwārizmī reckons it too. \(\frac{14}2+\frac{15^2-13^2}{2\cdot14}=9\), the perpendicular is 12 and the area 84.
+229	is equal to the squares of the base and of the other leg together	\(a^2+2c\,p=c^2+b^2\), where \(c\) is the base, \(a\) and \(b\) the two legs, and \(p\) the distance from the foot of the perpendicular to the leg \(b\); here 14, 15, 13, and 5. This is Euclid, *Elements* II 13; in today’s words, the law of cosines.
+231	These are the two figures	The two triangles that are drawn here in the manuscript have only acute angles (their sides are 15, 15, 14 and 15, 13, 14). In our figure both have an obtuse one, and its numbers are ours.
+232	divide half of what is left by the side that you want to make the base	*Elements* II 12. In our second figure: \(15^2-13^2-4^2=40\), and \(20:4=5\).
+233	this is its area	\(\sqrt{s(s-a)(s-b)(s-c)}\), with \(s\) for half the circumference: Heron’s formula. Al-Bīrūnī proves it in his book *On Finding the Chords in the Circle* of 1027 and ascribes it to Archimedes. The words on the third difference are missing in the manuscript.
+235	a seventh of it and half a seventh of it	\(d^2\left(1-\frac17-\frac1{14}\right)=\frac{11}{14}d^2\), with \(\pi=3\frac17\). With the circumference \(u\) this is also \(\frac{u^2}{12\frac47}\).
+239	divide the square of half the chord by the arrow	\(d=s+\frac{(c/2)^2}s\), from the chord \(c\) and the arrow \(s\). If \(b\) is the arc, the area of the smaller bow is \(\frac d2\cdot\frac b2-\frac c2\left(\frac d2-s\right)\), and that of the greater one \(\frac d2\cdot\frac b2+\frac c2\left(s-\frac d2\right)\).
+240	something that one is able to do only by estimate	The chords of 60, 120, 90, 30, and 150 degrees, all exact: \(r\), \(\sqrt{d^2-r^2}\), \(\sqrt{\frac{d^2}2}\), \(k=\sqrt{\left(r-\sqrt{r^2-\frac{r^2}4}\right)^2+\frac{r^2}4}\), and \(\sqrt{d^2-k^2}\).
+242	To what comes of this add a third of its tenth	Before this step one has \(\frac1d\left(a\sqrt{d^2-b^2}-b\sqrt{d^2-a^2}\right)\), exactly the chord of the difference of the two arcs. Now the chord has to be made into an arc, and for this a 30th is too much: for a difference of 15 degrees one 350th is right. An arc of 45 degrees, found from the chord of 60, comes out as 44.54. “A third of a tenth of its tenth”, a 300th, would give 44.99, and a word *ʿushr* may have dropped out.
+243	the product of one of its diameters by the other	Ptolemy’s theorem (*Almagest* I 10). One of the two diameters is here the diameter of the circle.
+245	always take a ninth of the result	\(D^2=\frac{n^2-n+6}9\,a^2\). This is exact for 3, 4, and 6 sides and very close for 5 (0.1 percent too small), 7 and 8 (0.2 and 0.4 percent too great); then it grows slowly worse.
+249	This is truer and nearer to what is right	The rule of the ancients is \(4\cdot\frac{11}{14}d^2=\frac{22}7d^2\). His own rule, \(4\cdot\frac d2\cdot\frac u2\), gives the same when the circumference \(u\) is taken as \(3\frac17d\), but it is exact when the circumference itself is measured.
+250	take half of the sum, and multiply it by the straight line	The surface of a cone that is cut off, \(\frac{u_1+u_2}2\cdot l\), with the two circumferences \(u_1\) and \(u_2\); the line \(l\) is the slanted one.
+254	from what is left a seventh of it and half a seventh of it	\(\left(\frac{11}{14}\right)^2d^3=0.617\,d^3\). This is wrong: the ball is \(\frac\pi6d^3=0.524\,d^3\). One should take away a seventh and half a seventh and then a third. Archimedes had proved the right rule, and in the ninth century the Banū Mūsā in Baghdad proved it again. But the wrong one lived on. Ibn al-Khawwām (died 1324) still taught it; his commentator Kamāl al-Dīn al-Fārisī (died 1319) showed the mistake; and in the sixteenth century al-ʿĀmilī gives both rules side by side (after Mustafa Mawaldi, “The Volume of the Sphere in Arabic Mathematics”).
+255	you find its weight a little less than 18 and two thirds	The result agrees with the wrong rule, \(30\cdot0.617=18.5\), but not with the truth: a ball as wide as this cube weighs 15.7 dirhams. Three dirhams too many are no error of weighing, so the experiment cannot have come out as it is told. Ibn al-Yāsamīn in Morocco (died 1204) tells it again. In China a wrong rule, 9 parts of 16, had the same support: “A cubic *cun* of gold weighs 16 *liang*, and a gold ball 1 *cun* in diameter weighs 9 *liang*. The rates arose from this, and they have never been tested” (Liu Hui, third century, on the *Nine Chapters*, problem 4.24).
+255	a third of it and two fifths of a ninth of it are taken away	\(1-\frac13-\frac25\cdot\frac19=\frac{28}{45}=\frac{18\frac23}{30}\).
+258	divided by the difference between this diameter and the diameter of the circle that falls in the top	If \(D\) and \(d\) are the two diameters, \(A\) and \(B\) the areas of the base and the top, and \(h\) the height, the whole cone has the height \(H=\frac{Dh}{D-d}\), and the body is \(\frac13HA-\frac13(H-h)B\).
+259	a hexagon each side of which is 3	The areas are 64.95 and 23.38, and the body is 424.35.
+260	one of the two dimensions of the top by one of the two dimensions of the base	For squares with the sides \(a\) and \(b\) this is \(\frac h3\left(a^2+b^2+ab\right)\), for the round body \(\frac{11}{14}\cdot\frac h3\left(D^2+d^2+Dd\right)\).
+262	a general working that holds for all its figures	\(\frac h3\left(A+B+\sqrt{AB}\right)\). It holds when the top has the shape of the base.
+267	The number of measures that comes out is a cube	He asks for a cube root, but does not teach how to find it.
+269	If you want to weigh land	“Weighing the land” is the word for leveling. A *qanāt* is a tunnel that leads groundwater with a very small fall over many miles. Al-Karajī later wrote a whole book on such works, *Bringing Out the Hidden Waters*, with more instruments.
+270	like the beam of a balance turned upside down	In a balance the tongue stands upright on the beam and plays in the *minjam*, a narrow frame by which the whole hangs. Here the beam rides on the cord, which goes through it lengthwise; the tongue points downward, and the frame, with lead at its tip, hangs straight down beside it. If the cord slopes, the tongue leaves the frame toward the higher side, as passage 273 says.
+271	the triangular plate of brass	Al-ʿĀmilī still describes this instrument in the sixteenth century; his cord is 15 cubits long.
+275	squeezed into it from a piece of wet cotton	How the water shows the level he does not say; probably the tube is level when it runs out at both ends alike. Hochheim found the wet cotton in no other author.
+277	the rules of the bureau and the laws of religion	Here the handbook for the secretaries is complete. The algebra is an addition, for what cannot be reckoned by ratio and proportion.
+277	restoring and balancing	*Al-jabr wa-l-muqābala*, the art that al-Khwārizmī had put into a book nearly two hundred years before. Our word algebra comes from *al-jabr*.
+278	our book called *al-Badīʿ*	*The Wonderful Book on Reckoning*, a work on algebra that goes much further. So it was already written. And as it refers in its turn to his third book, *al-Fakhrī*, which is dedicated to the same vizier (Høyrup 2010, after the translation by Hebeisen), this one seems to be the last of the three. Woepcke and Hochheim had taken it for the first.
+281	squares by squares are square-squares	\(x\cdot x=x^2\), \(x\cdot x^2=x^3\), \(x^2\cdot x^2=x^4\). In *al-Fakhrī* he goes on with the powers without end; here he stops with these.
+282	When you add up all this	\((3x^2+2x+4)(2x^2+3x+5)=6x^4+13x^3+29x^2+22x+20\).
+284	the taken away by the added is taken away	\((10+x)(10-x)=100-x^2\), and in passage 285 \((10-x)^2=100+x^2-20x\).
+287	So the answer is 100 divided by two squares	\(\frac{20}x\cdot5=\frac{100}x\), \(\frac{10}x\cdot\frac{10}{2x}=\frac{100}{2x^2}\).
+289	The root of this is what was sought	\(\sqrt5\cdot3=\sqrt{45}\), \(\sqrt{10}\cdot\frac12=\sqrt{2\frac12}\).
+298	So the answer becomes eight squares and a thing and three dirhams	\((5x^2+6-3x)+(3x^2+4x-3)=8x^2+x+3\). Here “restoring” means filling up what is missing with what is there.
+301	whose root is the answer	\(\sqrt2+\sqrt{18}=\sqrt{2+18+2\sqrt{36}}=\sqrt{32}\). The rule holds for any two numbers, but only when \(ab\) is a square does one root come out.
+306	The root of this is the answer	\(\sqrt{18}-\sqrt8=\sqrt{8+18-2\sqrt{144}}=\sqrt2\).
+307	multiply their sum by half of ten	55. With passage 308 it is the sum of an arithmetic series, \(\frac n2(a+z)\), where \(z=a+(n-1)d\).
+309	Take 50 numbers of which the first is one	The sums are 2,550 and 2,500. The chapter numbers jump here from 65 to 67; nothing is missing.
+312	the square of the number that was divided	\((a+b)^2=a^2+2ab+b^2\), *Elements* II 4.
+313	it is a square	\(x^2+px+\left(\frac p2\right)^2=\left(x+\frac p2\right)^2\), and the same with \(-px\). On this rest the solutions of chapter 69.
+314	the result is the square of half the number	*Elements* II 5; compare passage 29.
+315	is equal to the square that arises	\((a+b)\,b+\left(\frac a2\right)^2=\left(\frac a2+b\right)^2\), *Elements* II 6.
+318	It is done also in another way	For him the word *jabr* also means getting rid of a division: from \(\frac ab=c\) one comes to \(a=bc\). Hochheim knew no other Arabic author who uses it so, and did not find it in *al-Fakhrī* either.
+319	I mean the six problems	\(bx=c\), \(ax^2=bx\), \(ax^2=c\), \(x^2+px=q\), \(x^2+q=px\), \(x^2=px+q\): the same six as in al-Khwārizmī. There are no negative numbers, and so there is not one equation but six.
+321	two and 14 and a half of the 23 parts of one	\(5\frac12:2\frac1{11}=60\frac12:23\).
+325	A square and ten things are equal to 39	\(x^2+10x=39\), \(x=\sqrt{5^2+39}-5=3\). The first examples of the three cases are those of al-Khwārizmī.
+326	Three squares and a third and ten roots are equal to 60 ones	\(3\frac13x^2+10x=60\) becomes \(x^2+3x=18\).
+327	A quarter of a square and three things are equal to 16 ones	It becomes \(x^2+12x=64\), and \(x=4\).
+328	So the root of the square is either seven or three	\(x^2+21=10x\), \(x=5\pm\sqrt{5^2-21}\). He gives both solutions.
+329	and half the roots is the root of the square	Said of the case \(x^2+25=10x\).
+329	the problem is impossible	\(x\) and \(10-x\) are the two parts of 10 whose product is the number, and two parts of 10 have at most the product 25.
+331	it is four, and this is the root of the square	\(x^2=3x+4\), \(x=\frac32+\sqrt{\left(\frac32\right)^2+4}=4\).
+333	what comes out of the division is the first amount	\(x\cdot1\frac12\cdot1\frac14\cdot\frac9{10}=1\frac{11}{16}x=20\), \(x=11\frac{23}{27}\).
+335	So the thing is three dirhams and eight ninths	For 3 days \(x\), so for 27 days \(9x=35\). In *al-Fakhrī* the worker gets 40 dirhams and a ring, and then a ring and a garment (Woepcke, p. 77).
+336	its root 35, and this is the wage	\(30:\frac x5=x:8\frac16\), \(x^2=1{,}225\). He worked 7 days.
+337	12 is left, and this is the number of the days	\(\frac34x:(30-x)=\left(10-\frac13x\right):x\), which becomes \(x^2+48x=720\). The wage is 18 dirhams, he worked 6 days, and 9 dirhams are due to him.
+338	make one of them known	One equation with two unknowns: \(\frac67x+1=3+\frac17x\), if the other has 4.
+338	because the problem is flowing	*Sayyāla*, a problem with endlessly many answers. Any two amounts that are to one another as 7 to 10 will do; in fifths of a dirham he has 14 and 20.
+339	The second has a dirham and four sevenths	\(y+1=3(x-1)\) and \(x+1=5(y-1)\): \(x=1\frac67\), \(y=1\frac47\).
+340	you have taken each one twice	\(x+y=20\), \(y+z=30\), \(z+x=40\): 15, 5, and 25.
+341	agreed to buy an animal	\(x+\frac{y+z}3=y+\frac{z+x}4=z+\frac{x+y}5=100\). The answers, 52, 68, and 76, follow in passage 342. Fibonacci has many problems of this kind, with horses.
+343	whose standard is seven dirhams in ten	Of ten dirhams seven are silver, the rest copper. \(\frac23(10+x)=7\).
+344	it is six dirhams, and it needs twice the like of it in silver	For in the fixed standard there is one part of copper to two of silver.
+345	This is what is in the 1,000	\(\frac4{10}x+\frac6{10}(1000-x)=466\frac23\).
+346	the one whose standard is six dirhams is 383 dirhams and a third	\(\frac9{20}x+\frac35(1000-x)=507\frac12\).
+347	because on every *kurr* it is four *qafīz*	The measurer and the trustee get four *qafīz* on top of every *kurr* of 60, that is 4 of 64, a 16th. A third of this, \(1\frac13\) *qafīz* on the *kurr*, goes to the ruler. So \(\frac{15}{16}x\cdot\frac5{12}+\frac1{48}x=3\).
+347	from the undivided whole	*Min al-wasaṭ*, “from the middle”: before the harvest is shared.
+348	how much does the ruler take for his part	\(15\cdot23\frac12:18\frac16=19\frac{44}{109}\) *qafīz*.
+349	By this chapter all inheritances	\(\text{revenue}\cdot\frac{\text{shares of the one}}{\text{sum of the shares}}\).
+350	Divide it into two parts, in whatever way you wish	With \(x\) *qafīz* at 15 and \(y\) at 20 of 60 one needs \(9x+4y=6\cdot60\), so again there are endlessly many answers. He takes \(x=30\), \(y=22\frac12\), and \(7\frac12\) are left. That the \(22\frac12\) are of the kind of 20 is not said in the manuscript.
+351	it is half a dinar	A *mithqāl* is the weight of a dinar, and he changes from the one word to the other. Check: \(\frac12\cdot20+\frac49\cdot15+\frac1{18}\cdot24=18\).
+352	So the one thing is equal to three eighths	\(20x+24\left(\frac12-x\right)=10\frac12\).
+353	the *kifāya* on the *jarīb* is a *dānaq* and a half	The names of these surcharges mean “what suffices” and, if we read the second one rightly, “custom” (Persian *āyīn*). In the manuscript it has no dots.
+353	it becomes 742 and a quarter and half an eighth and a fifth of a tenth	\(125\frac12\left(5\frac12\cdot1\frac3{100}+\frac14\right)=742.3325\). Every one of these sums is exact.
+355	for how many *jarīb* is it	\(1000:5.915\), a little over 169. The two other answers are 2,200 dirhams and \(333\frac13\).
+356	What comes out of this is the answer	225 dirhams, 75 of each currency; they are worth \(3\frac34+5+6\frac14=15\) dinars.
+358	a third of them ʿAḍudī, a third Nīsābūrī, and a third Qiwāmī	The ʿAḍudī dinar has its name from the Buyid king ʿAḍud al-Dawla, who died in 983, the Nīsābūrī from the city of Nishapur in the east, and the Qiwāmī very probably from his son, king Bahāʾ al-Dawla, who died in 1012. His dinars bear the title Qiwām al-Dīn, and they are of debased gold, like one struck at al-Ahwāz in the year 399 (1008/9), now in Oxford (https://hcr.ashmus.ox.ac.uk/coin/hcr14337). That fits the 17 carats. Hochheim thought of the prince Abū al-Fawāris; but he became Qiwām al-Dawla only in 410 (1019/20; Ibn al-Jawzī, *al-Muntaẓam*), when the book had long been written.
+358	it is easiest to change the dinars of the three kinds into Nīsābūrī ones	\(\frac{17}{20}+1+\frac{19}{20}=2\frac45\); \(50\cdot\frac{17}{20}+10\cdot\frac{19}{20}=52\); \(52:2\frac45\cdot3=55\frac57\).
+360	18 worn dirhams are 15 whole dirhams	*Ghalla*, here “worn”, are dirhams that the treasury refused and the merchants took, broken pieces among them. What “lawful” (*ḥalāl*) dirhams were we do not know; they were worth a little less than whole ones. \(100\cdot\frac{15}{18}\cdot\frac{16}{15}=88\frac89\).
+361	when each of two numbers is divided by the other	\(\frac ab+\frac ba=4\frac14\), and \(\frac ab\cdot\frac ba=1\). So \(\frac ab\) and \(\frac ba\) are the two parts of \(4\frac14\) whose product is 1. Al-Khwārizmī has the same problem with \(2\frac16\).
+362	So what you want comes out	\(4\frac14x(10-x)=x^2+(10-x)^2\).
+365	This cubit is the one in the districts of Baghdad	How many fists the cubit has is not said; a word or two may be missing.
+366	take a *jarīb* for them	The *jarīb* is a square with sides of ten rods, 60 cubits.
+367	the one gets a half, the other a third, and the other a quarter	Together this is more than the whole. The portions are to be to one another as \(\frac12:\frac13:\frac14=6:4:3\), as the shares in an inheritance are treated when they exceed the whole.
+367	two *bāb* and six sevenths are left	\(28x=200\), \(x=7\frac17\). The portions are \(85\frac57\), \(57\frac17\), and \(42\frac67\), and the road is \(14\frac27\) square *bāb*.
+368	its area is like its circumference	\(2x^2=6x\).
+370	the length is eight and the root of ten	\(3x^2=8x+\sqrt{10}\,x\).
+371	so the root of the square becomes one and three parts of 11	\(x=\frac{11}{14}x^2\). To make a length equal to an area, as in the last four problems, has no meaning in measuring; it is an exercise.
+372	what you seek comes out	\(4\frac17x+\frac{11}{14}x^2=100\), \(x\approx8.95\); and \(3\frac17x=x+\frac{11}{14}x^2\), \(x=2\frac8{11}\).
+374	you multiply half its base by itself and divide it by its perpendicular	With \(h=\sqrt{75}\) the diameters are \(h+\frac{25}h=11.55\) and \(h-\frac{25}h=5.77\).
+375	the greatest four-sided figure with equal sides	The square that stands on the base. Al-Khwārizmī has the same triangle and the same answer. It is not the greatest one: a square that stands on one of the legs has the side \(4\frac{44}{49}\).
+376	the arrow of an arc half of whose chord is ten	\(x^2=(x-5)^2+10^2\). Al-ʿĀmilī has the same problem with the same numbers, but his reed is a spear.
+377	On each palm sat a bird	\(x^2+30^2=(50-x)^2+20^2\). Al-Bīrūnī solves the same problem in general in 1027; it goes around, he says, in the books on algebra (*On Finding the Chords in the Circle*, passages 179 to 181).
+378	what suffices the able secretary	A play on the title: *yakfī l-kātib al-kāfī*, “suffices the sufficient secretary”. *Kāfī* was said of an official who was equal to his office; Ibn al-Athīr uses it of the vizier to whom the book is dedicated.

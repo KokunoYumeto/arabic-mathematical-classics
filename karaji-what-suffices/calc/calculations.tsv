@@ -1,0 +1,271 @@
+passage	calculation	value in the book	exact value	difference
+14	200,000,000 by 30,000	6000000000000	6000000000000	0
+17	555 by 444	246420	246420	0
+21	125 by 84, by the thousand	10500	10500	0
+21	the same, by the hundred	10500	10500	0
+23	123 by 252, with 125	30996	30996	0
+23	the same, with 250	30996	30996	0
+24	12,833 1/3 in two pieces	12833 1/3	12833 1/3	0
+27	2,500 by 750	1875000	1875000	0
+27	the result	1875000	1875000	0
+31	33 by 44	1452	1452	0
+31	the result	1452	1452	0
+32	83 by 83	6889	6889	0
+32	the result	6889	6889	0
+34	53 by 48	2544	2544	0
+35	98 by 97	9506	9506	0
+37	36 to 25	1 11/25	1 11/25	0
+37	25 to 36	25/36	25/36	0
+44	the dinar in dirhams, and the dirham in dinars	1 3/7	1 3/7	0
+44	the manā: 24 ounces of 7 1/2 mithqāl	180	180	0
+44	the manā: 40 istār of 4 1/2 mithqāl	180	180	0
+47	a third of a seventh of a tenth	210	210	0
+52	greatest measure of 58 and 36	2	2	0
+56	denominator of the nine fractions	2520	2520	0
+57	denominator of 3, 7, 24, 36, 11	5544	5544	0
+58	a quarter of a ninth and a third of a tenth: 180	180	180	0
+60	7, 8, 9, 5	2520	2520	0
+60	7, 4, 9, 10	2520	2520	0
+66	120: 1, 3, 4, 10, 12, 40, 30	1	1	0
+67	2,400: 3, 8, 10, 24, 80, 100, 240	1	1	0
+69	6 by 7 by 8 by 9 by 10	30240	30240	0
+69	1, 6, 42, 336, 3,024	1	1	0
+70	6 by 7 by 2	1/360	1/360	0
+70	6 by 2 by 3	1/840	1/840	0
+74	1,000 of 30,240	25/756	25/756	0
+74	the two pieces of 100	100	100	0
+75	1,008 of 30,240	1/30	1/30	0
+78	half an eighth	1/16	1/16	0
+78	a ninth	1/9	1/9	0
+78	an eighth	1/8	1/8	0
+78	a tenth	1/10	1/10	0
+78	half a tenth	1/20	1/20	0
+78	half a ninth	1/18	1/18	0
+78	a third of an eighth	1/24	1/24	0
+78	a quarter of a tenth	1/40	1/40	0
+79	an eighth of a ninth	1/72	1/72	0
+79	a tenth of a tenth	1/100	1/100	0
+81	two sevenths of an eighth	1/28	1/28	0
+81	three sevenths of a ninth	1/21	1/21	0
+81	four fifths of an eighth	1/10	1/10	0
+83	a seventh and a sixth of a seventh	1/6	1/6	0
+83	an eighth and a seventh of an eighth	1/7	1/7	0
+83	a seventh and two fifths of a seventh	1/5	1/5	0
+86	22 5/7 1/42 of 60	191/504	191/504	0
+87	the same: a seventh, an eighth, a ninth	191/504	191/504	0
+87	56, 63, 72	191	191	0
+91	1/2 of 60	1/120	1/120	0
+91	3/2 of 60	1/40	1/40	0
+91	5/2 of 60	1/24	1/24	0
+91	15/2 of 60	1/8	1/8	0
+92	1/3 of 60	1/180	1/180	0
+92	4/3 of 60	1/45	1/45	0
+92	10/3 of 60	1/18	1/18	0
+93	2/3 of 60	1/90	1/90	0
+93	5/3 of 60	1/36	1/36	0
+93	8/3 of 60	2/45	2/45	0
+93	20/3 of 60	1/9	1/9	0
+94	1/4 of 60	1/240	1/240	0
+94	5/4 of 60	1/48	1/48	0
+94	3/4 of 60	1/80	1/80	0
+94	15/4 of 60	1/16	1/16	0
+95	1/5 of 60	1/300	1/300	0
+95	6/5 of 60	1/50	1/50	0
+95	2/5 of 60	1/150	1/150	0
+95	12/5 of 60	1/25	1/25	0
+95	3/5 of 60	1/100	1/100	0
+95	4/5 of 60	1/75	1/75	0
+95	24/5 of 60	2/25	2/25	0
+96	1/6 of 60	1/360	1/360	0
+96	5/6 of 60	1/72	1/72	0
+97	1/7 of 60	1/420	1/420	0
+97	8/7 of 60	2/105	2/105	0
+97	15/7 of 60	1/28	1/28	0
+97	2/7 of 60	1/210	1/210	0
+97	30/7 of 60	1/14	1/14	0
+97	3/7 of 60	1/140	1/140	0
+97	10/7 of 60	1/42	1/42	0
+97	60/7 of 60	1/7	1/7	0
+97	5/7 of 60	1/84	1/84	0
+97	12/7 of 60	1/35	1/35	0
+97	6/7 of 60	1/70	1/70	0
+97	20/7 of 60	1/21	1/21	0
+98	1/8 of 60	1/480	1/480	0
+98	5/8 of 60	1/96	1/96	0
+98	3/8 of 60	1/160	1/160	0
+98	5/8 of 60	1/96	1/96	0
+98	15/8 of 60	1/32	1/32	0
+99	1/9 of 60	1/540	1/540	0
+99	10/9 of 60	1/54	1/54	0
+99	2/9 of 60	1/270	1/270	0
+99	20/9 of 60	1/27	1/27	0
+99	4/9 of 60	1/135	1/135	0
+99	40/9 of 60	2/27	2/27	0
+99	5/9 of 60	1/108	1/108	0
+99	7/9 of 60	7/540	7/540	0
+99	8/9 of 60	2/135	2/135	0
+100	1/10 of 60	1/600	1/600	0
+100	3/10 of 60	1/200	1/200	0
+100	9/10 of 60	3/200	3/200	0
+103	3/5 of 60	1/100	1/100	0
+104	12/35 of 60	1/175	1/175	0
+104	10/21 of 60	1/126	1/126	0
+104	4/9 of 60	1/135	1/135	0
+104	5/12 of 60	1/144	1/144	0
+104	3/8 of 60	1/160	1/160	0
+104	5/18 of 60	1/216	1/216	0
+104	15/56 of 60	1/224	1/224	0
+106	16/63 of 80	1/315	1/315	0
+106	8/15 of 80	1/150	1/150	0
+106	5/8 of 80	1/128	1/128	0
+108	15 1/3 1/7 of 60	65/252	65/252	0
+108	the same	65/252	65/252	0
+109	25 1/3 1/4 1/7 1/8 of 60	4343/10080	4343/10080	0
+109	the same	4343/10080	4343/10080	0
+113	a quarter and a quarter of a ninth	1/216	1/216	0
+114	1 5/7 2/21	19/630	19/630	0
+115	1 1/2 1/4 1/48	17/576	17/576	0
+116	three fifths and a third of a fifth	1/90	1/90	0
+116	four ninths and two sevenths of a ninth	1/126	1/126	0
+116	two fifths and a fifth of a seventh	1/140	1/140	0
+116	three sevenths of a tenth and a third of a seventh of a tenth	1/1260	1/1260	0
+118	a fifth of a seventh of a tenth and a seventh of a seventh of a tenth	1/12250	1/12250	0
+119	half a seventh and half a seventh of a ninth	1/756	1/756	0
+119	an eighth of a tenth and half an eighth of a tenth	1/3200	1/3200	0
+119	three sevenths of a tenth and three quarters of a seventh of a tenth	1/1120	1/1120	0
+122	a dānaq and 2 grains	1/288	1/288	0
+122	2 1/7 grains	1/1344	1/1344	0
+123	a dānaq and 3 3/7 grains	1/252	1/252	0
+124	1 7/8 ʿashīr	1/1920	1/1920	0
+125	a dānaq and 4 1/6 ʿashīr	17/4320	17/4320	0
+129	20 seconds of a degree	1/180	1/180	0
+130	25 thirds of a degree	1/8640	1/8640	0
+131	one of the tenth place	1/604661760000000000	1/604661760000000000	0
+134	1 4/7 1/28 of 60	3/112	3/112	0
+135	1 1/2 1/40 1/80 of 60	41/1600	41/1600	0
+136	a grain, 5/7 and 3/4 of a seventh of a seventh	113/188160	113/188160	0
+137	13 and a seventh of a ninth, of 60	41/189	41/189	0
+137	12 4/7 4/9	13 1/63	13 1/63	0
+138	1 2/3 and 5/9 of a grain	145/5184	145/5184	0
+138	its grains	80 5/9	80 5/9	0
+140	2 1/7 2/21 1/28 of 60	191/5040	191/5040	0
+141	2 1/2 1/28 1/112 of 60	19/448	19/448	0
+142	the same	19/448	19/448	0
+142	96, 84, 105	285	285	0
+143	8 and half a seventh of a ninth, of 60	1009/7560	1009/7560	0
+143	540, 280, 189	1009	1009	0
+146	11, 22, 33, 44, 55, 66, 77, 110, 121 of 132	1	1	0
+148	the mean of 3/14 and 3/12 in words	13/56	13/56	0
+148	3/13, by the mean	13/56	3/13	0.00137 (approximation)
+149	3/13, the mean less 3/(12·13·14)	3/13	3/13	0
+150	3/13 in the way of ordinary people	443/1920	3/13	-4.01e-05 (approximation)
+153	1 1/4 1/11 by 1 1/5 1/13	1 2037/2860	1 2037/2860	0
+154	1 1/8 1/36 by 1 1/9 1/27	1 629/1944	1 629/1944	0
+155	3/7 1/28 by 3/8 1/40	13/70	13/70	0
+157	13 ʿashīr by 12 grains, in grains	13/240	13/240	0
+157	the same in ʿashīr	13/240	13/240	0
+160	1 1/10 1/60 by 1 1/4 1/5	1 743/1200	1 743/1200	0
+160	67 by 1 1/4 1/5	97 3/20	97 3/20	0
+163	3/7 1/32 against 3/8 1/16	5/224	5/224	0
+165	1 1/4 by 1 1/3 by 1/2 1/4	1 1/4	1 1/4	0
+168	20,325 by 135	150 5/9	150 5/9	0
+170	25 1/3 1/4 2/11 by 4 1/2 1/4	5 14/33	5 14/33	0
+171	5 1/14 1/28 by 1 1/7 1/28	4 1/3	4 1/3	0
+173	25 1/2 among 4 1/4, for 3 1/5	19 1/5	19 1/5	0
+174	26 1/3 1/4 among 5 1/3 1/8, for 2 1/3 1/4	12 457/786	12 457/786	0
+176	16/13 among 5/11, for 2/7	352/455	352/455	0
+185	20 ninths by 4 thirds	1/9331200000	1/9331200000	0
+187	100 mithqāl in dirhams	142 6/7	142 6/7	0
+189	100 thirds, sevenths, eighths in 1/5 1/6	163 74/77	163 74/77	0
+190	20 grains in ʿashīr	25	25	0
+192	the root of 110 1/4	110 1/4	110 1/4	0
+195	the root of 65,536	65536	65536	0
+196	the root of 130	11 9/23	11.4017543	-0.0104 (approximation)
+199	the root of 21 3/8 1/64	21 25/64	21 25/64	0
+200	the root of 539, in words	23 5/24	23.2163735	-0.00804 (approximation)
+200	the root of 539, by his rule	23 10/47	23.2163735	-0.00361 (approximation)
+202	4° 8′ 4″ in seconds	14884	14884	0
+202	its root	14884	14884	0
+209	the wage for 5 days of 47 dirhams a month	7 5/6	7 5/6	0
+211	5 dirhams in parts of a dinar of 27	5/27	5/27	0
+211	the same in carats	5/27	5/27	0
+212	a kurr for 22 dinars: what 5 dinars buy, in qafīz	13 611/960	13 7/11	9.47e-05 (approximation)
+228	the foot of the perpendicular in 13, 14, 15	9	9	0
+229	from the other side	5	5	0
+233	the area of 13, 14, 15, from the sides	7056	7056	0
+235	the circumference for the diameter 1	3 1/7	3.14159265	0.00126 (approximation)
+235	the area for the diameter 1	11/14	0.785398163	0.000316 (approximation)
+235	the same from the circumference	11/14	11/14	0
+245	diameter of the circle around the figure with 3 sides 1	1.15470054	1.15470054	0
+245	diameter of the circle around the figure with 4 sides 1	1.41421356	1.41421356	0
+245	diameter of the circle around the figure with 6 sides 1	2	2	0
+245	diameter of the circle around the figure with 5 sides 1	1.69967317	1.70130162	-0.00163 (approximation)
+245	diameter of the circle around the figure with 7 sides 1	2.30940108	2.30476487	0.00464 (approximation)
+245	diameter of the circle around the figure with 8 sides 1	2.62466929	2.61312593	0.0115 (approximation)
+245	diameter of the circle around the figure with 10 sides 1	3.26598632	3.23606798	0.0299 (approximation)
+246	the hexagon with the side 5	100	100	0
+249	the surface of a sphere with the diameter 1, both rules	3 1/7	3.14159265	0.00126 (approximation)
+249	half the diameter by half the circumference by 4	3 1/7	3 1/7	0
+254	the ball with the diameter 1, by the first rule	121/196	0.523598776	0.0937 (approximation)
+255	the ball with the diameter 1, by weighing	28/45	0.523598776	0.0986 (approximation)
+255	the same in dirhams of 30	18 2/3	18 2/3	0
+255	the ball of wax out of a cube of 30 dirhams	18 2/3	15.7079633	2.96 (approximation)
+259	the hexagonal body as the difference of two cones	424.352448	424.352448	0
+259	the height of the whole cone	25	25	0
+301	the roots of 2 and 18	32	32	0
+301	the sum	5.65685425	5.65685425	0
+306	the roots of 18 and 8	1.41421356	1.41421356	0
+307	from 1 to 10	55	55	0
+308	ten numbers from 3, each 2 more	120	120	0
+320	3 1/3 things = 10	3	3	0
+320	1/5 1/10 of a thing = 8	26 2/3	26 2/3	0
+321	2 1/11 things = 5 1/2	2 29/46	2 29/46	0
+325	x² + 10x = 39	39	39	0
+326	3 1/3 x² + 10x = 60	60	60	0
+327	1/4 x² + 3x = 16	16	16	0
+328	x² + 21 = 10x, for 7	70	70	0
+328	the same, for 3	30	30	0
+331	x² = 3x + 4	16	16	0
+333	x and half, a quarter more, less a tenth = 20	20	20	0
+335	the ring	3 8/9	3 8/9	0
+336	the wage 35: 7 days	8 1/6	8 1/6	0
+337	12 days and 18 dirhams	9	9	0
+338	the two men	3 2/5	3 2/5	0
+339	the second with a dirham more	2 4/7	2 4/7	0
+339	the first with a dirham more	2 6/7	2 6/7	0
+340	three numbers	1	1	0
+342	the animal	1	1	0
+343	copper to ten	2/3	2/3	0
+344	silver to ten	2/3	2/3	0
+345	two standards	466 2/3	466 2/3	0
+346	two standards and copper	507 1/2	507 1/2	0
+347	the harvest	3	3	0
+350	the mixed kurr	18	18	0
+351	the mixed mithqāl	18	18	0
+352	the same by algebra	18	18	0
+353	the tax	690 1/4	690 1/4	0
+353	the āyīn	20 283/400	20 283/400	0
+353	both	710 383/400	710 383/400	0
+353	the kifāya	31 3/8	31 3/8	0
+353	the whole	742 133/400	742 133/400	0
+354	for one jarīb	5 183/200	5 183/200	0
+356	the first currency: 300 dirhams are of the debt	225	225	0
+358	the dinars	55 5/7	55 5/7	0
+360	100 worn in lawful	88 8/9	88 8/9	0
+361	ten in two parts	4 1/4	4 1/4	0
+362	the other way	68	68	0
+367	the field	200	200	0
+367	the breadth that is left	2 6/7	2 6/7	0
+367	the third share	57 1/7	57 1/7	0
+368	the oblong	18	18	0
+369	the square	2	2	0
+370	the breadth and the length	41.5321475	41.5321475	0
+370	the length	11.1622777	11.1622777	0
+371	the square of the diameter	100	100	0
+371	diameter like area	1 3/11	1 3/11	0
+374	the circle around the triangle	11.5470054	11.5470054	0
+374	the circle inside it	5.77350269	5.77350269	0
+375	the square in the triangle	4 4/5	4 4/5	0
+376	the reed	156 1/4	156 1/4	0
+377	the birds	1300	1300	0
+377	the square of the flight	1300	1300	0

@@ -6,7 +6,7 @@
 
 Take two chords *AB* and *BG* of a circle and look at them as one bent line. From the middle of the arc *ABG* let a perpendicular fall on the longer chord. It cuts the bent line into two halves. Al-Bīrūnī loved this theorem so much that a friend reproached him for it. In the summer of 1027 he answered with this book. He gives twenty-two proofs, by Archimedes, by mathematicians from Iran, Iraq, and Central Asia, and by himself, nearly all with the names of their authors. Then he shows what the theorem can do, from the area of a four-sided figure to the chords from which a table of sines begins.
 
-Here the longer version of the book is complete in Arabic and English, and what only the shorter version has stands after it. There are 169 notes, a glossary of 102 words, 80 figures, the rules of the book in today's formulas, and a table that tells who found which proof.
+Here the longer version of the book is complete in Arabic and English. The larger pieces that only the shorter version has stand after it; what else it has is listed in [manuscripts/leiden.tsv](manuscripts/leiden.tsv). There are 169 notes, a glossary of 102 words, 80 figures, the rules of the book in today's formulas, and a table that tells who found which proof.
 
 Some places to begin with:
 
@@ -24,7 +24,7 @@ Some places to begin with:
 
 ## Who worked on this text before
 
-Heinrich Suter translated the shorter version into German ([1910](https://www.jphogendijk.nl/biruni.html)). S. A. Krasnova and L. A. Karpova (1963) and P. G. Bulgakov and B. A. Rosenfeld (1987) translated the longer one into Russian. Abū al-Qāsim Qurbānī explained all proofs in Persian in today's signs (1976). Aḥmad Saʿīd al-Dimirdāsh edited the Arabic with explanations (Cairo 1965). In English there are sixteen of the proofs by Muhammad Saud (1979) and the two proofs of al-Shannī by Jan P. Hogendijk (2025). The order of the leaves of the manuscript was found by A. S. Saidan (1960) and Hogendijk (1982). We read all of these beside ours except the Russian of 1963, which we could not reach. More names stand in the book. A complete translation into English is not known to us; searched on 2 January 2027.
+Heinrich Suter translated the shorter version into German ([1910](https://www.jphogendijk.nl/biruni.html)). S. A. Krasnova and L. A. Karpova (1963) and P. G. Bulgakov and B. A. Rosenfeld (1987) translated the longer one into Russian. Abū al-Qāsim Qurbānī explained all proofs in Persian in today's signs (1976). Aḥmad Saʿīd al-Dimirdāsh edited the Arabic with explanations (Cairo 1965). Khalil Daghir and Muhammad Saffouri made a preliminary translation into English at the American University of Beirut ([1956](https://books.google.com/books?id=F1CVMwEACAAJ), 452 pages). Muhammad Saud put sixteen of the proofs into English (1979), and Jan P. Hogendijk the two proofs of al-Shannī (2025). The order of the leaves of the manuscript was found by A. S. Saidan (1960) and Hogendijk (1982). We read all of these beside ours except the English of 1956 and the Russian of 1963: of these two we have not found a copy. If you know of one, please write an [issue](https://github.com/KokunoYumeto/arabic-mathematical-classics/issues). More names stand in the book. Searched on 2 January 2027.
 
 ## What is here
 

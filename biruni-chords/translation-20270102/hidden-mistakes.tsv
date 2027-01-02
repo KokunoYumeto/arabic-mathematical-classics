@@ -1,0 +1,210 @@
+copy	place	kind or words	words before, or words of the copy	true words	words in the copy
+manuscript of Patna	C002	drop	ازى من فضول الهندسة من غير ان	يشعر	
+manuscript of Patna	C003	drop	فت ان بها تعقل الصور مجردة عن	المواد	
+manuscript of Patna	C013	swap	- فان - ك ه - بالضرورة تساوى	نصف	ضعف
+manuscript of Patna	C015	letters	- د ز - ز ب - كما يقوى على -	د ه	د ن
+manuscript of Patna	C017	drop	لقوس - د ب - ونصل د ح - د ب -	ونجعل	
+manuscript of Patna	C019	swap	ان - فد ب - د ز اذن متساويان و	عمود	خط
+manuscript of Patna	C026	letters	ح - ب ا د - وبقيت قوسا ح د -	ب ج	ه ج
+manuscript of Patna	C029	drop	د ع - يقطع وتر - ا ج - بنصفين	فزاوية	
+manuscript of Patna	C031	swap	وس - د ب - ووصل - ا ح - وانزل	عمود	خط
+manuscript of Patna	C049	letters	ب ز مع - ب ه - مساو - له ب -	ز ج	د ج
+manuscript of Patna	C064	drop	- ا ز - مع مربع - ز ه - مساو	لمربع	
+manuscript of Patna	C069	swap	ز ط - متساوية فسطح - ط ز - هو	مربع	نصف
+manuscript of Patna	C074	letters	- مساويتان لانهما على قوسى -	ا د	ا ك
+manuscript of Patna	C081	drop	- ونصل - ا د - ونخرج - د ز -	موازيا	
+manuscript of Patna	C095	swap	يتى - د ا ط - د ب ا - واشتراك	زاوية	قوس
+manuscript of Patna	C097	letters	- اعنى - د ج - مساويا لمربع -	ب د	س د
+manuscript of Patna	C099	drop	لان ضرب - ط ا - فى ط ج - مساو	لضرب	
+manuscript of Patna	C106	swap	ب ط ج - ويسقطهما قصاصا فيبقى	مثلث	مربع
+manuscript of Patna	C112	letters	ان فضل ما بين مثلثى - ا د ج -	ا ب ج	ا ب ز
+manuscript of Patna	C122	drop	د - د ه - على - ا ب - فلتساوى	زاويتى	
+manuscript of Patna	C128	swap	ونريد ان نخرجهما محيطين بمثل	زاوية	قوس
+manuscript of Patna	C131	letters	اتفق ان يكون - ك - اقصر من -	ا د	ل د
+manuscript of Patna	C138	drop	وض - ح ط - وينبغى ان يكون ليس	باعظم	
+manuscript of Patna	C140	swap	قال ارشميدس نلقى	مربع	نصف
+manuscript of Patna	C141	letters	ه - وندير عليه دائرة ونفرز -	د ج	ا ج
+manuscript of Patna	C144	drop	ى ا ز - مع مربع - ز ه - ه د -	مساو	
+manuscript of Patna	C147	swap	ن كلا المبلغين يكون سواء وذلك	مربع	نصف
+manuscript of Patna	C151	letters	اما البقية الاولى فيكون ضرب -	ا ل	ا ز
+manuscript of Patna	C153	drop	- المساوى - له ب - وهو الفضل	الثالث	
+manuscript of Patna	C158	swap	اوية ه ح م - فيه فهذه الزاوية	معلوم	مجهول
+manuscript of Patna	C167	letters	من - ا ه - ه ب - معلوم وضرب -	ل ه	ز ه
+manuscript of Patna	C168	drop	ا المقدار وهو المطلوب الى دور	الكاسف	
+manuscript of Patna	C169	swap	المشابه له من الدائرة الاخرى ك	نسبة	فضل
+manuscript of Patna	C175	letters	وما ونسبة - ط ب المعلوم الى -	ط ح	ط ن
+manuscript of Patna	C178	drop	محالة ينصف وتر - ا ج - وتكون	قطعة	
+manuscript of Patna	C186	swap	ادوار وقد استبان ان وتر السدس	مساو	اعظم
+manuscript of Patna	C192	letters	نخلة ننصف وتر - ا ج - بعمود -	د ح ط	د ا ط
+manuscript of Patna	C193	drop	حسابه ان يضرب نصف مجموع الوتر	والقطر	
+manuscript of Patna	C195	swap	- وهو المطلوب فنخرج من المركز	عمود	خط
+manuscript of Patna	C203	letters	لمربع - ط د - فاذا اسقط منه -	ط د	ج د
+manuscript of Patna	C212	drop	تر الاقصر فى نصف الاطول ونقسم	المبلغ	
+manuscript of Patna	C218	swap	- ا ب - المطلوب فى - ب ج - ال	معلوم	مجهول
+manuscript of Patna	C225	letters	- ا د - معلوم الوتر ومجموع -	ج ب	ه ب
+manuscript of Patna	C227	drop	وسيهما معلوما وقسم فضل ما بين	مربعى	
+manuscript of Patna	C235	swap	ء اوالمتفاضلة من عند الجزء وال	نصف	ضعف
+manuscript of Patna	C236	letters	- ب د - مع مربع ب د - اعنى -	ط د	ح د
+manuscript of Patna	C240	drop	غير محدودة ونخرج - د ز - على	موازاة	
+manuscript of Patna	C241	drop	لمحدثون لخواص القطع الزائد من	قطوع	
+English beside the Arabic	C002	swap	ding of the bent line in any arc by the	perpendicular	line
+English beside the Arabic	C017	drop	make EZ equal to EB, and join DZ and DA.	Since the perpendicular DE is common, the two lines DZ and DB are equal.	
+English beside the Arabic	C024	swap	wo angles AHD and ABD in it come to two	right	acute
+English beside the Arabic	C026	letters	rc the arcs HD and BG, equal. The chord	HD	HG
+English beside the Arabic	C027	drop	D, which is equal to TE, is equal to BG.	So AT together with TE is equal to EB together with BG.	
+English beside the Arabic	C031	swap	ey are equal. So AT together with TE is	equal to	greater than
+English beside the Arabic	C033	letters	-Jaʿdī, when he had cut off EZ equal to	EB	GB
+English beside the Arabic	C039	drop	So the angles MBG and DBA are equal.	We take the angle EBG as common; then the angle DBG is equal to the angle EBM, and the angle EBM is opposite the angle DBT, which is equal to the angle DZA.	
+English beside the Arabic	C059	swap	is equal to EZ. The angle ADG, which is	equal to	greater than
+English beside the Arabic	C069	letters	e EB we make the square ET, and we draw	TK	BK
+English beside the Arabic	C072	drop	is the sum of the squares of BZ and ZD.	So the square of GD is the square of BD and what the square of GZ has more than the square of BZ.	
+English beside the Arabic	C074	swap	B is equal to AB times BZ together with	the square of	twice
+English beside the Arabic	C077	letters	equal to the square of DB and AB times	BG	BD
+English beside the Arabic	C079	drop	on until GZ became equal to the line GT.	He let fall on it the perpendicular DH and joined DZ.	
+English beside the Arabic	C081	swap	at is, the square of AT and TE times TA	twice	three times
+English beside the Arabic	C090	swap	he chord of the addition, together with	the square of	twice
+English beside the Arabic	C101	drop	cuts off the arc DH equal to the arc DB.	So the arc HB is divided at {D} into two halves, and the arc BG is added to it.	
+English beside the Arabic	C103	swap	Let us	add	subtract
+English beside the Arabic	C107	letters	D over the triangle BTG is the triangle	DBT	ZBT
+English beside the Arabic	C113	drop	ater than the sum of AE, EB, BG, and AG.	So the sides of the triangle ADG taken together are greater than the sides of the triangle ABG taken together.	
+English beside the Arabic	C129	swap	to the square of AH, because we set DB	equal to	greater than
+English beside the Arabic	C131	letters	square is the excess of the square of <	AD	AH
+English beside the Arabic	C138	drop	on in its direction to {B}, and join BG.	Then the sum of the sides of the triangle ABG is equal to the line HT.	
+English beside the Arabic	C140	swap	quare of one of the two sides away from	the square of	twice
+English beside the Arabic	C147	letters	AD is the sum of the squares of DZ and	ZA	GA
+English beside the Arabic	C149	drop	T and TG; so AH is much greater than EB.	In the same way it becomes clear that AE is greater than HT.	
+English beside the Arabic	C150	swap	TH times KH from the surface ADGK, and	the sum of	the difference between
+English beside the Arabic	C152	letters	faces, AL times LB and BG, and AM times	MT	DT
+English beside the Arabic	C161	drop	d the triangle ABH has its angles known.	The ratio of AB, the chord of the mean motion between the points {A} and {B}, to AH is as the ratio of the sine of the angle AHB to the sine of the angle ABH; so AH is known.	
+English beside the Arabic	C164	swap	. So when we take the square of DB, the	sine	chord
+English beside the Arabic	C169	drop	of the whole of the eclipsed is twelve.	The ratio of a part of a circle to the similar part of another circle is as the ratio of the whole of the first circle to the whole of the other circle, and the ratios of circles to one another are in the ratios of the squares of their diameters.	
+English beside the Arabic	C173	drop	s the whole sine, to DB, the whole sine.	So when we turn it into that measure and look up its arc, DK comes out, the one sought.	
+English beside the Arabic	C181	swap	and DE is a perpendicular on AB, and in	the triangle	the surface
+English beside the Arabic	C201	letters	hord of their sum is known. Let them be	AB	DB
+English beside the Arabic	C208	drop	the perpendicular HZ on AD, and join AH.	The angle AHZ stands on half the arc on which the angle DBE stands, so the two are equal, and the triangles AZH and EBD are similar.	
+English beside the Arabic	C222	swap	m, is known and we want BG, that of the	difference	sum
+English beside the Arabic	C223	drop	Its calculation:	We multiply each of the shorter chord and the chord of the difference by itself and bring them together, and take what is reached away from the product of the longer chord by its like.	
+English beside the Arabic	C229	drop	cause AE is half of ABG, which is known.	So when we take it away from that remainder, there remains the square of EB; so EB is known.	
+English beside the Arabic	C232	swap	s two parts AB and BG, which are in the	known	unknown
+English beside the Arabic	C235	letters	hird BD. Let us make DG equal to DA; so	BG	TG
+English beside the Arabic	C237	drop	les BZD and BDZ, is twice the angle BDZ.	So the angle BDZ is equal to the angle {Z}, that is, the angle {A} in the segment DAB.	
+English beside the Arabic	C245	swap	O, the third of the given arc; so EF is	known	unknown
+English beside the older translations	C006	drop	As for the many roads:	I have collected them to train the learner, by their variety and then by their becoming one; and because in foreign parts they were company to me, and a reminder of evening talks with the friends from whom I had parted.	
+English beside the older translations	C019	letters	are equal to the sides of the triangle	AZD	EZD
+English beside the older translations	C038	drop	e arc AD, on which the angle DBA stands.	So the angles DBA, DBH, and DZE are equal, and there remain the angles DBG and DZA, equal.	
+English beside the older translations	C041	swap	nd {B} stand on one arc, so the two are	similar	equal
+English beside the older translations	C066	drop	hat it has come out in different shapes.	I have found it among the problems that Yūḥannā ibn Yūsuf translated from Greek into Arabic, and the very same came to Abū ʿAlī al-Baṣrī and to Abū Saʿīd al-Sijzī.	
+English beside the older translations	C069	drop	of surfaces that fall under the senses.	We draw the perpendicular DE on in its direction until EZ becomes equal to AE, and complete the surface AZ with parallel sides; it is the square of the line AE.	
+English beside the older translations	C079	swap	ther with the square of DB, is equal to	the square of	twice
+English beside the older translations	C087	letters	the square of BG together with BG times	GK	GZ
+English beside the older translations	C095	swap	DAT and DBA are equal and they have the	angle	arc
+English beside the older translations	C101	swap	GB, together with the square of BD, is	equal to	greater than
+English beside the older translations	C103	letters	to two halves; so BE is equal to AE and	AT	ZT
+English beside the older translations	C106	drop	triangle DZH, equal to the triangle DTB.	We take the triangle DET as common; then the triangles DZH and DET are equal to the triangle DEB.	
+English beside the older translations	C109	swap	riangles BTG, BTD, and DTZ are equal to	the triangle	the surface
+English beside the older translations	C129	letters	ual to the square of AH, because we set	DB	DH
+English beside the older translations	C131	drop	Let it be so.	We draw the chord DB such that its square is the excess of the square of <AD over the square of> {K}, and join AB and BG.	
+English beside the older translations	C134	swap	ment that takes the angle {S}, make the	angle	arc
+English beside the older translations	C155	letters	ng. Let it be ABG. In it are the chords	LD	HD
+English beside the older translations	C167	drop	E times ET is equal to the square of ED.	But ED, when it comes out for us, comes out in the measure in which each of the two diameters, of the eclipser and of the eclipsed, was obtained; and we have no sines cut to this measure, by which we could find the arc DL.	
+English beside the older translations	C178	swap	ABG the perpendicular DE on AB and the	perpendicular	line
+English beside the older translations	C216	drop	ulation of the chord of the sum from it:	We multiply the longer chord by the chord of what completes the shorter to half the circle, and divide what comes together by the diameter; the second number kept comes out.	
+English beside the older translations	C229	drop	which we have evened out the two chords.	When we use the halves of these quantities the work becomes light, because the halves are in the ratios of the doubles.	
+English beside the older translations	C232	swap	twice it, which is the whole of ABG, is	known	unknown
+English beside the older translations	C241	drop	anaged this by the elements of geometry.	Finding it has worn them all out, except by devices that come close to it and turn aside from the way of geometry.	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	at the end of the year 427	at the end of the year 437	1017 on. In the list of his works that he drew up	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	to find the chord of half an arc	to find the chord of twice an arc	s the theorem in another form, for a half circle,	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	pp. 54, 107, 204	pp. 54, 117, 204	y the Zoroastrians whisper at table (Sachau 1879,	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	of latitude and longitude,” 40 leaves	of latitude and longitude,” 140 leaves	rḍ wa-l-ṭūl*, “Misreadings in what is handed down	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	they have right angles at \(T\) and \(E\)	they have right angles at \(T\) and \(D\)	al": The triangles \(AHT\) and \(DBE\) are equal:	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	stand on the arcs \(DAG\) and \(AD\)	stand on the arcs \(DAG\) and \(BD\)	It can be avoided: the angles \(DBG\) and \(DBA\)	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	between the two points is the square of the half:	between the two points is the square of the whole:	of the unequal parts with the square of the piece	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	Those of passage 76, 78, 80, and 81 go ahead	Those of passage 74, 78, 80, and 81 go ahead	first claim, or follows after (*min al-lawāḥiq*).	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	An astronomer of the second half of the ninth century. Al-Bīrūnī reports	An astronomer of the second half of the tenth century. Al-Bīrūnī reports	on the words "Sulaymān ibn ʿIṣma al-Samarqandī":	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	BK=BG+2EB=AB=DT	BK=BG+EB=AB=DT	\) and \(GT\) are equal, and by the first claim \(	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	who died between 961 and 971	who died between 941 and 971	n": An astronomer and mathematician from Khurāsān	
+notes, formulas, introduction, glossary, pieces from the shorter version	a	In the figure it lies between \(E\) and \(B\)	In the figure it lies between \(E\) and \(A\)	the point where \(AB\) and \(DG\) cut each other.	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	so \(AH:BE=AD:BD\)	so \(AH:BE=AB:BD\)	e angles \(DAG\) and \(DBA\) stand on equal arcs,	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	Menelaus of Alexandria worked about the year 100	Menelaus of Alexandria worked about the year 200	C116, on the words "his *Elements of Geometry*":	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	as \(AD\) is to half of \(AG\)	as \(AD\) is to \(AG\)	t LZ is not greater than AD": \(LZ\) is to \(KZ\)	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	HT\le3\sqrt3	HT\le2\sqrt3	that circle": In signs, with the radius \(r\): \(	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	*Elements* V 19	*Elements* V 16	ay magnitudes in proportion, in the same ratios":	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	for \(ATG\) with the middle \(K\)	for \(ATG\) with the middle \(T\)	the bent line \(ABG\) with the middle \(D\), and	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	\(MT+TG=s-a\), \(LB+BG=s-b\)	\(MT+TG=s-b\), \(LB+BG=s-a\)	GT\), \(c=AB\), \(d=TA\): \(AM=s-c\), \(AL=s-d\),	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	its distance from the equinox	its distance from the solstice	rising is \(R\sin\lambda\), where \(\lambda\) is	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	If more than half of the eclipsed disk is covered	If less than half of the eclipsed disk is covered	Then the procedure that went before is followed":	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	So for Saturn, Jupiter, and Mercury. For Mars and Venus	So for Saturn, Jupiter, and Mars. For Mercury and Venus	C173, on the words "away from the square of AD":	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	\(BZ^2-AH^2\) is less than \(AB^2\)	\(BZ^2-AH^2\) is greater than \(AB^2\)	}\right)\). The fish is between the palms only if	
+notes, formulas, introduction, glossary, pieces from the shorter version	b	*Elements* XIII 9 says	*Elements* XIII 10 says	ivided at the point D in extreme and mean ratio":	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	of 36, 144, 72, 18, and 9;	of 36, 144, 72, 24, and 9;	nown": The chords of 60, 120, 30, and 15 degrees;	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	Abū al-Wafāʾ gives the rule	al-Battānī gives the rule	lpha\pm\beta)\). According to Suter (1910, p. 77)	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	Without this step the rule gives \(AB-BG\)	Without this step the rule gives \(AB+BG\)	ac{AB^2-(AD^2-DB^2)}{2AB}\), as the proof has it.	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	the arc \(BGL\) is equal to the arc \(AB\)	the arc \(BGL\) is equal to the arc \(AG\)	s GL": \(L\) is the point of the circle for which	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	\(EM\) is the chord of two thirds of the arc \(AB\)	\(EM\) is the chord of one third of the arc \(AB\)	HM\) is the greater, \(EM\) must be made greater.	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	\(AE-BE=BG\)	\(AE-BE=2BG\)	E^2=AB\cdot BG\) and \(AE+BE=AB\) it follows that	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	The eighth proposition of the *Book of Lemmas*	The fifth proposition of the *Book of Lemmas*	ween two lines was called *neusis* by the Greeks.	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	DB^2=4(y^2-xz)	DB^2=4(x^2-yz)	the whole amplitude, from three sines \(x<y<z\) |	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	\tfrac12\left(S\pm\tfrac{a^2-b^2}S\right)	\tfrac12\left(S\pm\tfrac{a^2+b^2}S\right)	e chords of the two rests, from their sum \(S\) |	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	AF=r-\sqrt{r^2-\tfrac{EM^2}4}	AF=r-\sqrt{r^2-\tfrac{EM^2}2}	With \(EM=EH-HM\): the chord of the third part |	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	\frac{a^2-b^2}c\right)			
+notes, formulas, introduction, glossary, pieces from the shorter version		\frac{a^2-b^2}{2c}\right)			
+notes, formulas, introduction, glossary, pieces from the shorter version		| The parts of the base \(c\) | \tfrac12\left(c\pm			
+notes, formulas, introduction, glossary, pieces from the shorter version	c	40–41 | al-Shannī | Two triangles with equal legs | 9	40–41 | al-Shannī | Two triangles with equal legs | 7	8–39 | al-Bīrūnī | The angles at *B* and *Z* | 12	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	71–72 | Abū Naṣr ibn ʿIrāq | The theorem of Pythagoras | 14	71–72 | al-Shannī | The theorem of Pythagoras | 14	3 69–70 | al-Bīrūnī | Squares and rectangles | 16	
+notes, formulas, introduction, glossary, pieces from the shorter version	c	58–59 | al-Sijzī | Two circles that touch | 5	58–59 | al-Sijzī | Two circles that touch | 6	57 | Abū Saʿīd al-Ḍarīr | A circle around *D* | 4	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L02	على تصحيح دعوى	على توضيح دعوى	يه من العلة الداعية اياى الى التفحص عن عدة براهين	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L03	حبا للعلم	طلبا للعلم	رهان عليها فاجتمع عندى منها ما كنت اكرر النظر فيه	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L10	هولاء المبرزون	هولاء المبرهنون	على صحة هذه الدعوى. ولليونانيين دعوى اخرى قد اقام	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L21	ينابيع الفطنة	ينابيع الحكمة	الله فكرك فيما جمعته لك وتحققه حتى تنفتح عليك به	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L12	وهو الفضل الثالث	وهو الفضل الثانى	ز ج} وهو احد الفضول فى الآخر ثم ما اجتمع فى {د ط}	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L16	جذر ربع ما يبقى	جذر نصف ما يبقى	نفسه ونلقى ما اجتمع من مضروب القطر فى نفسه وناخذ	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L18	فى نصف الوتر الاطول	فى ربع الوتر الاطول	{ب ج} فهو معلوم. ووجه حسابه ان نضرب الوتر الاقصر	
+notes, formulas, introduction, glossary, pieces from the shorter version	Arabic L20	وتر ثلثة اجزاء	وتر ستة اجزاء	رفة اوتار الانصاف ينتهى من اوتار الدرج الصحيح الى	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L12	which is the third excess	which is the second excess	ses by the other, then what comes together by DT,	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L16	the root of a fourth of what remains	the root of half of what remains	m the product of the diameter by itself, and take	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L18	by half the longer chord	by a fourth of the longer chord	of its calculation: We multiply the shorter chord	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L20	to the chord of three parts	to the chord of six parts	ne comes down, among the chords of whole degrees,	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L05	because the triangles TAH and DHE are similar	because the triangles TAH and DHE are equal	d join KZ. Then the angles TAH and HDE are equal,	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L07	on the side of {B}	on the side of {G}	join GZ. We draw the line GB on in its direction	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L09	because they stand on one arc	because they stand on equal arcs	DG and GB, and the angles DAB and DGB are equal,	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L11	together with the square of DB	together with the square of DG	}. I say that AD times DG is equal to AB times BG	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L14	What comes out we take away from half the diameter.	What comes out we take away from the diameter.	ide half of what is reached by half the diameter.	
+notes, formulas, introduction, glossary, pieces from the shorter version	English L03	to its author, as is my custom, so that	to its author, so that	cted all this for you, and have ascribed each way	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	In the summer of 1027 he answered	In the summer of 1037 he answered	orem so much that a friend reproached him for it.	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	was born in 973 in Khwārazm	was born in 937 in Khwārazm	n formulas. **The man.** Abū al-Rayḥān al-Bīrūnī	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	copied at Mosul in 1234 and now in Patna	copied at Mosul in 1243 and now in Patna	h we follow, is preserved in a single manuscript,	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	in two others, in Istanbul and Cairo. It puts	in two others, in Istanbul and Tehran. It puts	shorter version is in a manuscript in Leiden and	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	for the first claim alone there are twenty-two	for the first claim alone there are twenty-seven	red for years, each under the name of its author:	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	down to three degrees	down to six degrees	inds the chords of the circle one from the other,	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	chords (III 1 to 4)	chords (IV 1 to 4)	ook of astronomy of his time. Its chapters on the	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	1910–1911, pp. 11–78	1910–1911, pp. 11–87	uḥ. el-Bīrūnī,” *Bibliotheca Mathematica* (3) 11,	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	pp. 133–159. They found out	pp. 123–159. They found out	urnal for the History of Arabic Science* 6, 1982,	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	on the figure, 473 of them	on the figure, 437 of them	ines, angles, arcs, and areas and calculated them	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	leaves 282b to 298b and 326a	leaves 282b to 289b and 326a	Oriental Public Library, 2468 (new number 2519),	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	from the middle of the chord to the middle of the arc	from the middle of the chord to the end of the arc	it (155, 164). سهم | sahm | sagitta | The arrow:	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	Half the chord of twice the arc (61)	Half the chord of the arc (61)	ngle: the side that faces it. جيب | jayb | sine |	
+notes, formulas, introduction, glossary, pieces from the shorter version	frame	Brahmagupta’s rule for four sides	Bhāskara’s rule for four sides	zium in the circle, by Abū ʿAbd Allāh al-Shannī |	
+the whole book	1	gone	in the circle by means of the properties	of	
+the whole book	6	gone	me. Success comes only from God, exalted	is	
+the whole book	17	typo	. So AZ together with ZE is equal to EB	together	togteher
+the whole book	27	swap	equal to BG. So AT together with TE is	equal to	greater than
+the whole book	39	gone	e size of the arc DBG. So the angles MBG	and	
+the whole book	57	typo	line that goes out from A and cuts the	circle	cirlce
+the whole book	101	swap	second from it, one cuts off the arc DH	equal to	greater than
+the whole book	173	gone	f its sum with AB is AE; so EB is known,	and	
+the whole book	206	typo	of the two arcs and the chord of their	difference	diffeernce
+the whole book	215	swap	chord of what completes the arc of the	longer	shorter
+the whole book	216	gone	o arcs; and when we subtract the smaller	of	
+the whole book	223	typo	Its calculation: We	multiply	multilpy
+the whole book	227	swap	f the division is added to this sum and	half	a third
+the whole book	249	gone	y on him, finished composing it in Rajab	of	
+the whole book	L18	typo	rop the product of the perpendicular by	itself	iteslf
+the whole book		by hand	. **The man.** Abū al-Rayḥān al-Bīrūnī	was born in 973 in Khwārazm, south of the Aral Sea, and died	was born in 973 in Khwārazm, north of the Aral Sea, and died
+the whole book		by hand	nother; one can begin with any of them.	Whoever likes old problems will go to the birds	Whoever like old problems will go to the birds
+the whole book		by hand	ch of the two products is the square of	the line that touches the circle	the line that touch the circle
+the whole book		by hand	east a generation older than al-Bīrūnī.	He took part in the quarrel about the regular heptagon	He took part in the quarrel about the regular hexagon
+the whole book		by hand	urth of the circle, and \(DB\) is less.	This is the fault that he finds in the report.	This is fault that he finds in the report.
+the whole book		by hand	eter. 116: his *Elements of Geometry*.	Menelaus of Alexandria worked about the year 100.	Menelaus of Alexandria worked about the year 1000.
+the whole book		by hand	ide that faces it. جيب | jayb | sine |	Half the chord of twice the arc (61)	Twice the chord of half the arc (61)
+the whole book		by hand	f Arabic Science* 6, 1982, pp. 133–159.	They found out which leaves of the manuscript belong to the book.	They find out which leaves of the manuscript belong to the book.
+the whole book		by hand	oofs and their authors Who found what,	by the word of both versions	by the word of both version

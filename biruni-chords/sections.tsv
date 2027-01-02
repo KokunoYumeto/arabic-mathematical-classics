@@ -1,0 +1,89 @@
+first passage	last passage	heading	Arabic heading	line below the heading
+1	6	Preface		A friend has blamed him for his love of one theorem. He answers: what geometry is for, and why so many proofs are worth having.
+7	13	The claim	الدعوى	One theorem, and the ways in which its figure can lie.
+14	15	Proof of it by Ādharkhur ibn Ushtādh Jushnas	البرهان عليه لاذرخور ابن اشتاذ جشنس	The line GB is drawn on, and a second perpendicular is let fall.
+16	17	Proof of it from Archimedes’s *Book of Circles* and the book of Serenus the Theban on the *Elements of Geometry*	البرهان عليه من كتاب الدوائر لارشميدس وكتاب سارينوس الثيبائى فى الاصول الهندسية	A piece as long as the arc DB is cut off from the other half.
+18	20	Proof by Abū Saʿīd al-Ḍarīr, in Jurjān	برهان ابى سعيد الضرير بجرجان	The same, begun at the other end.
+21	24	Abū ʿAlī al-Ḥasan ibn al-Ḥasan al-Baṣrī	ابو على الحسن بن الحسن البصرى	With a four-sided figure in the circle.
+25	26	Abū Saʿīd Aḥmad ibn Muḥammad ibn ʿAbd al-Jalīl al-Sijzī	ابو سعيد احمد بن محمد بن عبدالجليل السجزى	With two parallels: the shortest of them all.
+27	27	Al-Bīrūnī’s own proof		With the diameter that goes through D.
+28	29	Abū ʿAbd Allāh Muḥammad ibn Aḥmad al-Shannī	ابو عبدالله محمد بن احمد الشنى	Close to the one before, with similar triangles.
+30	31	The judge Abū ʿAlī al-Ḥasan ibn al-Ḥārith al-Ḥubūbī	القاضى ابو على الحسن بن الحرث الحبوبى	With a second perpendicular, let fall from a point that is as far from A as D is from B.
+32	34	Abū Naṣr Manṣūr ibn ʿAlī ibn ʿIrāq, client of the Commander of the Faithful	ابو نصر منصور بن على بن عراق مولى امير المؤمنين	If it were greater, something absurd would follow.
+35	39	Al-Bīrūnī’s own proofs		Three times, from three of his books, he shows that AZ is equal to BG.
+40	41	Abū ʿAbd Allāh al-Shannī	ابو عبدالله الشنى	With two similar triangles, from which a common angle is taken away.
+42	44	Abū ʿAlī al-Ḥubūbī	ابو على الحبوبى	The line DZ is drawn on to the other side of the circle.
+45	47	Archimedes in the *Book of Circles*	ارشميدس فى كتاب الدوائر	From here on the line AB is drawn on beyond B.
+48	49	Ādharkhur ibn Ushtādh Jushnas	اذر خور ابن اشتاذ جشنس	With three equal lines that go out from D.
+50	52	Archimedes, and one of the Greeks	ارشميدس وبعض اليونانيين	With two obtuse angles.
+53	53	Al-Bīrūnī’s own proof		From his book on the tables of al-Khwārizmī. There is a gap in it; see the notes.
+54	55	Abū Saʿīd al-Sijzī	ابو سعيد السجزى	The point D becomes the center of another circle.
+56	57	Abū Saʿīd al-Jurjānī	ابو سعيد الجرجانى	The other circle is drawn.
+58	59	Abū Saʿīd al-Sijzī	ابو سعيد السجزى	Two circles that touch each other.
+60	64	Another claim about the bent line	دعوى اخرى فى الخط المنحنى	A line that is cut into equal and into unequal parts has a property that Euclid knew. The chords of an arc have it too.
+65	68	One of the Greeks, and Abū Saʿīd al-Sijzī, and Abū ʿAlī al-Baṣrī	احد اليونانيين وابو سعيد السجزى وابوعلى البصرى	The same property in a triangle with two equal legs.
+69	70	Al-Bīrūnī’s own proof		With squares and rectangles that one can see.
+71	72	Abū Naṣr al-Jaʿdī	ابو نصر الجعدى	From the first claim and the theorem of Pythagoras.
+73	75	Abū Saʿīd al-Sijzī	ابو سعيد السجزى	With the chords of another circle.
+76	77	A way of Abū Naṣr al-Jaʿdī	طريق لابى نصر الجعدى	From here on the first claim is no longer needed.
+78	79	Abū ʿAbd Allāh al-Shannī	ابو عبدالله الشنى	The line GB is drawn on until it is as long as AB.
+80	81	Al-Bīrūnī’s own proofs		One with Ptolemy’s theorem, and one without it.
+82	83	Sulaymān ibn ʿIṣma al-Samarqandī	سليمان بن عصمة السمرقندى	From a book on measuring figures with many sides.
+84	85	Abū al-Ḥasan ʿAlī ibn ʿAbd Allāh ibn Bāmshādh	ابو الحسن على بن عبد الله بن بامشاذ	After the pattern of Ptolemy.
+86	88	Abū al-Ḥasan al-Miṣrī, in Samarqand	ابو الحسن المصرى بسمرقند	A report that al-Bīrūnī does not trust.
+89	92	The completing of this second claim with its second part, so that it becomes a third claim	اتمام هذه الدعوى الثانية بقسمها الثانى حتى تكون دعوى ثالثة	What if the arc is not divided but made longer?
+93	95	Abū al-Ḥasan ibn Bāmshādh	ابو الحسن بن بامشاذ	With similar triangles. Al-Khāzin has nearly the same.
+96	97	A proof of this by one of them, whose name was not mentioned	برهان لبعضهم على ذلك ولم يذكر اسمه	With a perpendicular and a line that is as long as BG.
+98	103	How the two claims prove each other		From the third claim to the second, and from the second to the third.
+104	107	A fourth claim about the bent line	دعوى رابعة على الخط المنحنى	Two triangles stand on one chord. What does the one have more than the other?
+108	109	Abū Naṣr al-Jaʿdī	ابو نصر الجعدى	With four small triangles.
+110	113	Abū ʿAbd Allāh al-Shannī	ابو عبدالله الشنى	The only proof that does without the first claim. After it al-Bīrūnī derives the first claim from the fourth.
+114	114	What these properties are for		
+115	118	Drawing from two given points two lines that enclose a given angle and whose sum is equal to a given line	اخراج خطين من نقطتين مفروضتين يحيطان بزاوية مفروضة يساوى مجموعهما خطا مفروضا	One side of a triangle is known, the angle that faces it, and the sum of the two other sides.
+119	123	Drawing from two given points two lines that enclose a given angle and of which the one exceeds the other by a given line	اخراج خطين من نقطتين مفروضتين يحيطان بزاوية مفروضة ويكون فضل احدهما على الآخر مساويا لخط مفروض	The same, if their difference is known.
+124	126	Another way	طريق آخر	Without the half circle.
+127	129	Drawing from two given points two lines that enclose a given angle and whose product is equal to a given surface	اخراج خطين من نقطتين مفروضتين تحيطان بزاوية معطاة ويكون ضرب احدهما فى الآخر مساويا لسطح مفروض	The same, if their product is known.
+130	132	Another way	طريق آخر	With a circle around D.
+133	136	Drawing from two given points two lines that enclose a given angle and of which the one is to the other in a given ratio	اخراج خطين من نقطتين مفروضتين تحيطان بزاوية معطاة وتكون نسبة احدهما الى الآخر كنسبة معطاة	The same, if their ratio is known. Here the bent line does not help.
+137	138	Making in a given circle a triangle the sum of whose sides is equal to a given line	عمل مثلث فى دائرة مفروضة يساوى مجموع اضلاعه خطا مفروضا	The three sides together, and the circle, are known.
+139	144	Proof of the procedure of Archimedes for finding the perpendiculars of triangles whose sides are known	برهان عمل ارشميدس فى استخراج اعمدة المثلثات المعلومة الاضلاع	The three sides of a triangle are known. Where does the perpendicular fall?
+145	147	Proof of the procedure of Archimedes for the area of triangles by the differences	برهان عمل ارشميدس فى مساحة المثلثات بالتفاضل	Today’s formula of Heron, with a proof by al-Shannī.
+148	153	Proof of the procedure of the Indians for the area of the trapezium in the circle, by Abū ʿAbd Allāh al-Shannī	برهان عمل الهند فى مساحة المنحرف فى الدائرة لابى عبد الله الشنى	Brahmagupta’s rule for four sides. This is the earliest proof of it that we know.
+154	155	Bringing the proof for a procedure of Muḥammad ibn al-Ṣabbāḥ in observing the greatest declination	اقامة البرهان على عمل لمحمد بن الصباح فى رصد الميل الاعظم	A rule whose author gave no proof: the Sun’s rising is observed on three days.
+156	158	Finding the place of the Sun’s apogee and the distance between the centers by observing three points that are quarter circles apart in sight; from my book *Opening the Way to Determining the Motion of the Sun*	معرفة موضع اوج الشمس وما بين المركزين من رصد ثلاث نقط بينها فى الرؤية ارباع دوائر من كتابى فى التطريق الى تحقيق حركة الشمس	Where the Sun is farthest from us, and how far the center of its circle is from the Earth.
+159	162	Finding this from two points of the ecliptic that are half a circle apart, however far the third may be from them	معرفة ذلك من نقطتين فى فلك البروج بينهما نصف دائرة وبعد الثالثة عنهما كيف اتفق	The same from two opposite points and any third one.
+163	164	Solving the equation for half the eccentric circle, from a book of mine devoted to this matter	حل التعديل لنصف الفلك الخارج المركز من كتاب لى مخصوص بهذا المعنى	From the even motion of the Sun to the place where we see it.
+165	169	Finding the eclipsed part of one of the two luminaries, from my book *Useful Questions*	معرفة القطعة المنكسفة من احد النيرين من كتابى فى المسائل المفيدة	How much of the Sun or the Moon is covered in an eclipse.
+170	173	Finding the arc of retrogradation of a planet, from my book *Refuting the Slander by Bringing the Proof for al-Khwārizmī’s Procedures in His Zīj*	معرفة قوس رجوع الكوكب من كتابى فى ابطال البهتان بايراد البرهان على اعمال الخوارزمى فى زيجه	How far a planet goes back before it turns again.
+174	175	A problem that finding the distances made necessary, in my treatise on *What the Phenomena Above Indicate for the Events Below*	مسئلة احوج اليها معرفة الابعاد فى مقالتى فى دلالة الآثار العلوية على الاحداث السفلية	How high is a thing that is seen from two places?
+176	178	The problem of the palm, which comes up in the book of *al-jabr* and *al-muqābala*	مسئلة النخلة ويجىء ذكرها فى كتاب الجبر والمقابلة	A beam breaks, and its head comes down to the ground.
+179	182	The problem of the two birds and the fish, which goes round in the book of *al-jabr* and *al-muqābala*	مسئلة الطائرين والسمكة وهى متداولة فى كتاب الجبر والمقابلة	Two birds start from two palms and reach the same fish at the same time.
+183	186	The chords of the circle	ذكر اوتار الدائرة	Why one chord must be known before all others, and which one.
+187	190	Finding the chord of the tenth in the circle	معرفة وتر العشر فى الدائرة	The bent line leads to the golden section.
+191	193	Finding the chord of what completes to half the circle any arc whose chord is known	معرفة وتر تتمة كل قوس معلومة الوتر الى نصف الدائرة	From the chord of an arc to the chord of the rest of the half circle.
+194	196	Finding the chord of twice any arc whose chord is known, and finding the chord of half the arc whose chord is known, though the traces of these properties do not in fact show in it	معرفة وتر ضعف كل قوس معلومة الوتر ومعرفة وتر نصف القوس المعلومة الوتر وان لم تظهر فيه آثار هذه الخواص بالفعل	Two rules for which the bent line is not needed.
+197	199	Finding the chord of the eighth	معرفة وتر الثمن	
+200	201	Finding the chord of the sum of two arcs whose chords are known	معرفة وتر مجموع قوسين معلومتى الوتر	
+202	203	Finding the chord of half the sum of two arcs whose chords are known	معرفة وتر نصف مجموع قوسين معلومتى الوتر	
+204	206	Finding the chord of what lies between two arcs whose chords are known	معرفة وتر ما بين قوسين معلومتى الوتر	
+207	209	Finding the chord of the sum of two arcs whose chords are known, and finding the chord of their difference, side by side	معرفة وتر مجموع قوسين معلومتى الوترين ومعرفة وتر تفاضل ما بينهما بالتجاور	Both in one drawing.
+210	212	Another way	طريق آخر	
+213	216	Another way, by someone other than me	طريق آخر لغيرى	The way of his teacher Abū Naṣr.
+217	220	He has another way of finding the one of them from the other, which he gives in the book mentioned	وله فى استخراج احدهما من الآخر طريق آخر اورده فى الكتاب المذكور	By the second claim, in one line.
+221	223	Another way to this, of mine	طريق آخر فى ذلك لى	
+224	227	Finding the chord of what completes to half the circle an arc whose chord is known, when the sum of the diameter of the circle and the chord of what completes the arc is known and each of them by itself is unknown	معرفة وتر تتمة قوس معلومة الوتر الى نصف الدائرة اذا كان جملة قطر الدائرة مع وتر التتمة معلومة وكل واحد منهما بانفراده مجهول	The problem of the palm comes back.
+228	229	Finding the chord of an arc and the chord of what completes it to half of a circle whose diameter is known, when the two chords are known by their sum and unknown each apart	معرفة وتر القوس ووتر تتمتها الى نصف الدائرة المعلومة القطر اذا كان الوتران بمجموعهما معلومين وبالتفصيل مجهولين	Two lines are to be found from their sum and the sum of their squares.
+230	232	Finding each of the chords of two successive arcs, when the ratio of the one to the other is known and the chord of their sum is known	معرفة كل واحد من وترين لقوسين متواليتين اذا كانت نسبة احدهما الى الآخر معلومة ووتر مجموعهما معلوما	
+233	237	The chord of one part of the three hundred and sixty parts of the round	ذكر وتر الجزء الواحد من ثلاثمائة وستين جزءا من الدور	Halving leads down to the chord of three parts, and there the way ends.
+238	245	Contriving a way to find the chord of a third of an arc whose chord is known	الاحتيال لاستخراج وتر ثلث القوس المعلومة الوتر	An arc is to be divided into three. First with a line that can only be placed by trying, then by calculation.
+246	249	The end		
+L1	L3	The book of finding the chords in the circle by means of the properties of the bent line that falls in it, collected by Abū al-Rayḥān Muḥammad al-Bīrūnī	كتاب استخراج الاوتار فى الدايرة بخواص الخط المنحنى الواقع فيها جمع ابى الريحان محمد البيرونى	How al-Bīrūnī began the other version: without al-Rāzī, and with more about his friends.
+L4	L5	Proof by Abū ʿAbd Allāh Muḥammad ibn Aḥmad al-Shannī	برهان لابى عبد الله محمد بن احمد الشنى	The proof of passage 29, with its reasons in order.
+L6	L7	A second proof by Abū ʿAbd Allāh al-Shannī	برهان ثان لابى عبد الله الشنى	The second claim is proved, and the first one follows from it.
+L8	L9	A second proof by Abū Naṣr Manṣūr ibn ʿAlī ibn ʿIrāq	برهان ثان لابى نصر منصور بن على بن عراق	The shortest of this family of proofs. The longer version does not have it.
+L10	L11	From the first claim to the second		And the second one, said of two bent lines.
+L12	L12	The area of a triangle with two equal sides		In the shorter version this stands after the proof of passage 147.
+L13	L14	Finding the chord of twice any arc whose chord is known; mine	معرفة وتر ضعف كل قوس معلومة الوتر لى	
+L15	L16	Finding the chord of half any arc whose chord is known; mine	معرفة وتر نصف كل قوس معلومة الوتر لى	
+L17	L18	Finding the chord of the sum and the chord of the difference; mine, in the reasons for Ḥabash’s *zīj*	معرفة وتر المجموع ووتر التفاضل لى فى علل زيج حبش	The proof behind passage 212.
+L19	L21	The mother chords, and the end of the shorter version		The chord of one part “has worn them all out.”

@@ -1,0 +1,19 @@
+% One of the short works: the English with the original, notes and glossary at the back. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=22mm,headheight=16pt,headsep=13pt,footskip=27pt]{geometry}
+\input{preamble}
+\renewcommand{\ENtitle}{al-Bīrūnī, \emph{On Finding the Chords in the Circle}}
+\begin{document}
+\pagestyle{nila}
+\input{front}
+\input{contents}
+\clearpage
+\input{body}
+\WideText
+\input{notes}
+\input{words}
+\clearpage\gdef\ArRun{البيرونى، استخراج الاوتار فى الدائرة}\pagestyle{arab}\Drop{original}{0}{The Arabic text}\ArHead{\fontsize{20}{30}\selectfont\color{Ink}}{النصّ العربى}\vskip 1pt\Rule\vskip 9pt\Or{}{}{الأرقام في الهامش هي أرقام الفقرات، وبالنقر على الرقم يُنتقل إلى الترجمة الإنكليزية. النصّ هو نصّ مخطوطة بتنه )سنة \AN{631} هـ(، والأرقام الصغيرة في السطور هي أرقام أوراقها. احتفظنا برسمها )فى، مسئلة، الثلاثة الارباع(، وما بين القوسين المنكسرين ساقط منها، وما بين المعقوفين مكرر فيها. وعلى حروف الأشكال خطّ كما في المخطوطات. ومواضع مخالفتنا لها مذكورة في قائمة القراءات بعد النصّ. والفقرات الأخيرة من الرواية القصيرة، عن مخطوطة ليدن.}\vskip 6pt\input{original}\clearpage\pagestyle{nila}
+\input{readings}
+\input{backmatter}
+\end{document}

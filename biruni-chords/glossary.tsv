@@ -1,0 +1,103 @@
+group	Arabic	in Latin letters	English	explanation
+The bent line	الخط المنحنى	al-khaṭṭ al-munḥanī	the bent line	Two chords that meet on the circle, taken as one line (8). The word comes from the Arabic Archimedes. Today one says broken line or broken chord; so does our English of the *Canon*.
+The bent line	عطف، انعطف	ʿaṭafa, inʿaṭafa	to bend; to bend back, to bend over	Of the line in the arc (8, 116) and of the beam that has broken (177).
+The bent line	دعوى	daʿwā	claim	What is said to be true and has still to be proved (7). There are four of them (60, 89, 104).
+The bent line	مقدمة	muqaddima	lemma	“What is put first,” to be used in another proof (27, 61).
+The bent line	خاصية، خواص	khāṣṣiyya, khawāṣṣ	property	What a claim says of the figure once it is proved (61).
+The bent line	سوابق، لواحق	sawābiq, lawāḥiq	what went ahead, what followed after	Proofs that do without the other claim, and proofs that need it (75). The shorter version sorts all proofs of the second claim by these two words.
+The bent line	اخمص القوس	akhmaṣ al-qaws	the hollow of the arc	Strictly the hollow of the foot (36).
+The bent line	حدبة الخط	ḥadabat al-khaṭṭ	the hump of the bent line	The other side of it (36).
+The circle	دور	dawr	the round	The whole way around the circle (11), in the chapters on chords divided into 360 parts.
+The circle	نصف الدور	niṣf al-dawr	half the round, half the circle	
+The circle	قوس	qaws	arc	
+The circle	وتر	watar	chord	The string of the bow. Of an angle in a triangle: the side that faces it.
+The circle	جيب	jayb	sine	Half the chord of twice the arc (61), so a line and not a ratio.
+The circle	الجيب كله	al-jayb kulluhu	the whole sine	The greatest sine, half the diameter (155).
+The circle	جيب التمام	jayb al-tamām	the sine of the complement	Our cosine, as a line (164).
+The circle	تتمة	tatimma	what completes (an arc)	The rest of it to half the circle (191), or to the whole circle (72).
+The circle	تمام	tamām	supplement; complement	What is missing to half the circle (201, 214); with sines what is missing to a fourth of it (155, 164).
+The circle	سهم	sahm	sagitta	The arrow: from the middle of the chord to the middle of the arc (231).
+The circle	منتصف	muntaṣaf	the middle	Of an arc, of a line (9).
+The circle	قطر	quṭr	diameter	
+The circle	مركز	markaz	center	
+The circle	بعد	buʿd	distance	The opening of the compasses with which a circle is described (55); also a distance in the sky or on the ground.
+The circle	قطعة	qiṭʿa	segment; piece	Of a circle (52); the piece of a disk that is covered (167).
+The circle	قطاع	qiṭāʿ	sector	(168)
+The circle	قوس تقبل زاوية	qaws taqbalu zāwiya	an arc that takes an angle	All angles that stand on the chord and have their point on the arc are equal (118).
+The circle	المثلث الواقع فى الدائرة	al-muthallath al-wāqiʿ fī l-dāʾira	the triangle that falls in the circle	Its corners lie on the circle (138).
+Lines, angles, and surfaces	ساقان	sāqān	the two legs	The equal sides of a triangle, or the two sides beside the base (41, 67).
+Lines, angles, and surfaces	قاعدة	qāʿida	base	
+Lines, angles, and surfaces	عمود	ʿamūd	perpendicular	“Let fall” on a line or “drawn from” a point.
+Lines, angles, and surfaces	اخرج على استقامته	ukhrija ʿalā istiqāmatihi	drawn on in its direction	Made longer, as a straight line.
+Lines, angles, and surfaces	زاوية خارجة	zāwiya khārija	outer angle	(33)
+Lines, angles, and surfaces	زاوية متبادلة	zāwiya mutabādila	alternate angle	(44)
+Lines, angles, and surfaces	منفرجة، حادة، قائمة	munfarija, ḥādda, qāʾima	obtuse, acute, right	
+Lines, angles, and surfaces	متقاطر	mutaqāṭir	diametrically opposite	(160)
+Lines, angles, and surfaces	سطح	saṭḥ	surface	Also a rectangle, and the product of its two sides (69, 127).
+Lines, angles, and surfaces	متوازى الاضلاع	mutawāzī l-aḍlāʿ	with parallel sides	
+Lines, angles, and surfaces	منحرف	munḥarif	trapezium	In Euclid’s sense: a four-sided figure other than the square, the oblong, the rhombus, and the rhomboid. In the rule of the Indians any four-sided figure in a circle (148); in passage 83 one with two parallel sides, and the book says so.
+Lines, angles, and surfaces	علم	ʿalam	gnomon	What is left of a square when a smaller one is taken out of its corner (141). Strictly a mark, a sign.
+Lines, angles, and surfaces	تكسير	taksīr	area	(146, 167)
+Lines, angles, and surfaces	مساحة	misāḥa	measuring; area	(36, 83, 168)
+Lines, angles, and surfaces	مسقط الحجر	masqaṭ al-ḥajar	the place where the stone falls	The foot of a perpendicular; the word comes from the plumb line (140).
+Lines, angles, and surfaces	احاطة	iḥāṭa	the way around	The perimeter (113).
+Quantities and reckoning	يقوى على	yaqwā ʿalā	its square is the sum of the squares of …	“Has power over”: the Greek *dynatai*. The side that faces the right angle has power over the other two (15).
+Quantities and reckoning	قوة	quwwa	square; potency	(15, 72); in passages 184 and 241 the potency of the philosophers.
+Quantities and reckoning	ضرب، مضروب	ḍarb, maḍrūb	times; product	
+Quantities and reckoning	مربع	murabbaʿ	square	
+Quantities and reckoning	جذر	jidhr	root	
+Quantities and reckoning	نسبة	nisba	ratio	
+Quantities and reckoning	وسط فى النسبة	wasaṭ fī l-nisba	the mean in the ratio	(149, 152)
+Quantities and reckoning	بالتركيب	bi-l-tarkīb	by composition	From \(a:b=c:d\) one goes to \((a+b):b=(c+d):d\) (244).
+Quantities and reckoning	نسبة ذات وسط وطرفين	nisba dhāt wasaṭ wa-ṭarafayn	extreme and mean ratio	The golden section (189).
+Quantities and reckoning	فضل	faḍl	excess, difference	
+Quantities and reckoning	تفاضل	tafāḍul	difference	Of two arcs (206, 207).
+Quantities and reckoning	مجموع، جماعة، جملة	majmūʿ, jamāʿa, jumla	sum, the whole	
+Quantities and reckoning	محفوظ	maḥfūẓ	the number kept	A result that one keeps in mind or writes aside (155, 209).
+Quantities and reckoning	حساب	ḥisāb	calculation	“Its calculation”: the rule that follows from a proof (190).
+Quantities and reckoning	موامرة	muʾāmara	working	The steps of a calculation (66, 164).
+Quantities and reckoning	تنصيف، تضعيف	tanṣīf, taḍʿīf	halving, doubling	(196)
+Quantities and reckoning	منطق	munṭiq	rational	Strictly “speaking” (186).
+Quantities and reckoning	مفروض، معطى	mafrūḍ, muʿṭā	given	
+Quantities and reckoning	مطلوب	maṭlūb	the thing sought	
+Quantities and reckoning	وضع، اوضاع	waḍʿ, awḍāʿ	position	The different ways in which a figure can lie (11).
+Proof	برهان	burhān	proof	
+Proof	برهانه انا	burhānuhu annā	Proof: we ...	
+Proof	مثال	mithāl	example	The claim said over again with the letters of the figure (9).
+Proof	شكل	shakl	figure; proposition	(182; 63, 116)
+Proof	اصول	uṣūl	elements, principles	Euclid’s *Elements* (63); the elements of geometry (114); the principles of geometry (241).
+Proof	طريق	ṭarīq	way	
+Proof	عمل	ʿamal	procedure; construction	(139, 154)
+Proof	مشترك	mushtarak	common	“We take it as common”: we add the same to both sides, or take it from both (39, 62).
+Proof	خلف	khulf	absurd	(33, 181)
+Proof	احتيال، حيل	iḥtiyāl, ḥiyal	contriving, devices	Ways that are not those of geometry (238, 241).
+Proof	الآلة والتحريك	al-āla wa-l-taḥrīk	the instrument and moving it	(241)
+Proof	القطع الزائد	al-qaṭʿ al-zāʾid	hyperbola	“The section that exceeds” (241).
+The sky	زيج	zīj	*zīj*	A book of astronomical tables with rules for their use (38, 53).
+The sky	فلك البروج	falak al-burūj	ecliptic	(157)
+The sky	الفلك الخارج المركز	al-falak al-khārij al-markaz	the eccentric circle	The circle on which the Sun moves evenly; its center is not that of the Earth (157).
+The sky	الفلك الممثل	al-falak al-mumaththal	the parecliptic	“The likened circle”: a circle in the plane of the ecliptic and around its center (164).
+The sky	ما بين المركزين	mā bayn al-markazayn	the distance between the centers	The eccentricity (156).
+The sky	اوج	awj	apogee	(156)
+The sky	البعد الابعد، البعد الاقرب	al-buʿd al-abʿad, al-buʿd al-aqrab	the farthest distance, the nearest distance	(164)
+The sky	حصة	ḥiṣṣa	argument	How far the Sun is from the apogee on its own circle (164).
+The sky	وسط، الحركة الوسطى	wasaṭ, al-ḥaraka al-wusṭā	the mean place, the mean motion	(157, 164)
+The sky	مقوم	muqawwam	true	The true place, as it is seen from the Earth (164).
+The sky	تعديل	taʿdīl	equation; adjustment	What is added to the mean place or taken from it to get the true one (163); once simply an adjustment (229).
+The sky	فلك التدوير	falak al-tadwīr	epicycle	(171)
+The sky	حامل	ḥāmil	deferent	“What carries” the epicycle (171).
+The sky	مقام	maqām	station	Where a planet stands still before it turns back (171).
+The sky	قوس الرجوع	qaws al-rujūʿ	the arc of retrogradation	(170)
+The sky	مسير الطول، مسير الاختلاف	masīr al-ṭūl, masīr al-ikhtilāf	the motion in longitude, the motion in anomaly	(171)
+The sky	سعة المشرق	saʿat al-mashriq	the amplitude of rising	The arc of the horizon between the place where the Sun rises and the east point (155).
+The sky	الميل الاعظم	al-mayl al-aʿẓam	the greatest declination	The angle between the ecliptic and the equator (154).
+The sky	مدار	madār	day-circle	The circle that the Sun describes in one day (155).
+The sky	عرض	ʿarḍ	latitude; width	Of a place (155), of the Moon (167), of a river (180).
+The sky	كاسف، منكسف	kāsif, munkasif	the eclipser, the eclipsed	(166)
+The sky	جرم، نير	jirm, nayyir	body; luminary	The Sun and the Moon are the two luminaries (165).
+Words of the preface	فضول	fuḍūl	superfluous things	What goes beyond need (2). Al-Rāzī’s word, turned against him.
+Words of the preface	كفاية	kifāya	what suffices	(2)
+Words of the preface	عذل	ʿadhl	blame	(4, 6)
+Words of the preface	اسامر	asāmir	evening talks	(6)
+Words of the preface	نكتة	nukta	point	The one thing to which all comes back (6).
+Words of the preface	التساهل	al-tasāhul	looseness	Taking something lightly in a calculation (235).

@@ -1,0 +1,512 @@
+passage or kind of line	page of the manuscript	the next columns as the instructions say				
+PAGE	P01r	بسم الله الرحمن الرحيم كتاب ابى الريحان	C001			
+C001	P01r	بسم الله الرحمن الرحيم	-	كتاب ابى الريحان محمد بن احمد البيرونى فى استخراج الاوتار فى الدائرة بخواص الخط المنحنى الواقع فيها	certain	the title of the book stands in the same line as the basmala, overlined, and runs into line 2; the text lacks it
+C002	P01r	النازل عليه من منتصفها	والتنفير عن خواصه	والتنقير عن خواصه (?)	doubtful: the word lies under a stain, the strokes are والىىعىر and the dots cannot be told apart	sense asks for التنقير (to inquire into), not التنفير (to scare away)
+C002	P01r	من فضول الهندسة من غير ان	-	يشعر	certain	the text lacks the verb: من غير ان يشعر بحقيقة الفضول
+C002	P01r	بفضول الدنيا الى	العتاد والرياسة	ال[ڡ/ع]ـ.. او الرياسة (?)	doubtful: word blotted and written over; after ال a closed loop with a dot above it, then a long stroke, then what looks like او or ا + و	no د can be seen; could be الغنى او الرياسة or الغناء والرياسة
+C002	P01r	ولم يزل الناس	اعدى ما جهلوا	اعدا ما جهلوا	certain	that is اعداء ما جهلوا, enemies of what they do not know
+C003	P01r	وانت فلو تحققت	ماهية الهندسة	مايية الهندسة	certain: two teeth, dots below	that is مائية, the older form of the word; same sense
+C003	P01r	ومكيل وموزون	مما بين مركز العالم	ما بين مركز العالم	fairly certain: only one head before the alif	
+C003	P01r	تعقل الصور مجردة عن	-	المواد	certain	مجردة عن المواد ويتصور حقيقة البرهان; the text lacks the noun
+C003	P01r	فى المنطق مهما	الزم مسلك صناعته	لزم مسلك صناعته	certain: no alif	
+C005	P01r	وذلك ان	يفعل	تفعل or لفعل (?)	doubtful: the first stroke is tall, with one dot above to its left; also a hole between و and لك (وذلك or وكذلك)	
+C005	P01r	اذا لم	يقنع فى المطلوب	اقتنع فى المطلوب	certain: alif and two dots above	first person
+C005	P01r	عن نتائج هى	عمدة علم الهيئة	عدة علم الهيئة	fairly certain: ع then د directly, no م	عُدّة, the equipment of astronomy
+C006	P01r	عذرى لديك فيما	جمت حوله	حمت حوله	certain for the rasm, no dot under the first letter	حمت from حام, to hover around
+C008	P01r	تلك القوس عمود فانه	يقسم به بنصفين	ينقسم به بنصفين	certain: a tooth more, dots	
+C009	P01r	فى قوس ا ب ج قد	أنزل عليه	نزل عليه	certain: no alif	
+FIGURE	P01r	C010	ا ب ج د ه	Segment of a circle: arc from ا (right) over د (top) and ب to ج (left, lower). Lines AB and BC; from D the perpendicular DE on AB. The letter ا is hidden in the end of the text line beside it; no line DA, DB or DC		
+NOTE C011	P01r	فيصير فى الدعوى ط ع مساويا لمجموع	ع ب - ب ج	ع ب - ب ج	no difference, text = manuscript	the geometry asks for ع ب - ب ا: in the second position the broken line is ط ب ا, as the line before says (ط ب greater than ا ب); the manuscript clearly has لح = ب ج
+PAGE	P01l	مك على خط اب فان كه بالضرورة	C013			
+FIGURE	P01l	C011-C013	م د ط س ع ب ه ك ا ج	Whole circle, at the top of the page. Chord AB nearly horizontal, ا right, ب left. From م (top of the circle) the perpendicular MK on AB; from د (upper left) the perpendicular DE on AB; chord BC to ج (lower right); chord BT to ط (upper right, beyond ا); from س (left, between د and ب) the perpendicular SO on BT, its foot is ع. A white patch hides part of BT near ط and another a bit of the circle at lower left. The letter ع is missing in the letters of the print		
+C013	P01l	فان ك ه بالضرورة تساوى	ضعف وتر ب ج	نصف وتر ب ج	certain	geometry: half. AE=(AB+BC)/2, AK=AB/2, so KE=BC/2
+C015	P01l	و ج ز مساو	له ب	لها (ل ه ا)	certain	geometry: ه ا. Triangles DZC and DEA are equal, so CZ = EA
+C015	P01l	د ز - ز ب كما يقوى على	د ن - ه ب	د ه - ه ب	certain	geometry: د ه
+C015	P01l	لكن د ز مساو لد ه فتبقى	ز ب مساوية	قوة ز ب مساوية	certain, the first two letters of قوة are damaged	sense: مساوية لقوة ب ه
+FIGURE	P01l	C015	ا ب ج د ه ز	Segment of a circle, ا right, د top, ب left, ج lower left. AB, CB produced upwards to ز outside the circle, DZ perpendicular on it, DE perpendicular on AB, DA, DC. A white patch covers the crossing of AB and DC; a line DB cannot be seen		
+C017	P01l	ونصل د ح - د ب	-	ونجعل	certain	ونجعل ه ز مساويا لهب
+C017	P01l	وقوس ح ا الباقية	متساوية	مساوية	certain	مساوية لقوس ب ج
+FIGURE	P01l	C017	ا ب ج د ه ز ح	Segment of a circle, ا right, ح on the arc between ا and د, د top, ب, ج lower left. AB, BC; DB, DE perpendicular on AB, DZ (ز on AB between ه and ا), DA, DH to ح, AH		
+C018	P01l	heading, before برهان ابى سعيد	(ج)	-	certain: only the dividing dots stand there	
+C019	P01l	فد ب د ز اذن متساويان	وخط د ه يقسم	وعمود د ه يقسم	certain	
+NOTE C024	P01l	ثم قال ان شكل	ا ح ه د ب	ا ح ه د ب	no difference, text = manuscript	the geometry asks for ا ح د ب (quadrilateral in the circle), without ه; the manuscript has the ه
+NOTE C024	P01l	ولكن زاويتا	د ه ب - د ب ز	د ه ب - د ب ز	no difference, text = manuscript	the geometry asks for د ز ب in place of د ه ب; the manuscript has a closed round letter between د and ب, so ه
+PAGE	P02r	وما بقى فعلى مثال ما تقدم	C024			
+C026	P02r	وبقيت قوسا ح د -	ه ج	ب ج	certain (written like all the other ب ج)	geometry: ب ج
+C026	P02r	متساويتان ووتر	ز د	ز د or و د in the line; in the right margin beside this very line a ح with a stroke above it	margin certain, line: first letter ز or و	the margin corrects to ح د, which the geometry asks for: ح د = ط ه
+FIGURE	P02r	C026	ا ب ج د ه ح ط	Segment of a circle, ا right, ح on the arc between ا and د, د top, ب, ج lower left. AB, BC, DE perpendicular on AB, HT (ح ط) perpendicular on AB, HD (ح د) parallel to AB, DA		
+C027	P02r	و د ه على استقامته الى	ز	ل	fairly certain: a tall letter hanging from the stroke above, then a bowl	geometry: ل, the line goes on as د ل
+C027	P02r	واخرجت	ع ج	ع ح	certain: the last letter has the tail of ح (ج/ح pair)	geometry: ع ح
+NOTE C027	P02r	كانت زاوية	ط ب ح	ط ب ح	no difference, text = manuscript	three letters, ط, a tooth, ح with its tail; the tooth is ب/ل or a ج. The geometry asks for ط ح د (or د ح ع), the angle in the half circle
+FIGURE	P02r	C027	ا ب ج د ه ح ط ك ل س (ع in a hole)	Whole circle. د top, ع at the bottom (the letter is lost in a white patch), diameter DKO with centre ك; chord DL through ه to ل (lower left); chord OH to ح (right of د), cutting AB at ط; DH; AB; from ك the line KS parallel to ED, to س in the middle of DH, cutting AB (this point م has no letter in the drawing); BC to ج (left). White patches cover ا, part of BC, and AB near ه. ا is written at the end of the text line beside it		
+C029	P02r	يقطع وتر ا ج بنصفين	-	فزاوية	certain	فزاوية ص قائمة
+FIGURE	P02r	C029	ا ب ج د ه ف ط ع ل	Whole circle. د top, ع bottom, diameter DO, cutting AB at ف and AC; chord DL cutting AB at ه; a chord from ع upwards cutting AB at ط and going on to the circle (its upper end has no letter); OL; AB; BC; AC nearly horizontal, ا right, ج left. ص (middle of AC, on the diameter) has no letter in the drawing; the ف looks like a د or و without dot		
+C031	P02r	ووصل ا ح وانزل	خط ح ط	عمود ح ط	certain	
+NOTE C031	P02r	مساويا له ب ووصل	ه ز	ه ز	no difference, text = manuscript	the geometry asks for د ز
+FIGURE	P02r	C031	ا ب ج د ه ح ط	Segment of a circle, ا right, ح, د top, ب, ج lower left. AB, BC, DB, DE and HT (ح ط) perpendicular on AB, DH, AH. No ز and no DZ in the drawing		
+PAGE	P02l	وقد قصدوها من مقاصد شتى	C033			
+C033	P02l	وقد قصدوها من	مقامد شتى	مقاصد شتى	certain	
+NOTE C033	P02l	فقاعدتا	د ز - د ح	د ز - د ح	no difference, text = manuscript	the geometry asks for د ب - د ح: triangles ADH and CDB, with AH = CB and AD = CD, have the bases DH and DB
+C033	P02l	فد ز - د ح من مثلث ز د ح متساويان	-	فزاويتا ح ز فيه متساويتان وضلعا ب د - د ح ايضا متساويان	certain	a whole sentence is missing in the text, by a jump from متساويان to متساويان; then follows فزاويتا ب ح فى مثلث ب د ح
+FIGURE	P02l	C034	ا ب ج د ز ح (ه without letter)	Segment of a circle, ا right, د top, ب, ج lower left. AB, BC, DB, DE perpendicular on AB (the foot has no letter that I can see), DZ, DH to ح on AB between ز and ا, DA. The line DC is broken: a piece from د to AB and a piece from ج, a patch between them		
+C035	P02l	مركبة على نصف القوس	المغطاة	المعطاة	certain: no dot above the ع	المعطاة, the given arc
+C035	P02l	تتمة قوس د ب الى نصف	المغطاة	المعطاة	certain: no dot	
+C035	P02l	وهو ب ج	فزاوية ا د ز	فزاويتا ا د ز	certain	dual, fits متساويتان
+C036	P02l	على حدبة الخط المنحنى دون	تقابلهما	تقابلها (?)	doubtful: a stroke too few for هما	
+C037	P02l	من طرف القطر الى	الطرف الآخر	طرفه الآخر	certain	
+C038	P02l	ونخرج	ح ب	ج ب	certain: dot below the ج (ج/ح pair)	geometry: ج ب, produced to ح
+C038	P02l	على قوس د ا ج	نتممها الى القائمتين	تتمتها الى القائمتين	fairly certain: four dots above	that is: its supplement to two right angles
+C038	P02l	الى القائمتين وهو زاوية	د ب ج	د ب ح	certain: ح with its tail (ج/ح pair)	geometry: د ب ح, the supplement of د ب ج
+C038	P02l	فزوايا د ب ا -	د ب ج	د ب ح	certain: ح with its tail (ج/ح pair)	geometry: د ب ح
+NOTE C038	P02l	فمثلثا	ا ج ب - د ب ج	ا ج ب - د ب ج	no difference, text = manuscript	the geometry asks for ا د ز - د ب ج
+C038	P02l	متساويان فا ح مساو	لب ح	لب ج	certain: the same form as every other لب ج, no tail (ج/ح pair)	geometry: ب ج. For فا ح, which the manuscript has too, the geometry asks for فا ز
+FIGURE	P02l	C038	ا ب ج د ه ز ح ط م	Whole circle, ا right, د top, ب left, ج lower left. AB produced beyond ب to ط; CB produced upwards to ح; DB produced beyond ب to م; DE perpendicular on AB, DZ (ز on AB between ه and ا), DA, DC. No ل in the drawing		
+C039	P02l	وهى بمقدار قوس	د ل ج	د ب ج	fairly certain (pair ب/ل): the same form as د ب ج in the line above, where the text reads ب	geometry: د ب ج
+C039	P02l	مشتركة فتكون زاوية	د ل ج	د ب ج	fairly certain (pair ب/ل)	geometry: د ب ج
+PAGE	P03r	مساوية لزاوية ه ب م	C039			
+NOTE C039	P03r	مساوية لزاوية ه ب م	و[ز]اوية ه ب م	و[ز]اوية ه ب م	no difference, text = manuscript	a white patch covers the beginning of وزاوية
+C039	P03r	المساوية لزاوية د ز ا فزاوية	د ل ج	د ب ج	fairly certain (pair ب/ل)	geometry: د ب ج
+NOTE C041	P03r	فزاويتا ا د ج -	د ز ب	د ز ب	no difference, text = manuscript	the geometry asks for ز د ب, the angle at د
+NOTE C041	P03r	وضلعا ا د -	ا ز	ا ز	no difference, text = manuscript	the geometry asks for د ز
+FIGURE	P03r	C041	ا ب ج ه ز م (د above, lost in the text line)	Segment of a circle, ا right, ب upper left, ج lower left. AC (nearly horizontal), AB, BC, DB, DC cutting AB at م, DE perpendicular on AB, DZ, DA. The print gives ح where the manuscript has ج		
+C044	P03r	فا ب مواز	لح د	لح ج	certain: the last letter has the pointed form of ج	geometry: ح ج
+C044	P03r	مساويا لا ز فا ز	مساو لب ج	مساويا لب ج	certain	grammar only, same sense
+FIGURE	P03r	C044	ا ب ج د ه ز ط	Whole circle, د top (patch below it), chord AB, ا right, ب left; chord from ج (left, below ب) parallel to AB to ط (right, below ا); DE perpendicular on AB, DZ produced to ط, DB, DA, BC, A-ط. The ط of the drawing is the point that the text calls ح		
+C046	P03r	وسارينوس فى	الاصول الهندسية	اصول الهندسية	certain: no ال before اصول	perhaps اصول الهندسة is meant
+C047	P03r	اما زاوية ا د ب فعلى قوس	ب ج	ب ج ا	certain	geometry: ب ج ا, the arc on which the angle ا د ب stands
+C047	P03r	ج ب - ب ه مساويان لخط	ز	ز ه	certain	geometry: ز ه, that is ه ا
+FIGURE	P03r	C047	ا ب ج د ه ز ح	Whole circle, ا right, د top, ب left, ج lower left, ح at the bottom of the circle. AB produced beyond ب to ز outside; DE perpendicular on AB; DA, DB, DC, DZ, BC, CZ. There is only this one drawing for C045-C049; no second one with ط on this page		
+PAGE	P03l	بمثل ما تقدم ثم قال ان مثلث د ج ز	C049			
+C049	P03l	بقيت زاويتا ب ج ز -	ب ب ز ج	ب ز ج	certain	
+C049	P03l	فيكون ب ز مثل ب ج و ب ز مع ب ه مساو	له ب - د ج متساويتين فيكون ب ز مثل ب ج و ب ز مع ب ه ايضا مساو له ا	لها فج ب مع ب ه ايضا مساو لها	certain	the text repeats part of the line before; the manuscript: و ب ز مع ب ه مساو له ا فج ب مع ب ه ايضا مساو له ا. Geometry agrees
+C052	P03l	وتر فى الدائرة تكون قطعة	د ل ج	د ب ج	fairly certain (pair ب/ل)	geometry: د ب ج, there is no ل in the figure
+C052	P03l	ان يشترك بينهما شىء فزاوية	د ل ج	د ب ج	fairly certain (pair ب/ل)	geometry: د ب ج
+C052	P03l	كل واحدة منهما اعظم من قائمة	فالزاوية الباقية	فالزوايا الباقية	certain	
+C053	P03l	عمود ب ط على ج ك	فننصف قاعدة	فينصف قاعدة (or فتنصف)	fairly certain: one tooth with a dot above, one more without	the perpendicular halves the base
+NOTE C053	P03l	عمود ب ط على	ج ك	ج ك	no difference, text = manuscript	the manuscript has ج ك clearly; the geometry asks for ج ز. So also مثلث د ك ج (for د ز ج) and فا د يساوى د ك (for د ز) further on: in all three places the manuscript has ك
+NOTE C053	P03l	ومجموع زاويتى ب ط ز -	ز ب ط	ز ب ط	no difference, text = manuscript	the geometry asks for ب ز ط
+FIGURE	P03l	C053	ا ب ج د ه ز ط	Segment of a circle, د top, ا lower right, ب, ج lower left. AB produced beyond ب to ز (far left, as high as د); DZ, ZC, DB produced beyond ب to ط on ZC, DE perpendicular on AB, DA, DC, BC. ط is missing in the letters of the print; no ك in the drawing		
+PAGE	P04r	وذهب غيره فى تصحيح تساوى	C055			
+NOTE C055	P04r	ومجموع زاويتى	ا ب ج - د ا ج	ا ب ج - د ا ج	no difference, text = manuscript	the geometry asks for د ب ج - د ا ج
+NOTE C055	P04r	ومجموع زاويتى د ب ز -	د ا ب	د ا ب	no difference, text = manuscript	the geometry asks for د ب ا
+NOTE C055	P04r	وضلعا ز ب -	ز د	ز د	no difference, text = manuscript	the geometry asks for ب د
+FIGURE	P04r	C055	ا ب ج د ه ز	Arc ا د ب ج with ا right, د top, ج lower left; a second circle with centre د through ا, ج and ز (drawn as a flat arc from ا under ج up to ز at the upper left). AB produced to ز, DZ, ZC, DA, DC, DB, BC, AC, DE perpendicular on AB. No ح in the drawing (the print has one)		
+C057	P04r	على نقطتى ا ج ثم	اخرج ا ب	اخراج ا ب	certain: alif before the ج	the noun, hanging on ذهب الى اخراج; same sense
+FIGURE	P04r	C057	ا ب ج د ه ز ح	Arc ا د ب ج, ا right, د top, ج lower left; circle with centre د through ا, ج, ز, ح (half circle on the diameter ا د ح). AD produced to ح (upper left), AB produced to ز on the half circle, ZC, HZ, DC, BC, DE perpendicular on AB		
+C059	P04r	نصف دائرة ا ه د ووصل	ز ج	ز ح	certain: ح with its tail (ج/ح pair)	geometry: ز ح, for the right angle ا ز ح
+C059	P04r	فب ج مساو لب ز	الباقى	والباقى	certain	
+FIGURE	P04r	C059	ا ب ج د ه ز ح	As the figure before, and also a half circle on ا د as diameter, on the lower side, which should pass through ه (in the drawing it passes a little to the right of it). Lines AD-ح, AB-ز, HZ, ZC, DC, BC, DE. the letter ح runs into the text lines there and is not certain; the print gives only ا ب ج د ه		
+C061	P04r	عن هذا الخط المنحنى	مما يحدث منه	بما يحدث منه	fairly certain: one head only, like بما يذكره in P01r	
+C061	P04r	للاخرى وربما	اسبقت كل واحدة عن صاحبتها	استغنت كل واحدة عن صاحبتها	certain	each can do without the other
+C061	P04r	فى وتر ب ج مع مربع وتر	ه ب	د ب	certain	geometry: د ب
+C062	P04r	المشهور عند الكافة بعد	تقديم الاولى	تقدم الاولى (?)	doubtful: no tooth of a ya between د and م	
+FIGURE	P04r	C061	ا ب ج د ه	Segment of a circle, ا right, د top, ب, ج lower left. AB, BC, DB, DA, DE perpendicular on AB. No ز in the drawing		
+PAGE	P04l	مربعى ا ه - ه د فقد صحت لهم هذه الدعوى	C062			
+NOTE C064	P04l	بخاصية الشكل	(no number) منها	(no number) منها	no difference, text = manuscript	the manuscript too has no number after الشكل; the sense asks for السادس, Elements II.6
+C064	P04l	مع مربع ز ه مساو	ا ه	لمربع ا ه	certain	
+C064	P04l	فى ا ز مع	مربعى ز د	مربع ز د	certain	
+FIGURE	P04l	C064	ا ب ج د ه ز	Segment of a circle, ا right, د top, ب, ج lower left. AB, BC, DB, DE perpendicular on AB, DZ (ز on AB between ه and ا), DA. A white patch covers a bit of the arc between د and ا		
+C066	P04l	الى العربى واتفق	مثلها بعينه	بمثلها بعينها	fairly certain for بعينها; the ب before مثلها is doubtful, a thick dot under the first tooth, the place is rubbed	
+NOTE C068	P04l	مع مربع د ب مساو لمربع	ا ب	ا ب	no difference, text = manuscript	the geometry asks for ا د; the manuscript clearly has ا ب
+FIGURE	P04l	C068	ا ب ج د ه ز	Whole circle, ا right, د top, ب left, ج lower left. AB produced beyond ب to ز outside; DE perpendicular on AB; DA, DB, DC, DZ, BC. The print has no letters for this figure		
+C069	P04l	ونتمم سطح	ا ه ج متوازى الاضلاع	ا ب ف ح متوازى الاضلاع	ح at the end certain (tail); the middle is a tooth and a closed loop, so ب ف, less likely one ه	geometry: ا ب ف ح, the whole rectangle on AB
+C069	P04l	فسطح ط ز هو	نصف ا ز	مربع ا ز	certain	geometry: the square ا ز less the square ه ط
+NOTE C069	P04l	فسطح	ط ز	ط ز	no difference, text = manuscript	the geometry asks for ط ح, as the next sentence has it (سطح ط ح هو ضرب ل ط فى ط ف); the manuscript has طر, without tail
+FIGURE	P04l	C069-C070	ا ب ج د ه م ط س ف ز ع ح (ك ل without letters)	Segment of a circle, ا right, د top, ب, ج lower left; AB, BC, DB, DA. Below AB a rectangle: from ب down to ف, from ا down to ح; DE produced through the rectangle to ز; from م on AB a parallel to ع, cutting the cross line at س. The cross line goes from ط on ب ف parallel to AB to the side ا ح; its points on ه ز and on ا ح (ك and ل of the text) have no letters. The lower side is drawn out beyond ف. ح at the lower right corner is written into the text line		
+END	P01r P01l P02r P02l P03r P03l P04r P04l	the last words read on P04l: ومربع از الذى قد تم يساوى (C070)				
+PAGE	P05r	مربع ا د فاذن مربع ب د وضرب ا ب فى ب ج	C070 (after قد تم تساوى)			
+C072	P05r	عمود د ز فلان زاوية	ا د ج بمقدار تتمة	ا ب ج بمقدار تتمة	certain	the geometry asks for ا ب ج: this angle has the measure of the rest of the circle beyond the arc ا د ج
+C072	P05r	بمقدار قوس ا د ج فزاويتا	ه ن د	ه ب د	fairly certain	the geometry asks for ه ب د
+C072	P05r	فزاويتا ه ب د	د ن ز	د ب ز	certain as to the letters; a later stroke of ink stands on the ب	the geometry asks for د ب ز
+C072	P05r	متساويتان لان	ه ن د على نصف	ه and a letter bound into it with a long slanting stroke, no ن to be seen	doubtful: ه ب د written quickly, or ه ح	the geometry asks for ه ب د
+C074	P05r	د ح ز من مثلثى د ب ز د ح ز	مساويتان	متساويتان	fairly certain, the two dots of the ت are there	
+C074	P05r	لانهما على قوسى	ا ك د ز	ا د د ز	certain	the geometry asks for ا د
+C074	P05r	كنسبة د ز الى د ب	فى د ب	فد ح فى د ب	certain	the print has lost فد ح; the geometry asks for it
+C075	P05r	فهذه هى	الطرق	الطريق (without dots)	fairly certain, one tooth before the ق	التى بنوها asks for الطرق
+C075	P05r	فى تصحيح	هذه الدعوى	هذا الدعوى	certain	form only, the same in C106
+C077	P05r	يقوى على د ح	ج ح	ح ج	fairly certain: the last letter is the short form without tail	same line, only the order
+C077	P05r	وزاوية ز تساوى	د ب ج	د ب ح	certain, long tail	pair ج/ح; the geometry asks for ح: ز د ب has equal legs, so the angle ز is equal to د ب ح
+NOTE	P05r	C074 المتساويتين	وزاوية مشتركة لهما	the same	certain	the letter د of the common angle is missing in both
+NOTE	P05r	C077 وجعل ح ز مساويا	لب ج	لب ج (the same, last letter without tail)	fairly certain	the geometry asks for لح ب, as the text itself says a few lines on: ح ز يساوى ح ب
+NOTE	P05r	C079 مساوية لقوس ب ج ووصل	ج ز	ج ز (the same)	certain	the geometry asks for ج ط
+NOTE	P05r	C079 فكلا خطى ط ج	ح د	ح د (the same, long tail)	certain	the geometry asks for ج د
+FIGURE	P05r	C072 (fig 23), upper left	ز ب ه ا ج (no letter seen at د; the writing of a line runs over the place)	arc from ا over د and ب to ج; lines ا د, د ب, ا ب, ج ب drawn on to ز; perpendiculars د ز on that line and د ه on ا ب. The line د ج is not drawn. The print has ح, which is not there, and has lost ه		
+FIGURE	P05r	C074 (fig 24), middle left	د ز ب ا ج ح	small arc ا د ب ج; large circle through ا, د, ز, ح; lines ا د, د ز, د ب drawn on to ح, ا ب drawn on to ز, ز ح, and ب ج. The print has س, which is not there, and has lost ز		
+FIGURE	P05r	C077 (fig 25), lower left	ز ح د ب ه ا ج	arc ا د ب ج; ج ب drawn on over ح to ز; lines د ز, د ب, د ج, د ا, ا ب; perpendicular د ح; a second perpendicular from د on ا ب, without a letter at its foot; the letter ه stands by the line د ج. No ط; the print has lost ه		
+PAGE	P05l	ز ج د على قوسين متساويتين فقاعدتا	C079 (after وزاويتا ط ج د)			
+C080	P05l	قوس ا د مساوية لقوس	د ج	د ب ج	fairly certain, a tooth stands before the ج	the same arc
+C080	P05l	لكن ز د	مساو لب ج	مساويا لب ج	fairly certain	form only
+C081	P05l	ونصل ا د ونخرج د ز	لا ب	موازيا لا ب	certain	the print has lost موازيا
+C081	P05l	يزيد على مربعى ا ط ط د	لضرب	بضرب	certain, only a tooth, no upright	
+C081	P05l	اذن مساو لمجموع	د ب	مربع د ب	certain	the print has lost مربع; the geometry asks for it
+C083	P05l	اخرج فيها فى	المتوازى الضلعين المتساويين آخرين	المنحرف المتوازى ضلعين المتساوى آخرين	certain, every word clear	WEIGHTY: the trapezium with two parallel sides and the other two equal; the print has lost المنحرف and so the sense
+C083	P05l	المتساوى آخرين	و ز	د ز	certain	the geometry asks for د ز
+C083	P05l	فساوى د ب المساوى	لا ب المساوى لز ا	لز ا	certain	the words لا ب المساوى are not in the manuscript, and they are false: د ب is not equal to ا ب
+C083	P05l	فقسم ا ط على	ج بنصفين	ح بنصفين	certain, long tail	pair ج/ح; the geometry asks for ح, and the drawing has ح there
+NOTE	P05l	C079 فقاعدتا د ز	ز ط	ز ط (the same)	fairly certain	the geometry asks for د ط
+NOTE	P05l	C079 و ب ج زيادة فيه فضرب	ز ب فى ج ب مع مربع ب ح مساو لمربع د ج	the same	certain	the geometry asks for ز ج فى ج ب مع مربع ب ح مساو لمربع ح ج; the step that adds the square of د ح is missing in both
+NOTE	P05l	C081 لمجموع مربع د ب ...	اعنى ضرب د ب فى ز ا	the same	certain	for the chain it must be the square of د ب, and د ب = ز ا, so it holds
+NOTE	P05l	C081 و ا ط مساو	لح ز	لح ز (the same, long tail)	certain	the geometry asks for لد ز
+NOTE	P05l	C083 وفصل ب ط مساويا	لز ب	لز ب (the same)	fairly certain	the geometry asks for لز د; so again اعنى فى ز ب further on
+NOTE	P05l	C083 المساوى	لب ح مع مربع	لب ح (the same, long tail)	fairly certain	the geometry asks for لب ج
+MARGIN	P05l	beside C081, line موازيا لز ا	right margin, two small groups: ل, and under it with a stroke above a group like ح ا or ع ا; the end is rubbed off	not read	perhaps a correction to لز ا; the line itself needs none	
+FIGURE	P05l	C079 (fig 26), top left	ز ح د ط ب ا ج	arc ا ط د ب ج; ج ب drawn on over ح to ز; lines د ز, د ب, د ج, د ا, د ط, ط ج, ا ب; perpendicular د ح. The print has lost ح and ط		
+FIGURE	P05l	C080 (fig 27), middle left	د ز ب ا ج	arc ا ز د ب ج; lines د ز, د ب, د ا, ا ز, ب ج, and ز ب and ا ب, both broken in the middle by a repair. No ه and no ط; the print has lost ب		
+FIGURE	P05l	C081 (fig 28), below it	ز ب ه ط ا ج (at د the letter is covered by the line above)	arc ا ز د ب ج; lines ا ز, ز د, د ب, د ا, ب ج, ا ب; on ا ب the points ه and ط, perpendicular د ه, line د ط. No ح; the print has lost ه and ج		
+FIGURE	P05l	C083 (fig 29), lower left	د ز ب ط ح ا	trapezium without a circle: ز د above, ا ب below; lines د ب, ز ا, the diagonal ز ب, the line ز ط and the perpendicular ز ح on ا ب. Order on the base from the left: ب ط ح ا		
+PAGE	P06r	ا ب ج ا د ج متساويتان فجميع زاوية	C085 (after وزاويتا)			
+C085	P06r	ومثلث ا د ب شبيه ... (figure)	{<fig 30> ا ب ح د ه ز ج ط ك}	the drawing has only ا د ب ج ط	certain	see FIGURE line
+C087	P06r	الذى حكى عنه	جزى (1)	جزى with a small mark above the ى	the word is clear, its meaning is not	read جزئى (a particular case); C088 on the same page has جزويته = جزئيته
+C087	P06r	عمود - د ه - فتساوى	د ج ه ب	د ح ه ب	certain, final letter has the long tail of ح	pair ج/ح; the geometry asks for ح: د ح ب ه is a rectangle, so د ح = ه ب
+C087	P06r	لضرب ب ج فى ب ك اعنى	ا ب القطر	القطر (without ا ب)	certain	only here; the next فضرب ا ب القطر is in both
+C087	P06r	فمربع د ج اذن مساو لمربع	د ح	د ج	fairly certain: short form without tail, as in the other ج of this line	pair ج/ح; the geometry asks for د ب, so the manuscript itself is wrong here
+C088	P06r	محمول على الحاكى دون	ابى الحسن	ابو الحسن	certain	form only
+C090	P06r	كذلك فان القوس	المغطاة	المعطاة (no dot on the ع)	certain	"the given arc"; the print has غ everywhere. The same in this piece: وتر القوس المعطاة, نصف القوس المعطاة
+C090	P06r	قوس ما على	استدراتها	استدارتها	certain	misprint
+C090	P06r	ايضا خاصية شبيهة	مما يقبلها	بما يقبلها	certain, dot of the ب visible	
+C091	P06r	مثاله ان القوس	المغطاة	المعطاة	certain	as in C090
+C091	P06r	القوس المعطاة ا د ج	منتصفها	ومنتصفها	certain	a و more
+C094	P06r	وصل ا ج مقاطعا	لد ب	د ب (without ل)	certain	form only
+C094	P06r	متساويتان وزاوية	ج ب د مشتركة	ج د ب مشتركة	certain	the geometry asks for ج د ب: the angle at د is common to د ب ج and ط ج د
+NOTE	P06r	C085 وقد كان مضروب ج د فى د ط مساويا لمربع	ا د	ا د (the same)	certain; the د of د ط is written over something struck out	text and manuscript agree, but the geometry asks for ب د, as proved a few lines before
+NOTE	P06r	C087 وكأن	حاجته	حاجته (the same)	certain	perhaps حجته is meant ("his proof was limited to it")
+NOTE	P06r	C094 فزاويتا ا ب د	د ب ج	a gap with faint traces, then ب ج	the د is worn away	the geometry asks for د ب ج
+FIGURE	P06r	C085 (fig 30), top left	ا د ب ج ط	arc of a circle from ا over د and ب to ج; lines ا د, د ب, ب ج, ا ب, د ج; ط on د ج, line ب ط. No perpendicular. Paper patches cover part of the arc ا د, of the line ا د and of ب ج. No ه ز ح ك in the drawing		
+FIGURE	P06r	C087-C088 (fig 31), middle left	ا د ب ج ط ح ه ك (and a second, smaller ب-like stroke inside the circle at ب ج)	whole circle; ا ب is a diameter (horizontal); lines ا د, د ب, د ج; diameter د ط (partly under a patch); perpendicular ب ح on د ط; the line ب ج drawn on in both directions: upwards to ه, where the perpendicular د ه meets it, and downwards beyond ج to ك		
+FIGURE	P06r	C091-C092 (fig 32), bottom left	د ا ج (ب at the lowest point: no letter seen, the writing of the next line runs there)	whole circle with the quadrilateral ا د ج ب; diagonals ا ج and د ب. No ط in this drawing		
+PAGE	P06l	د ب ومضروب د ب فى كل واحد من قسميه	C094 (after لمضروب ب ط فى); before د ب stands a stained stroke, perhaps فى written again			
+C095	P06l	من تشابه مثلثى	ج ط - ب د	ب ج ط - [ا] ب د	ب ج ط fairly certain; the ا is under a stain	the geometry asks for ب ج ط and ا ب د; the print has lost one letter of each
+C095	P06l	زاويتى د ا ط د ب ا واشتراك	قوس ا د ط	زاوية ا د ط	certain	the geometry asks for زاوية
+C097	P06l	ويكون ك ب زيادة	فيه	فيها	fairly certain	form only
+C097	P06l	د ك اعنى د ج مساويا لمربع	س د	ب د	certain	the geometry asks for ب د
+C099	P06l	على استقامته حتى	يلتقى	يلقى	certain, only one tooth less	
+C099	P06l	ضرب ط ا فى ط ج مساو	د ط	لضرب د ط	certain	the print has lost the word لضرب
+C099	P06l	فزاوية د ب ا مساوية لزاوية	ا ب ط اعنى د ج ط	ج ب ط وبمشاركة زاوية ا ب ج اياهما تصير زاوية د ب ج مساوية لزاوية ا ب ط اعنى د ج ط	certain, every word clear	WEIGHTY: nearly a line is missing in the print (the eye jumped from مساوية لزاوية to مساوية لزاوية). Without it the proof is false: د ب ا is equal to ج ب ط, and with ا ب ج added د ب ج is equal to ا ب ط
+NOTE	P06l	C095 مساواة ضرب ب د	فى د ط ضرب ا ب فى ب ج	the same	certain	the geometry asks for ب د فى ب ط
+NOTE	P06l	C095 وتساوى زاويتى	ط ج ب	a loop without the upright of the ط, then ج ب	doubtful	the geometry asks for ط ج ب
+NOTE	P06l	C097 قاعدتا ك د د ج اعنى	ا ب	ا ب (the same)	certain	the geometry asks for ا د (د ج = ا د)
+NOTE	P06l	C099 زاويتى د ا ج	ب د ج ... ب د ج - ج د ه	the same	certain	the geometry asks for د ب ج both times, and for ج ب ط instead of ج د ه: د ا ج + د ب ج = two right angles = د ب ج + ج ب ط. There is no ه in the drawing of the manuscript
+NOTE	P06l	C099 زاويتى ا د ب	ب ج د مع زاوية ب ج ا قائمة	the same	certain	the geometry asks for ب ج ط and for two right angles (كقائمتين)
+FIGURE	P06l	C094-C095 (fig 33), top left	د ا ج ط ب	whole circle; quadrilateral ا د ج ب; diagonals ا ج and د ب, which meet in ط. A patch covers part of د ب under ط		
+FIGURE	P06l	C097 (fig 34), middle left	د ا ج ب ه ك	whole circle; lines د ا, د ج, ج ب, ا ب, د ب; on ا ب the points ه and ك (order ا ه ك ب); perpendicular د ه; lines د ك and ج ك. The letters ح ط of the print are not there		
+FIGURE	P06l	C099-C100 (fig 35), below	د ب ا ج ط ح	whole circle; chord ا ج drawn on beyond ج to ط; د ب drawn on beyond ب to the same ط; lines د ا, د ج, ب ا, ب ج; ح on the arc ا د, line ج ح. No ه in the drawing; the ح is missing in the print		
+PAGE	P07r	قوس ح ب وتكون قوس ب ج زيادة فيها	C100 (after يكون منتصف)			
+C102	P07r	فبطريق مشابه	للطرق المتقدمة	لطرق المتقدمة	fairly certain, one ل	form only
+C103	P07r	على ا ويكون	ضرب ب ا فى ا ط	[hole/patch] ب ا فى ا ط	the word before ب ا is lost under a repair; only a round stroke stands directly after ويكون	ضرب is needed
+C103	P07r	مساويا لمربع د ب	وعموده د ه	وعمود, then a stroke like م at the end of the line, then د ه on the new line	doubtful	the stroke can be a ه (so the print) or a false beginning; وعمود د ه is enough for the sense
+C103	P07r	هكذا	لنرد على قوس	one dot only, standing over the foot of the second letter	doubtful	the sense asks for لنزد ("let us add"), as in وزيد عليها above
+C105	P07r	المتساوى الساقين	ومثال ا ب ج	ومثلث ا ب ج	certain, the ل stands in a stain	misprint
+C105	P07r	نافعة هى ان	فصل مابين	فصل without any dot	doubtful	the sense asks for فضل (the excess); three times in C106-C109 فضل has its dot
+C106	P07r	ونبرهن	هذه الدعوى	هذا الدعوى	certain	form only
+C106	P07r	من تساوى مثلثى د ز ا	د ز (2)	a stained round letter like ه, perhaps with a د before it; the rest is lost under a repair, the stroke above the letters goes on	not readable	the geometry asks for د ب ج
+C106	P07r	قصاصا فيبقى	مربع د ز ح	مثلث د ز ح	certain	the geometry asks for مثلث
+C106	P07r	اذن وهو فضل مثلث	ا د ب	اذن, with a ب and a stroke written above it	certain as to what is seen	so ا د ب after the correction, like the print; the geometry asks for ا د ط, and the words على مثلث ب ط ج are missing in both
+C107	P07r	فضل مثلث ا ز د على مثلث	ب ط ح	ب ط ج	certain, short form as in the three other ب ط ج of the passage	pair ج/ح; the geometry asks for ج
+C107	P07r	فضل مثلث ا د ج على مثلث	(3)	only a stroke, the letters under it are gone or were never written	certain	the geometry asks for ا ب ج
+C109	P07r	ب ط د د ط ز	ففصل ما بين	ففضل ما بين	fairly certain, the dot of the ض can be seen	the excess is meant
+NOTE	P07r	C106 نفرز ه ز مساويا	له ط	له ط (the same)	certain	the geometry asks for له ب
+NOTE	P07r	C107 فان مثلثى ا ز د	د ب ح	د ب ح (the same, with the long tail)	certain	the geometry asks for د ب ج
+NOTE	P07r	C109 مثلثا د ز ح	ا ط ب	ا ط ب (the same)	certain	the geometry asks for د ط ب
+NOTE	P07r	C109 فكان مثلثا	ا ه ط	ا ه ط (the same, the ه small)	certain	the geometry asks for ا د ط
+FIGURE	P07r	C103 (fig 36), upper left	د ج ب ه ا ط (a stroke like ح stands beside ا at the edge of the text)	arc of a circle from ب over ج, د, ا to ط; lines ب ج, ج د, د ب, د ا, ا ط, ا ب; perpendicular د ه on ا ب. No ز		
+FIGURE	P07r	C106-C109 (fig 37), lower left	ب ط ه ز ح ج ا (no letter at the top, where د must stand)	arc over ا ج with the line ا ج; lines د ا, د ج, د ب, ا ب, ب ج; on ا ب from ب: ط (where د ج cuts it), ه (perpendicular from د), ز (line د ز); ز ح goes to the line ا د. No م; the print has lost the ز		
+PAGE	P07l	ضرب د ح فى ح ج على ضرب ط ح	C111 (after هو فضل); the beginning of ضرب is damaged			
+C112	P07l	بقى فضل مثلث ا د م على مثلث	ب ه ج	ب م ج	certain	the geometry asks for ب م ج
+C112	P07l	ما بين مثلثى ا د ج	ا ب ز	ا, a tear, and beside it the pointed right end of a ج; no descending stroke of a ز	fairly certain	the geometry asks for ا ب ج
+C113	P07l	وتر قوس قاعدة مثلثين	فيهما	فيها	fairly certain	"in it", in the arc
+C113	P07l	فيها	احدها متساوى	احدهما متساوى	certain	
+C117	P07l	بطريق تجاوز كل	طوالة	طول	certain	in the margin, see the line MARGIN
+C118	P07l	مساوية لزاوية س	المغطاة	المعطاة	certain	as in C090
+NOTE	P07l	C112 اعنى مثلث	ا ز ب	ا ز ب (the same)	fairly certain	the geometry asks for د ز ب
+NOTE	P07l	C118 ندير على ا د نصف دائرة	ا ب ج د	ا ب ج د (the same)	certain	the geometry asks for ا ه د
+MARGIN	P07l	C117, after the first بطريق	left margin, written along the edge, ends with صح: تجاوز كل طول وصعوبة فلما وقف عليها ابو سعيد السجزى استخرجه بطريق	it belongs to the text; the print has it in its place		
+FIGURE	P07l	C111-C112 (fig 38), top left	د ب ج ا ه ط ح م (د ز drawn, but at ز only a small stroke)	arc over the line ا ج; د at the top; lines د ا, د ج, د ب, ا ب, ب ج; perpendicular د ح on ا ج; ب ط perpendicular to د ح; perpendicular د ه on ا ب; line د ز to ا ب, beside it a cross stroke; م where د ج cuts ا ب. No ك and no س		
+PAGE	P08r	ح ط فمجموع ه ب ب ج مساو لنصفه الآخر	C118 (after مساويا لنصف)			
+C120	P08r	على خط ا ج ونتممها الى	د نصف دائرة	ز نصف دائرة	fairly certain, form of ر/ز without the upper arm of د	the geometry asks for ز: ا ز is the base of the half circle, and the drawing has ز there
+C120	P08r	وتر د ب مساويا	لز	لز ل	certain	the print has lost the ل; C122 has the same لز ل
+C121	P08r	فاقول ان	فصل ا ب	فضل ا ب	certain, the dot of the ض is there	the excess is meant
+C122	P08r	د ه على ا ب فلتساوى	د ب ه	زاويتى د ب ه	certain	the print has lost the word زاويتى
+C122	P08r	فك ز مساو	لة	له ب	certain	misprint
+C122	P08r	وقيام زاويتى د ه ب	ك ل و	ك ل ز	fairly certain: the same form as in the ك ل ز that follows	the geometry asks for ز; the د of د ه ب is lost in a stain
+C123	P08r	لنصف ح ط فكله	مساو لكل	مساويا لكل	fairly certain	form only
+C127	P08r	يحيطان بزاوية	مغطاة	معطاة	certain	as in C090
+C128	P08r	نخرجهما محيطين بمثل	قوس س	زاوية س	certain	the geometry asks for زاوية
+NOTE	P08r	C125 و م ع	مساويا لك ج	the same	certain	the geometry asks for موازيا لك ج (so C126: لتوازى ع م ك ج)
+NOTE	P08r	C128 فليكن القوى	ى على سطح ط	القوى, a small gap, ى على سطح ط (the same)	certain	the single ى is only the end of القوى written twice
+FIGURE	P08r	C118 (fig 39), top left	ا ب ج د ه; ح ط; س; ك (or a similar letter under ا ج, in a damaged place)	arc over the line ا ج; د at the top; lines ا د, د ه, ا ب through ه, ب ج; half circle on ا د, going through ه and to below ا ج. Above, the separate line ح ط; on the left the angle س. No ز ل ى		
+FIGURE	P08r	C120-C123 (fig 40), middle left	ا د ب ج ز ه ك ل; س; ح ط	half circle on the diameter ا ز; lines ا د, د ز, ا ب, ا ج, د ب, ب ج; perpendicular د ه on ا ب; ك on د ز, perpendicular ك ل on ا ز. On the left the angle س and the line ح ط. No ع م; the print has lost ز and ه		
+FIGURE	P08r	C125-C126 (fig 41), lower left	ا د ب ج ه م ع ك ل; س; ح ط	arc over the line ا ج; lines د ا, د ج, ا ب, ب ج; perpendicular د ك on ا ج and د ه on ا ب; ع on د ك, م on د ج, ل on ا ج; lines م ع and م ل. On the left the angle س, on the right the line ح ط. The print has lost ه م ع ل		
+PAGE	P08l	ا ح لانا فرضنا د ب مساويا لد ح	C129 (after هو مساو لمربع)			
+C131	P08l	قويا على سطح ط ونخرج	وتر ا د	ا د (without وتر)	certain	
+C131	P08l	ان يكون ك اقصر من	ل د	ا د	certain	the geometry asks for ا د
+C132	P08l	متساويتان فمثلثا ل د ج	ح ل ج	ح ب ج	certain: the same form as in the ح ب ج just before	pair ب/ل; the geometry asks for ب
+C132	P08l	متساوى الساقين فمثلث	ح ل ج	ح ب ج	certain	pair ب/ل; the geometry asks for ب
+C132	P08l	د ز مساويا لد ب	و ا د مساويا	فا د مساو[يا]	certain for the ف; the end of مساويا is under a stain	the geometry asks for ا ز (not ا د) in both: ا ز = ب ج
+C133	P08l	يحيطان بزاوية	مغطاة	معطاة	certain	as in C090; also كنسبة معطاة at the end of the heading
+C134	P08l	ان تكون نسبة	احدها	احدهما	certain, هما written above the end of the line	
+C135	P08l	الى ب ج كنسبة	ج ز	ح ز	certain, with the long tail	pair ج/ح; the geometry asks for ح
+C136	P08l	لما اتصل بالفن تبعه	لينسلق	ليتسلق	fairly certain, two dots	"that one may climb by it"
+NOTE	P08l	C131 الى نصف قوس	ا د ب	ا د ب (the same)	certain	the geometry asks for ا د ج
+NOTE	P08l	C132 الى محيط القطعة ونصل	ب ج	ب ج (the same)	fairly certain	the geometry asks for د ج (or د ح), which is equal to د ا
+NOTE	P08l	C132 وزاوية	ا ز ه د	ا ز ه د (the same: a round letter stands between ز and د)	fairly certain	the geometry asks for ا ز د
+FIGURE	P08l	C128-C129 (fig 42), top left	ا د ب ج ح; س; ط; ك	arc over the line ا ج; lines ا د, د ب, ب ج, ا ب; circle on ا د as diameter with ح on it, lines ا ح and د ح. Beside it the angle س, a rectangle ط, a line ك. Near ح a second stroke that can be a ل or only ink. No ز		
+FIGURE	P08l	C131-C132 (fig 43), middle left	ا د ب ج ز ح ل; س; ط; ك	small arc over the line ا ج with د at the top and ب; large circle with the centre د through ا, ل, ح, ج; ا د drawn on to ل; ا ب drawn on to ح; lines د ب, ب ج, ج ح, ج ل; ز on ا ب, line د ز. Beside it the rectangle ط, the angle س, the line ك. The print has lost the د		
+FIGURE	P08l	C134-C135 (fig 44), bottom left	ب ج (ا at the right end: no letter seen); triangle ز ط ح; angle س; lines ل and ك	arc over the line ا ج with the lines ا ب and ب ج; beside it the triangle ز ط ح with ز at the top, ط left and ح right; the angle س; two separate lines ل and ك. The print has lost ز ل س; it has د and ه, which are not in the drawing		
+END	P05r, P05l, P06r, P06l, P07r, P07l, P08r, P08l	all read whole; P05r to P07r read twice				
+PAGE	P09r	عمل مثلث في دائرة مفروضة تساوى مجموع اضلاعه خطا مفروضا فليكن الخط	C137 (heading), C138			
+C138	P09r	ان يكون ليس	من مجموع	باعظم من مجموع	certain	the word باعظم is missing in the text; the sense needs it
+C138	P09r	ونوقع فيه وتر	ا د	ا د	NO DIFFERENCE: manuscript and text agree, but the geometry does not	The chord placed in the half circle on ا د must be ا ه (next sentence: ونخرج ا ه). The manuscript clearly writes ا د; slip of the scribe, to be corrected to ا ه
+FIGURE	P09r	C138	ا ب ج د ه ; beside it, in the fold, ح ك ط (only traces; ك and ط recognisable)	Circle. Chord ا ج at the bottom (ا right, ج left); ب on the circle at the left; د at the top (a tear runs through the letter). Chords ا ب, ب ج, ا ج, ا د. Half circle on the diameter ا د, towards the left, cutting ا ب in ه. No line د ه drawn. To the left outside the circle an upright line with three points: ح at the top, ك about three fifths down, ط at the bottom. Three thick black strokes inside the circle are damage, not drawing		
+C140	P09r	قال ارشميدس نلقى	نصف احد الضلعين	مربع احد الضلعين	certain	the square is needed
+C141	P09r	وندير عليه دائرة ونفرز	ا ج	د ج	certain	geometry: arc د ج = arc د ا, so د ج is right
+C141	P09r	يكون العلم الذى عليه	ف ص ن	ق ص ن	doubtful: in the line the first letter has no dots, so it can be ف or ق; the drawing decides	the gnomon is named by three letters on a small arc in the figure; the letter there is another one than the ف at the lower left corner of the rectangle, and has the form of ق
+C141	P09r	سطح ط ح مساو لعلم	ف ص ن	ق ص ن	doubtful, as before (no dots)	same gnomon
+C141	P09r	خط ا ب ج المنحنى	ونصف ا ه	ونصفه ا ه	certain	half of it is ا ه
+FIGURE	P09r	C141	د ب ا ج ه م ط ك ل س ف ز ع ح ق ص ن	Arc ا د ب ج with triangle ا د ب, base ا ب level (ا right, ب left), perpendicular د ه; the arc goes on past ب down to ج, chord ب ج. Under ا ب a rectangle: top ب ه م ا; middle line ط ك س ل; bottom line ف ز ع ح. Uprights ب ط ف, ه ك ز, م س ع, ا ل ح. Round س three quarters of a circle from ق (on م س) through ص (lower right) to ن (on ك س): the sign of the gnomon. A thick slanting stroke inside the triangle near د is damage		
+C143	P09r	اجتمع خط	ا ب ح	ا ب ج	certain (ج without tail)	ج/ح; geometry: ج
+C144	P09r	بقى ز ب	ونصف ه ب	ونصفه ه ب	certain	half of ز ب is ه ب
+C144	P09r	يكون د ح	مساريا	مساويا	certain	misprint
+C144	P09r	في خطى ط ح ز ب	المستقيمين	المستقيمين (dots: three groups above the line; reading المنقسمين cannot be got out of them)	NO DIFFERENCE, but the sense asks for المنقسمين (على د ه بنصفين)	possible correction of the editor, not a reading of the manuscript
+C144	P09r	وضرب ب ا في ا ز مع	مربع ز ه ه د	مربعى ز ه ه د	certain	two squares
+C144	P09r	مربعى ز ه ه د	لمربع ا د	مساو لمربع ا د	certain	the word مساو is missing in the text
+FIGURE	P09r	C144	د ط ا ز ه ب ; ح at the upper left end of the line ا د (written into the words of the text, hardly readable); ج at the lower left end of the arc: letter not recognisable	Arc ا د ب and on to ج, chords ا د, د ب, ب ج. Base ا ب with ز and ه. Lines د ه, د ز. ا د is drawn on past د to the upper left, as far as ح, through the lines of writing. ط on ا د. No line ح ب or ط ز drawn		
+PAGE	P09l	ومربعى د ز د ط متساويان فنلقيهما حتى يبقى	C144			
+C147	P09l	على د ز ز ا يكون مربع د ط وضرب د ط في ط ا	(nothing)	(nothing)	NO DIFFERENCE: manuscript and text agree, but the geometry does not	مرتين is missing: د ا squared = د ط² + 2 د ط.ط ا + ط ا². The same word is missing a few lines on after ومربعى ه ح ح ا وضرب ه ح في ح ا
+C147	P09l	اعنى ضرب ه ح في مجموع	ه ح ح ا	ه ح ح ا	NO DIFFERENCE: manuscript and text agree, but the geometry does not	ه ح² + 2 ه ح.ح ا = ه ح (ه ا + ح ا); so ه ا ح ا is asked for (further on the text itself says ه ا ا ز)
+C147	P09l	ه ا ا ز الى تكسير مثلث ا ب ج	الى ضرب ج ك	لا ضرب ج ك	certain that the word is written short, like لا, and not الى	the scribe jumped: needed is الى تكسير مثلث ا ب ج [كنسبة تكسير مثلث ا ب ج] الى ضرب ج ك في ك ا
+C147	P09l	اجتمع مربع	الوسط	الواسطة	certain	the mean proportional
+PAGE	P10r	الثالث ثم ضربنا احد المجتمعين في الاخر	C147			
+C147	P10r	كلا المبلغين يكون سواء وذلك	نصف تكسير المثلث	مربع تكسير المثلث	certain	the product of the four is the square of the area
+FIGURE	P10r	C147	د ب ه ط ح ز ا ج ; ك and م are not to be seen: two pieces of paper are glued over the left half	Half circle over ا ج (ا right, ج left), د at the top, ب on the arc at the upper left. Chords ا ب, ب ج, ا د, د ب. Line د ج, crossing ا ب. Perpendiculars د ه on ا ب and د ز on ا ج. Round ا the arc ز ح ط: from ز on ا ج through ح on ا ب to ط on ا د. ك must lie on ز ج and م on ا ب, under the paper (a dot is left at the edge of the paper on ز ج)		
+C149	P10r	للهند في تكسير	ذى الاربعة	ذوات الاربعة	doubtful: paper glued over the middle, د[..]ت can be seen	
+C149	P10r	وقصور د ب عن د ج يكون	ا ج	[.] ج	doubtful: hole and dark stain; no alif can be seen, only the stroke above and the end of a letter	geometry: ز ج, for ز ج = ا ز, and د ب smaller than د ج gives ه ب smaller than ز ج
+C149	P10r	نصف مجموع ضلعى	ا ج ط ج	ا ط ط ج	doubtful: dark stain; after the alif a round head like that of ط, not the open form of ج	geometry: ا ط, since ا ح is half of ا ط + ط ج
+C149	P10r	مع ضرب	ك ج في ح ط	ك ج في ح ط	NO DIFFERENCE: manuscript and text agree, but the geometry does not	The manuscript writes the letter without tail, that is ج. Geometry: ك ح في ح ط (pair ج/ح)
+C149	P10r	ومجموع المقادير المتناسبة	مقادير اخر	مع مقادير اخر	certain (stained, but مع is readable)	
+C150	P10r	مجموع مربعى د ه	ط ج	ط ج	NO DIFFERENCE: manuscript and text agree, but the geometry does not	The manuscript writes the letter without tail, that is ج. Geometry: ط ح, for ه ل = ح ط (pair ج/ح)
+C151	P10r	البقية الاولى فيكون ضرب	ا ز	ا ل	certain	geometry: ا ل
+C151	P10r	في مجموع ل ب	ل ج	ب ج	certain as to the form: the first letter is low, unlike the tall ل of ل ب beside it (pair ب/ل)	geometry: ا ل (ل ب + ب ج)
+C151	P10r	بقى مربع ا ه	فالقى منه	فان القى منه	certain	
+C152	P10r	ومعلوم ان	ا ه	ا ه	NO DIFFERENCE: manuscript and text agree, but the geometry does not	Geometry: ا ح is half of ا ط + ط ج. The manuscript has a round closed ه
+C152	P10r	وعلى ضلع ا ط لمثل ذلك	الى الفضل الثانى	ا ل الفضل الثانى	certain (with the stroke above)	letters of the figure, not the word الى
+C153	P10r	المساوى لهب وهو الفضل	(nothing)	الثالث	certain	last word of the page
+PAGE	P10l	وفضله على ضلع ج ط لمثل ذلك	C153			
+C153	P10l	لمثل ذلك هو ل ب	ل ج	ب ج	certain as to the form (pair ب/ل)	geometry: ل ب + ب ج
+C153	P10l	ولكن	ضرب	منحرف	certain: the last letters رف are clear, the first ones are in a crack	
+C153	P10l	ولكن منحرف	ا ب ج د	ا ب ج د, with ط written above the د as a correction: ا ب ج ط	certain	geometry: ا ب ج ط
+C153	P10l	في النسبة بين ضرب	ل الثانى	ا ل الثانى	ل with the stroke above certain; the alif is in a crack	geometry: ا ل, the second excess
+C153	P10l	الرابع	بين ضرب	وبين ضرب	certain (the و stands at the end of the line before)	
+FIGURE	P10l	C149-C153	د ب ج ط ك ا ه ل م ح ; ز is under a glued paper	Full circle; د at the top, ك at the bottom, د ك the diameter; ا at the right, ج at the left above, ط at the left below, ب between د and ج. Sides ا ب, ب ج, ج ط, ا ط of the quadrilateral; diagonal ا ج; chords د ا, د ب, د ج, ك ا, ك ج, ك ط. Perpendicular د ه on ا ب, perpendicular ك ح on ا ط. ل on ا ب near ا, م on ا ط near ا. ز is the crossing of د ك with ا ج. Four papers are glued over the drawing		
+C155	P10l	مع قوسى ل ك	و ط	د ط	certain	arc د ط
+C155	P10l	د ح القطر الى	د ه	ا د	certain	geometry: د ب : د ه = د ح : د ا; المحفوظ الثانى is ا د
+C155	P10l	و ه ب نصف	ا ب ل د	ا ب ل د	NO DIFFERENCE: manuscript and text agree, but the geometry does not	ه ب is half of the difference of ا ب and ل د; words like فضل ما بين are missing in the manuscript too
+C155	P10l	سعة المشرق الى	حيب	جيب	certain	misprint
+FIGURE	P10l	C155	د ل ط ك ب ه ج ح ; ا is not written in the drawing (right end of the chord from ب)	Circle with three level parallel chords: ل د (د left), ك ط (ط left), ا ب (ب left). From د the line to the right end of the third chord (ا), the diameter د ح to the lower right, chord د ب, perpendicular د ه on ا ب. Chord ب ج, ج at the lower left. Line ا ح is not drawn		
+C157	P10l	تحقيق حركة الشمس	لعل الفلك	ليكن الفلك	doubtful: after لـ and two teeth the word is under glued paper	sense: ليكن
+PAGE	P11r	فلك البروج هى التى ينتهى اليها خطوط	C157			
+C157	P11r	حركة الشمس الوسطى	(1)	a word ending in ـررة: محررة or مقررة	doubtful: stain and tear over the beginning of the word	one word more than the text, which shows only a note mark
+C157	P11r	الوسطى [..]	حاملة	حاصلة	certain	
+C157	P11r	فيما بين اوقات	طولها	حلولها	nearly certain (stained)	
+C157	P11r	مساوية لقوس	ب	ا ب	doubtful: ب clear, before it a stain in which the alif would stand	geometry: arc ب ج س = arc ا ب
+C157	P11r	وندير على مثلث	ا ه ج	ا ه ج	NO DIFFERENCE: manuscript and text agree, but the geometry does not	Geometry: ا ه ح (the small circle goes through ا, ه, ح, and so it is drawn). The manuscript has the letter without tail, ج (pair ج/ح)
+C158	P11r	دائرة	ونصل منها قوس	ونفصل منها قوس	doubtful: stain; the word is longer than ونصل and begins with a loop after the و	sense: ونفصل
+C158	P11r	ونصف مجموعه الى	ل د	ل د	NO DIFFERENCE: manuscript and text agree, but the geometry does not	The manuscript has two letters under the stroke that look like ل د. Geometry: ا ج, for (ا ج + ج س)/2 = ا ح
+C158	P11r	فهو معلوم	ونسبه الى ه م	ونسبته الى ه م	certain	
+C158	P11r	ه ح م فيه فهذه الزاوية	مجهولة	معلومة	certain	the opposite sense
+C158	P11r	ينتهى اليها خط ح ا	المرصود	المرصودة	certain	belongs to النقطة
+FIGURE	P11r	C157-C158	ا ب ج ح ه م س ع	Large circle, centre ه; ا right and ج left on a level chord, ب at the top. Lines ا ب, ب ج, and ب ح upright on ا ج. ح on ا ج left of the middle. Lines ه ا, ه ح, perpendicular ه م on ا ج. Small circle through ا, ه, ح, drawn as an arc from ا over ه and ح down to ع, which lies almost on the large circle; chord ح ع. ج س a short chord at the lower left		
+FIGURE	P11r	C160-C162	ا ب ج ح ه م ع	Second drawing, at the right edge of the page: as before, but ب ح slants (from ب at the upper left down to the right to ح). ا right, ج left on a level line, ح on it, ه above it, perpendicular ه م, lines ه ا, ه ح, arc ا ه ح ع of the small circle with chord ح ع, lines ا ب, ب ج. No س. ه is not in the middle of ا ج but above it		
+PAGE	P11l	تمامه ونصل ا د ا ب فمعلوم ان زاوية ط د ا	C164			
+C164	P11l	لكن فضل	كما (1) بين	ما بين	doubtful: ما with the vowel stroke through the alif; can be taken for كما	sense: ما بين
+C164	P11l	فلانفراج زاوية ا د ب	نفصل مربع ا ب	يفضل مربع ا ب	doubtful: the first letter has no dots, one dot above ف, one blot below	sense: يفضل, the square of ا ب exceeds the two squares
+C164	P11l	على مربعى ا د د ب	لضعف ضرب	بضعف ضرب	certain (dot of the ب)	
+C164	P11l	جيب التعديل	الاعظم وجمعنا	اعظم وجمعنا	certain	slip of the scribe, keep الاعظم; first place, after وهو د ح في ضعف د ب
+C164	P11l	ج المنحنى في قوس ا ب ج وقد نصفه	عمود د ه	بعمود د ه	doubtful: a faint stroke before the ع	no change of sense
+C164	P11l	بقى ضرب ا ب في ب ج فاذا	قضيناه	قسمناه	certain	
+C164	P11l	واذا نقصنا ب ج من ا ب بقى	مربع ب ه	مربع ب ه	NO DIFFERENCE: manuscript and text agree, but the geometry does not	ا ب less ب ج is twice ب ه; asked for is ضعف ب ه
+C164	P11l	في الدائرة التى قطرها ا د	لكن اذا	لكنا اذا	certain	
+C164	P11l	من مربع د ج بقى	ضرب د ب في ب س مرتين	ضرب د ب في ب س مرتين	NO DIFFERENCE: manuscript and text agree, but the geometry does not	Geometry: د ج² - د ب² = 2 د ب.ب س + ب ج²; the words ومربع ب ج are missing in the manuscript too (two lines on the remainder is مربع ج ب)
+C164	P11l	ضعف ضرب د ب في	د س	ب س	certain	geometry: ب س
+C164	P11l	مساوية لزاوية	ب ج ه	ب ج ه	NO DIFFERENCE: manuscript and text agree, but the geometry does not	Geometry: ب ج د, on the same arc د ب as د ا ب. The manuscript has a clear ه
+C164	P11l	فد ه ايضا	جيب تعديل	لجيب or بجيب تعديل	doubtful: the word begins with one tooth more	slip of the scribe
+FIGURE	P11l	C164	ط ك م ا ح د ه ب ج س ; ز at the lower end of the diameter is not written	Circle on the centre د; upright diameter from ط at the top through ح, د, ب, س to the lowest point (ز). ا on the circle at the upper left; lines ا ح (level), ا د, ا ب. Radius د ك parallel to ا ب, perpendicular ا م on د ك. Perpendicular د ه on ا ب. ج on the circle at the lower left; lines ج د, ج ب, ج س (level). Arc of the small circle from ا through د, ب to ج		
+PAGE	P12r	دائرة د ك ز ح اثنا عشر فنصل ب ز ب د ا د	C167			
+C167	P12r	المار على المركزين	ومعه	وهو	doubtful: stained	sense: وهو
+C167	P12r	على المركزين ومعه	ط ا ب ج	ط ا ب ح	certain (ح with tail, pair ج/ح)	geometry: ح, the right end of the line of the centres
+C167	P12r	لصغر مقدارها	بالانكسافة (1)	بالاضافة	nearly certain: بالا and فة clear, the ضا in a stain	sense: بالاضافة الى دور
+C167	P12r	الى دور الدائرة التى	عليها	منها	doubtful: no tall ل can be seen in the word	
+C167	P12r	الدائرة التى عليها	ط ا ب ج	ط ا ب ح	certain (ح with tail, pair ج/ح)	geometry: ح
+C167	P12r	معلوم وضرب	ز ه في ه ط	ل ه في ه ط	certain	geometry: ل ط is the diameter of the covering circle, ل ه . ه ط = ه د²
+C167	P12r	الى المقدار الذى به	ب د الجيب كله	ب د (?) الجيب كله	doubtful: a brown stroke runs over the letters; the first one can be ب or ا	geometry: ا د, since the arc د ل belongs to the circle on ا
+C168	P12r	نسبة القطر الى الدور نسبة	واحدة الى ثلاثة	واحد الى ثلاثة	certain	
+C168	P12r	وهو المطلوب الى دور	بهذا المقدار	الكاسف بهذا المقدار	certain	the word الكاسف is missing in the text
+C168	P12r	كذلك فاذا حصل	د ز	د ز	NO DIFFERENCE: manuscript and text agree, but the geometry does not	Geometry: د ل (half the arc times the radius is the sector). The second letter in the manuscript is small, like ز, not like ل; stained
+C168	P12r	بالمقدار الذى به	ج ك	ح ك	certain (ح with tail, pair ج/ح)	geometry: ح ك is the diameter of the eclipsed circle
+C169	P12r	من الدائرة الاخرى	كفضل كل	كنسبة كل	certain	
+FIGURE	P12r	C166-C168	ط ا ك ه ل ب ح د ز ج	Two equal circles that cut each other in د (above) and ز (below); centre ا of the left one, ب of the right one. Level line of the centres, from left to right ط ا ك ه ل ب ح. Lines ا د, ا ز, ب د, ب ز, and the upright د ز through ه. Arc of the circle round the triangle ا د ب from ا over د to ب and a little further down to ج, with the short chord ب ج		
+PAGE	P12l	رجوع الكوكب من كتابى في ابطال البهتان	C170 (the heading begins with معرفة قوس, the last words of P12r)			
+MARGIN	P12l	C173	معلوم	In the right margin, beside the line that begins ا ب خرج ب ج; the sign of omission stands in the line after فه ب. Belongs to the text: فه ب معلوم و د ه يكون معلوما. The printed text has it already		
+C173	P12l	الى د ب الجيب كله فاذا	احولناه	حولناه	certain	
+FIGURE	P12l	C171-C173	س ع ط ب ج د ه ك ا	Epicycle on the centre ب; upright line from س at the top through ب, ه, ك (lowest point) down to ا far below. Line ا د ع cuts the circle in د (lower left) and ع (upper left); perpendicular ب ط on it. Line ب د, perpendicular د ه on ا ب. Arc of the circle round the triangle ا د ب from ا through د and ب to ج (upper right), with the chord ب ج		
+C175	P12l	مما تحيط به دائرة لان	د ب وتر	د ب وتر	NO DIFFERENCE: manuscript and text agree, but the geometry does not	The diameter is the common hypotenuse ز ب. The manuscript writes د ب (the first letter like the د in ا د ب)
+C175	P12l	في قوس ا ب ج	بنصفه	ينصفه	certain by the sense, the first letter has no dots	misprint
+C175	P12l	ونسبة ط ب المعلوم الى	ط ن	ط ح	certain	geometry: ط ح
+FIGURE	P12l	C175 (first drawing)	ا د ط ه ب ز ح ج	Level base ز ب (ز right, ب left); ا above right, د above left. Lines ا ز, ا ب, د ز, د ب, ا د. ا ب and د ز cut each other in ط, between the base and ا د; perpendicular ط ح on the base. Perpendicular د ه on ا ب. Arc from ا over د and ب down to ج, chord ب ج		
+FIGURE	P12l	C175 (second drawing)	ط ا ه ز ح د ج ; ب at the left end (only a stroke, hardly readable)	Second case: ا and د on different sides of the base. Level line from ب (left) through ز to ح, which lies outside. Circle through ا, ز, د, ب. ب ا drawn on past ا and د ز drawn on past ز meet in ط, above right; perpendicular ط ح on the line ب ز drawn on. Lines ا ز, ا د, ب د, perpendicular د ه on ا ب. ج on the arc above ب at the left, chord ب ج		
+END	P09r P09l P10r P10l P11r P11l P12r P12l	last words of P12l: وذلك ما اردناه (end of C175)				
+PAGE	P13r	مسئلة النخلة ويجىء ذكرها فى كتاب الجبر والمقابلة	C176			
+C177	P13r	اذا كان	خسشبة	خشبة	certain	misprint of the text
+C177	P13r	قد انكسرت وانعطفت	- (وانعطفت حتى بلغ)	راسها (وانعطفت راسها حتى بلغ الارض)	certain, clearly readable	a word is missing in the text; it is the subject of بلغ
+C177	P13r	فهو الذى ان نقص من	طول الخشبة	طول الخشبة (the same)	certain; NO difference, only a remark	the calculation asks for نصف طول الخشبة (b.c = half the length minus what came out, as C178 says: واذا نقصناه من ا ه); the mistake is already in the manuscript
+C178	P13r	معرفة مقدار ب ج	فلندر	فلتدر (two points above)	almost certain; only the pointing	no change of sense
+C178	P13r	ينصف وتر ا ج وتكون	من قطر الدائرة	قطعة من قطر الدائرة (ويكون قطعة من قطر الدائرة)	certain	the word قطعة is missing in the text; the sense asks for it (d.t is a piece of the diameter)
+C178	P13r	فالمركز نقطة	ج	ح (form with the bowl)	certain; pair ج/ح	geometry asks for ح: crossing of the diameter a.b with d.t; ج lies on the circle; the drawing has ح there. NOTE on the hand, for all pieces: on these pages the scribe keeps the two letters apart: ج is a flat > without bowl, ح has the bowl, in the text and in the drawings
+C178	P13r	يساوى ح ا	فد م	فد م (group فدم, with the tail of a final م)	certain as form; NO difference, only a remark	geometry asks for فد ه = ا ط (equal triangles d.h.H, a.t.H); mistake of the scribe, the drawing has ه at the foot of the perpendicular
+FIGURE	P13r	C178	ك د ب ه ح ا ط ج	circle through ا ب ج; vertical ج ب ك goes up out of the circle, ب and ج lie on the circle and ك above, outside; ا ب is an oblique diameter; ا ج horizontal at the bottom; from د (top of the circle) the vertical د ط falls on ا ج at ط (middle of ا ج) and cuts ا ب at ح (centre); from د the perpendicular د ه on ا ب, ه between ح and ب		
+C180	P13r	كل واحد من	طول النخلتين	طولى النخلتين	certain	dual, asked for by the sense
+C180	P13r	عرض النهر فما خرج	نريده على	نزيده على (point above the second letter group: نزىده)	almost certain, points	the calculation asks for نزيده: the quotient is added to the divisor
+C180	P13r	اطول النخلتين ز ب	واقصرها	واقصرهما	certain	dual
+C180	P13r	ثم نعمل	مثلث	مثلث with a small stroke after the ث, perhaps مثلثا	doubtful; probably only a stray stroke	no change of sense
+PAGE	P13l	ا ه - ب ه - فكل واحد من	C181 (after لفضل ما بين مربعى)			
+C181	P13l	فكل واحد من	ج ط	ج ط (the flat form > that the scribe uses for ج; it touches the ن of من)	fairly certain as form; NO difference, only a remark	geometry asks for د ط, the second supposed perpendicular on ا ب (next words: مثلث د ط ه); mistake already in the manuscript
+C181	P13l	لقوس ا د - فمربع	ا د	group الد: a د with a stroke before it	doubtful, probably ا د	geometry asks for ا د
+C181	P13l	ما بين مربعى ا د	د ب	د ب, before the ب perhaps one tooth too many (ددٮ)	doubtful	geometry asks for د ب
+FIGURE	P13l	C181	ز ح ا ط ه ب د ج	upper left of the page. Horizontal line ا ط ه ب (ا left, ب right). Vertical ا ح up at ا (the short palm), vertical ب ز up at ب (the long palm). Oblique lines ح ه and ز ه meet at the point ه on ا ب. Below the line: د under ه, lines د ا, د ط, د ه (vertical), د ب. Arc of a circle from ا through د and ب to ج (ج higher, right of ب), chord ب ج. A curved stroke from ز ه down to the arc is a correction or a crack, no line of the proof. The letter ه stands left of ز ه above the line, ط above the line left of ه.		
+C184	P13l	قائمة مقام	الطور من المادة	الصور من المادة	certain: ص, no stem of a ط (the thin line there is a hair or crease)	sense: the chords are for astronomy what forms are for matter
+C184	P13l	من المادة	فيها تخرج	فبها / فيها without clear point	doubtful, only the point	the sense asks for فبها تخرج من القوة الى الفعل
+C184	P13l	وخواص هذا الشكل	يتسوى	ىسوى or ىسرى (one tooth less than يتسوى; the letter after س looks like و)	doubtful between و and ر	the sense asks for يسرى (فى اكثرها سريان الروح فى البدن)
+C184	P13l	من اوتار الدائرة	واحدا معلوما	واحد معلوم	certain (حد written above the end of the line)	subject of يكون, nominative: right in the manuscript
+C185	P13l	بمحدود فلن	يساغ	ىنساغ (ينساغ)	almost certain, one tooth more	sense: cannot be allowed to stop
+C186	P13l	ان وتر السدس	اعظم لنصف القطر	مساو لنصف القطر	certain	geometry: the chord of the sixth is equal to half the diameter; weighty
+C189	P13l	يساوى خط ا ب	وكل واحدة	فكل واحدة	certain	
+C189	P13l	من قوسى ا د	ا ج	ا ج (or ا ح, no point)	certain as form; NO difference, only a remark	geometry asks for ا ب: arcs ا د and ا ب are two fifths each and د ب one fifth; mistake already in the manuscript
+C189	P13l	ذات وسط	وطرفين	وطرفين stands in the margin, with صح	certain	correction of the scribe, belongs to the text, text is right
+C189	P13l	وقسمة الاطول	-	after الاطول, above the end of the line, a small group like لد or اد	doubtful, not surely read	perhaps ا د begun and written again in the next line (وهو ا د); nothing for the text
+FIGURE	P13l	C189	د ز ا ب ج	large circle with centre ا and horizontal diameter د ا ز (د left, ز right); inside it a smaller circle through ا, د, ب; ب at the lower left on both circles; lines د ب, ا ب, and ب ج, where ج lies on the small circle at the lower right. The upper left of the large circle is destroyed (repair).		
+MARGIN	P13l	C189	long note, written lengthwise in the outer margin, other (later?) hand	gloss on the division in extreme and mean ratio, does not belong to the text; read in part: وذلك لانه ظهر من الشكل الثلثين من سادسة الاصول ان الخط المقسوم على نسبة ذات وسط وطرفين ... يكون سطحه فى اقصر القسمين مساويا لمربع القسم الاطول وهاهنا كذلك لانا اذا وصلنا ا د ب خطا مستقيما منقسما على د و ا د اطول القسمين و د ب اقصرهما ... سطح ا ب مجموع الخط فى د ب يساوى مجموع مربع د ب وسطح د ب فى د ا ... لما تبين فى المقالة الثالثة(؟) ...; the end is not surely readable		
+PAGE	P14r	نصف القطر فى نفسه ربعه وينقص ربع القطر	C190			
+C192	P14r	على ا ب - وعمود	خ ط	ح ط	certain (no point)	geometry asks for ح ط: ح is the centre, ط the middle of ا ج
+C192	P14r	وتر ا ج بعمود	د ا ط	د ح ط	certain	geometry asks for د ح ط: the line from د through the centre ح to ط
+C192	P14r	الى ه ب الذى هو	فضل نصف مجموع القطر والوتر على القطر	the same	certain; NO difference, only a remark	the calculation asks for فضل القطر على نصف مجموع القطر والوتر (as C193 says)
+C193	P14r	يضرب نصف مجموع	الوتر فى فضل القطر	الوتر والقطر فى فضل القطر	certain	words missing in the text; the calculation asks for them (ا ه = half the sum of chord and diameter); weighty
+FIGURE	P14r	C192	ج ط ا ح ه ب د	circle, horizontal diameter ا ب (ا left, ب right), centre ح on it; ج on the circle above; lines ا ج and ج ب; from ط, the middle of ا ج, a line through ح down to د on the circle (lower right); from د the perpendicular د ه up to ا ب, ه between ح and ب. Part of ا ح covered by a repair.		
+C195	P14r	فنخرج من المركز	خط ه ح	عمود ه ح	certain	the proof needs the perpendicular (right angle at ح)
+C195	P14r	وينقص جذر ما	بقى من القطر	ىىقى (يبقى) من القطر	almost certain, one tooth more	no change of sense
+FIGURE	P14r	C195	ب ح ز ا ج ه	half circle (arc) ج ب ا over the horizontal chord ا ج (ا right, ج left), ب at the top; vertical ب ز ه, cutting ا ج at ز, ه below it (centre); line ا ب with ح on it, and the perpendicular ه ح on ا ب. The print lists ع: the manuscript has ح. It lacks nothing else. (The arc is drawn higher than the centre ه, which lies outside the half circle.)		
+C196	P14r	ومن وتر العشر وتر	نصف التسع	نصف النسع / التسع (points unclear)	certain as form; NO difference, only a remark	the calculation asks for نصف العشر وربعه
+PAGE	P14l	فيكون وتر الثمن فاقول انه معلوم	C198			
+C199	P14l	ان نلقى نصف القطر من	ضعف وتر الربع	the same	certain; NO difference, only a remark	the calculation asks for وتر الربع itself (ا ح = twice ا ه = the chord of the quarter; ب ح = ا ح - ا ب): either ضعف نصف وتر الربع or وتر الربع
+FIGURE	P14l	C199	د ا ز ه ب ج ح	large circle with centre ا and horizontal diameter د ا ز (د left, ز right); smaller circle through ا, د, ب; ب at the lower left on both circles; line ا ب prolonged beyond the large circle to ح; perpendicular د ه on ا ب; chord د ب (drawn twice, two close lines from د to ب); chord ب ج, ج on the small circle at the lower right		
+C201	P14l	ونخرج د ز موازيا	لز ا ب	لا ب	certain	geometry asks for لا ب; no ز in the manuscript
+C201	P14l	نصف وتر تمام ا ب	ففضلى وهو	ففضل ما بينهما وهو	certain	the words ما بينهما stand here in the manuscript, and not two lines later
+C201	P14l	و ا د يقوى عليه	ما بينهما وعلى ا ه	وعلى ا ه	certain	see the line before: the text has put ما بينهما in the wrong place
+FIGURE	P14l	C201	د ز ب ك ط ه ا ج ح	arc of a circle over the horizontal chord ا ج (ا right, ج left); on the arc from left to right ج, ب, د (top), ز, ا; chords ب ج, ا ب, د ز (parallel to ا ب); perpendicular د ه on ا ب; from ح, a little below ا ج, the line ح ط ك, cutting ا ب at ط and reaching ك on د ز. The print lacks ه in its list.		
+C203	P14l	وتر نصف مجموعهما ويمكن	نعبره	بغيره (بعىره, points unclear)	form fits بغيره, points not seen	sense: it can also be done in another way
+PAGE	P15r	منه ط ه بقى ه د معلوما	C203 (after فاذا اسقط)			
+C203	P15r	فاذا اسقط منه	ج د	ط ه	certain	geometry asks for ط ه: ط د minus ط ه leaves ه د; weighty
+C203	P15r	وحسابه ان	ندير نصف اصغر الوترين	نزيد نصف اصغر الوترين (upper part cut by a repair, ز and final د readable)	almost certain	the calculation asks for نزيد: added to half the diameter and then taken from it
+C205	P15r	من منتصف قوس ا ب ج	و ز موازيا	د ز موازيا	certain	geometry: د is the middle of the arc
+C205	P15r	هو فضل ما بين قوس	ب ج اعنى د ز	ب ج اعنى د ز	certain; NO difference, only a remark	sense: the difference between قوس ا ب and قوس ب ج; words قوس ا ب و are missing already in the manuscript
+C205	P15r	اعنى	د ز ه	د ز	certain: after د ز comes وقد تقدم, no ه	geometry asks for د ز (= ب ج)
+C205	P15r	على نصف مجموعه	الى الاقصر	الى الاقصر	certain; no difference	
+FIGURE	P15r	C203	د ك ا ب ه ل ط ح ج	drawing in the text block, left, beside the lines of C205, but it belongs to C203 (half the sum). Half circle over the horizontal line ط ح ل (ح centre, ل at the right end on the circle; the line ends at the left in ط, short of the circle). Horizontal chord ا ب (ب left, ا right); vertical د ه ط from د on the arc (between ب and the top) through ه on ا ب to ط; vertical ح ك from the centre up to ك, the middle of ا ب; chord ب ج, ج at the left end of the arc. Above ل, inside the circle, a sign like ع or 4, no letter of the proof (a number 4? it stands also above the page). The print lacks ب in its list and has this drawing under C205.		
+FIGURE	P15r	C205	د ز ب ك ه ا ح ج	small drawing in the right-hand margin, same hand as far as can be seen: this is the figure that belongs to C205. Arc ج ب د ز ا; chords ب ج, ا ب, د ز parallel to ا ب; perpendicular د ه on ا ب; from ح, below ا ب, the perpendicular ح ك to د ز, cutting ا ب in the point ط, whose letter is not written. No chord ا ج. Probably one of the figures missing in the print.		
+C206	P15r	تفاضل ما بين قوسى	ا د - د ب	ا د د ب	certain; NO difference, only a remark	geometry of C208: the chord of the difference of ا د and د ب is ب ج, not د ب; and د ب is the chord of the difference of ا د and ج ب (so the second half of the sentence is right). Mistake already in the manuscript, or the words are about the half sum
+C208	P15r	ومثلثا ا ز ح	ه ن د	ه ب د (ه, one tooth without point, د)	certain as tooth, no point	geometry asks for ه ب د
+C208	P15r	فب ه معلوم	و ا د يقوى على ب ه ه د	و ا د يقوى على ب ه ه د	certain; NO difference, only a remark	geometry asks for و د ب يقوى على ب ه ه د; mistake already in the manuscript
+C209	P15r	الاقصر فى نصف	تتمة القوس الوتر الاطول	the same	certain; NO difference, only a remark	sense: فى نصف وتر تتمة قوس الوتر الاطول
+C211	P15r	د ه معلوما	ونعبر حسابه	وىعىر حسابه, no points: ونغير or وتغير fits	points not written	sense: the calculation changes and becomes as follows
+FIGURE	P15r	C208	ج ب د ز ه ا ح	half circle arc ج ب د ا (ج lower left, د top, ا lower right); chords ج ب, ب د, د ا, ا ب; perpendicular د ه on ا ب; centre ح below, lines ح ا and ح ز, with ز the foot of the perpendicular on ا د (middle of ا د). Stands beside C208/C209; the print gives no letters for this figure.		
+PAGE	P15l	نضرب الوتر الاقصر فى نصف الاطول	C212			
+C212	P15l	نصف الاطول ونقسم	على نصف القطر	المبلغ على نصف القطر (ونقسم المبلغ على)	certain	word missing in the text
+C212	P15l	ونلقيه من	مضروب الوترين	stain: من , then faded letters (مضرو... ?), then وترين almost gone	not readable with certainty; nothing seen that speaks against the text, but the space seems a little larger than for مضروب الوترين	
+C213	P15l	منصور بن على بن عراق	منصور بن على بن	only منصـ , a ل or ى of على and عراق readable, the rest destroyed	not readable, no contradiction	
+C214	P15l	واذا اخرج	قطر دائرة من د	قطر الدائرة من د (blot over the ال, perhaps struck out on purpose)	doubtful	
+C214	P15l	فنسبة مربع	ح د	حد, here written as one joined group; ح and ج cannot be told apart in this form	doubtful; pair ج/ح	geometry asks for ج د; in the lines before, مربع ج د has the clear flat ج
+C214	P15l	معلومة فيبقى	ب د معلوما	ب ج معلوما (one tooth with the flat ج)	certain	geometry asks for ب ج: ج ز minus ب ز; weighty
+C214	P15l	وانزل عليه عمود	د ه فلأن	د and a darkened letter with a tail, like دم or ده	doubtful (edge of a repair)	geometry asks for د ه
+FIGURE	P15l	C214	ز د ب ه ا ج	arc ج ب د ا (ج lower left, د top, ا lower right); chord ج ب prolonged upwards beyond ب to ز; perpendicular د ز on it (right angle at ز); chords د ب, د ج, د ا, ا ب; perpendicular د ه on ا ب. The stroke of the letter ز stands at the meeting point upper left.		
+C215	P15l	فيخرج المحفوظ	الاطول فنضربه	الاطول فنضربه	certain; NO difference, only a remark	sense asks for المحفوظ الاول, as it is called in the next line; mistake already in the manuscript
+C218	P15l	المطلوب فى ب ج	المجهول مع مربع	المعلوم مع مربع	certain	sense: ب ج, the chord of the difference, is given; weighty
+C219	P15l	ا ب فى ب ج	المجهول	المجهوله (المجهولة)	certain as form	no change of sense
+FIGURE	P15l	C219	د ب ا ج	arc ج ب د ا (ج lower left, in a stain, د top, ا lower right); chords ج ب, ب د, د ج, د ا, ا ب. No perpendicular.		
+MARGIN	P15l	-	faint half circle with lines in the outer margin, left	show-through or offset of the small drawing in the margin of P15r, no figure of its own	probable	
+PAGE	P16r	طريق آخر فى ذلك لى قلت فى بعض المقالات	C221			
+C222	P16r	ينقص عن مربعى د ب ب ا	لضعف ضرب	بضعف ضرب (point of ب visible)	certain	sense: falls short BY twice the product
+C222	P16r	فان نصف	فضل ما بين مربعى ا د د ب	the same	certain; NO difference, only a remark	the calculation asks for the difference between مربع ا د and the sum of مربعى د ب ب ا ; words missing already in the manuscript (also in the rule: وحسابه)
+C222	P16r	على ا ب خرج ب ه	نصف فضل	a word of about four letters under a smear, then نصف فضل; the tail of a و shows below the smear	word not readable, probably وهو	sense asks for وهو or الذى هو
+C222	P16r	ب ه ونصل د ز فيكون د ز د ب	متساويان	متساوىـ , the last letters (ين or ان) written above	ending doubtful	grammar asks for متساويين
+C222	P16r	على مربعى د ز ز ا	لضرب ا ز	بضرب ا ز	certain	sense: exceeds BY the product
+FIGURE	P16r	C222	د ب ه ز ا ج	arc ج ب د ا (ج lower left, د top, ا lower right); chords ج ب, ب د, د ا, ا ب; perpendicular د ه on ا ب; line د ز to ز on ا ب, between ه and ا (ه ز = ه ب)		
+C225	P16r	المتقدمة فليكن	ا د معلوم الوتر	ا د معلوم الوتر (round د, not the flat ج)	certain; NO difference, only a remark	geometry asks for ا ج: ب ج is the chord of its supplement and د is determined only later
+C225	P16r	الوتر ومجموع	ه ب وتر تتمتها	ج ب وتر تتمتها (flat ج)	certain	geometry asks for ج ب; weighty
+C225	P16r	كنسبة د ه الى ه ب	على ا ه اجتمع القطر	على ا ه اجتمع القطر	certain; NO difference, only a remark	a gap already in the manuscript: something like فه ب معلوم فاذا زدناه must stand before على ا ه
+C226	P16r	وحسابه ان نضرب	الوتر المعلوم فى نفسه	the same	certain; NO difference, only a remark	the calculation asks for نصف الوتر المعلوم (د ه = half of ا ج)
+FIGURE	P16r	C225	ج ط ب ه ح ا د	circle, horizontal diameter ب ا (ب left, ا right), centre ح; ج on the circle above, a little left; chords ب ج, ج ا; ط the middle of ج ا, line ط ح د through the centre to د on the circle below; perpendicular د ه up to ا ب, ه between ب and ح		
+C227	P16r	وقسم فضل ما بين	الوترين المعلومين	مربعى الوترين المعلومين	certain	word missing in the text; the calculation asks for the squares; weighty
+C227	P16r	وأخذ نصف الجملة كان	وتر تتمة قوس اصغر الوترين المعلومين وان نقص الخارج من القسمة من هذا المجموع واخذ نصف الباقى كان	the same words stand in the right-hand margin, written lengthwise, with a sign of insertion after كان and صح at the end	certain, nearly every word readable	belongs to the text, text is right
+C227	P16r	قوس اعظم	ذينك الوترين	ذانك الوترين	certain	only the form
+PAGE	P16l	(و)بقسمين مختلفين على ب يكون مجموع مربعى	C229 (after منقسم بنصفين على ه)			
+C229	P16l	على ه	بقسمين	ىقسمين , beginning at the damaged edge; a و before it cannot be seen	doubtful	sense asks for وبقسمين
+C229	P16l	لكن ا ج	يقوى على ب فاذا	يقوى على [ا] ب ب ج فاذا (the letters ب and then the group ب ج are readable, the ا is lost in the stain)	ب ج certain, ا destroyed	geometry asks for ا ب ب ج: ا ج is the diameter; weighty
+C229	P16l	زدناه على ا ه	(1) هو نصف	a word with ا at the beginning and ى at the end, half destroyed, then هو نصف	probably الذى هو	sense asks for الذى هو
+C229	P16l	فمتى القينا	من مربع ا ج ضعف مربع ه ب فه ب معلوم	the same	certain; NO difference, only a remark	a gap already in the manuscript (jump from مربع to مربع): من مربع ا ج ضعف مربع ا ه بقى ضعف مربع ه ب
+C229	P16l	نصف مجموع	ذينك الوترين	ذانك الوترين	certain	only the form
+FIGURE	P16l	C229	د ب ه ز ا ج	half circle over the diameter ج ا (ج left, ا right); ب on the arc at the left, د at the top (damaged); chords ج ب and ب ا; perpendicular د ه on ا ب; ز on ا ب between ه and ا, marked by a small dot, no line from it		
+C231	P16l	وننزل عمود	ب م ح	ب ح, perhaps ب م ح (between ب and ح no clear م)	doubtful	geometry allows both: م is the crossing of ب ح with د ز, and the drawing has it
+C231	P16l	ب ج المفروضة	و ك ط معلوم	فكط معلوم (ف joined)	certain	
+C231	P16l	تمام القطر فمثلث	ط ز ك	ط ك ز	certain	same triangle; the order fits the right angle at ك in the middle and C232
+C231	P16l	كل واحد من ا ب	ب ج معلوما	ب ح معلوما (with the bowl)	certain; pair ج/ح	geometry asks for ب ح: ا ب and ب ج are only found at the end; that ا ب stands here too looks like a mistake of the manuscript (one expects ب س or ب م)
+C231	P16l	فضرب ا ج فى	ب ج معلوم	ب ح معلوما (with the bowl; معلوما with ا)	certain; pair ج/ح	geometry asks for ب ح; weighty
+C231	P16l	فضرب ا ج فى	ب ج اعنى ج ل	ب ح اعنى ج ل (with the bowl)	certain; pair ج/ح	geometry asks for ب ح = ج ل, because ا ج times ب ح is the difference of the squares of ا ب and ب ج; weighty. The sentence فضرب ا ج فى ب ح معلوم stands twice in the manuscript too
+C231	P16l	معلوم وهو	ما اردنا	ما اردناه	certain	
+FIGURE	P16l	C231	د ب ح م ه ج س ط ك ا ل ز	circle with the vertical diameter د ز (د top, ز bottom); horizontal chord ج ا (ج left, ا right), cut by د ز at ك; ب on the circle upper left; chords ب ج, ب ا, ب د, د ا; line ب ز, cutting ج ا at ط; perpendicular ب س on ج ا; horizontal chord ب ح (ح right, on the circle), cutting د ز at م; perpendicular د ه on ا ب; chord ج ل, ل on the circle lower left		
+C232	P16l	متشابهان	وحيدا وتر نصف	و ا د وتر نصف	certain	geometry: ا د is the chord of half the arc ا ب ج; weighty
+PAGE END	P16l	ولاجل هذا تبقى القسى المتفاضلة	C235 (the next page begins with من عند الثلاثة)			
+NOT READ	P13l	C189	parts of the long marginal gloss			
+NOT READ	P15l	C212, C213	words in the stains, see there			
+NOT READ	P16r	C222	the word under the smear after خرج ب ه			
+NOT READ	P16l	C229	ا of ا ب, and the word before هو نصف, half destroyed			
+END	P13r P13l P14r P14l P15r P15l P16r P16l					
+PAGE	P17r	من عند الثلثه الاجزا او المتفاضله من عند الجزء	C235	leaf 298 back; begins inside C235, after the words: ولاجل هذا تبقى القسى المتفاضلة		
+NOTE	P18r	-	C235-C243	the same page as P17r (298 back), photographed a second time with less contrast; read once, both pictures used		
+C235	P17r	الجزء والضعف	اومن عند الثلاثة	او مـ(ـنـ/ـمـ)ـا عند الثلثه	doubtful: between او and عند stands a word that looks like منا or مما, not a plain من	sense stays the same
+C235	P17r	من عند الثلاثة	ارباع الجزء	الارباع الجز(ء)	certain for the article; the end of الجزء is under a black spot	الثلثه الارباع
+C235	P17r	فيكون ضرب	ا ب - فى - ب د	ا ب فى ب د	certain as far as the picture goes: no difference from the text (flat ب, no descending ز)	NO DIFFERENCE, but the geometry does not allow it: with ج on the circle, د ج = د ا and ب ج = د ب, one has اد² = اب.بد + بد² = از.بد (because بز = بج = بد). So ا ز فى ب د is asked for. Beside this line there is a note in the margin (next line)
+MARGIN	P17r	right margin beside lines 3-5, at the words فيكون ضرب ا ب فى ب د	-	a letter or two under a doubled overline (like ز or د), below it a short word (وصح? صح?), below that another (فى? فو?)	doubtful: cannot be read safely	stands exactly where the geometry asks for ا ز instead of ا ب; possibly a correction of it, but this is a guess
+C236	P17r	مربع ب د اعنى	ح د	ط د	certain	geometry asks for ط د: ط is the middle of ا د, so ط د = ب د
+C236	P17r	فلو امكننا	فى	one upright stroke with faint strokes beside it at the beginning of the line	doubtful: the word is at the worn edge; فى cannot be confirmed	the sense asks for فى or ل
+C236	P17r	لكانت تلك	لزيادة	الزيادة	certain	slip in the text
+C237	P17r	نقطة التماس وهى	د	د, followed by a thick dot low on the line	doubtful: a dot of ink, or a small ه (وهى د ه)	geometry: the point of contact is د, the perpendicular is د ه; with وهى the letter د is enough
+C237	P17r	لكان وجها ما الى	الطلبة	الطلب or الطلبه, the end runs out in a long pale stroke under فان	doubtful	no change of sense
+FIGURE	P17r	C235-C237 (fig 72)	letters: ط (top right), د (top left), ا (right), ب (left), ه (below the chord), ج (below left); ز is not visible, its place is in the fold	circle; chord ا ب horizontal, drawn on beyond ب to the left into the fold; from د the perpendicular د ه on ا ب; chords ا ط, ط د, د ب, ا د, ط ب, ب ج; from د a straight line (the tangent د ز) down to the left, outside the circle, towards the prolongation of ا ب; the two lines run into the fold before they meet in ز. The chord د ج is not drawn. Foot ه lies left of the centre		
+C238	P17r	متعذر	heading on a line of its own	runs on in the line, after three dots, no heading line	certain	layout only; the words of the heading are the same
+C240	P17r	ونخرج د ز على	ج ا و	موازاه ج ا و	certain	a word is missing in the text: د ز is drawn parallel to ج ا; used later (لتوازى ه ا د ز)
+C240	P17r	ثم نخرج	ز م ط ك	د م ط ك	fairly certain: the first letter has the short form of د, as in عمودا in the same line, not the long tail of ز	geometry asks for د: the line goes from د through م on ه ح and ط on the circle to ك; the text itself has د م and د ك later
+C241	P17r	والقدماء بالآلة	والتحريك	in the line a blotted word without و before it, like المتحركه; in the margin والتحريك with a sign above it	certain for the margin, doubtful for the blotted word	the print follows the margin; bi-l-ala wa-t-tahrik is the corrected reading
+MARGIN	P17r	right margin beside line 23 (بالاله ...)	C241	والتحريك	certain; the sign above it (صح? بدل?) is not clear	belongs to the text, correction of the word in the line
+C241	P17r	القطع الزائد من	المخروط	قطوع المخروط	certain	a word is missing in the text: one of the sections of the cone
+PAGE	P19l	(hole) ... ا ع نصف قوس ع ب ولتساوى قوسى ط ا ا ع	C243	leaf 326 front, last page of the book. Follows directly on P17r/P18r, whose last words are وتبقى زاوية ع ه ا المساوية لزاو(ية)		
+C243	P19l	المساوية لزاوية	(1) ع - نصف قوس	hole and stain of about four or five words, at its end an overline and the tail of ع: [...] ا ع نصف قوس	the ع is visible, the ا before it only as a guess; the rest is lost	geometry asks for something like: ط ك ه (or ز د ط), فقوس ا ع نصف قوس ع ب : angle ع ه ا is equal to angle ط ك ه, which is half of angle ب ه ع = ب د ك
+C243	P19l	يقاطع وتر ط ع	(1) نعمله فهو	after ط ع a hole, then the end of a word like the bowl of ى or ن (على? بين?); next line: a worn word with small teeth, then ه, then فهو	doubtful: نعمله cannot be confirmed; what is visible fits no word safely	the sense asks for: (ه ا) cuts the chord ط ع على نصفه, hence is perpendicular to it
+C243	P19l	فهو اذن قايم عليه قيام	ح ه	ه ح	certain	the same line, other order of the letters
+C243	P19l	و ه ع مواز لم ط	(1) قطعة متوازية الاضلاع	a stain of one short word, then a group with an overline that reads م ط ع ه , then متوازى الاضلاع (masculine)	متوازى certain; م ط ع ه likely (an overline stands only over letters of figures, four bumps, the last a ه), against قطعه	geometry: [فسطح] م ط ع ه متوازى الاضلاع , so that م ط = ه ع . The strongest reason is the overline together with the masculine form
+C243	P19l	كنسبة مثلث	ه د	ه د م	certain	geometry asks for the triangle ه د م
+C243	P19l	من نسبة قطاع	د ل م	د and then one long stroke, like د م ; a ل between them is not to be seen	doubtful: end of the line, stain and bright spots	geometry asks for د ل م (sector between ل on ه د and م)
+C243	P19l	و - ه ح - نصف وتر	ت ز	ب ز	fairly certain: a short tooth without visible dots and a ز; ب and ت differ only by dots	geometry asks for ب ز : ه ح is half of ب ز, and arc ب ز is twice ا ب; there is no point ت
+C243	P19l	ضعف القوس	المغطاة	المعطاة	certain that no dot stands on the ع	the given arc ا ب
+C243	P19l	المعطاة	فنأخذهم	فناخذ ه م	the letters ه م stand close to the verb, without a visible overline	to be read as letters of the figure: the line ه م is taken a little more than two thirds of ه ح
+FIGURE	P19l	C240-C245 (fig 118)	letters: د (top right on the circle), ح (on the chord), س (on the chord, left of ح), ر = ز (top left), م (on ه ح), ط (left on the circle), ل (on ه د), ج (right), ه (centre), ا (left), ع (below left), ب (lower left); ك is lost with the torn edge at the left; ف is not written	circle on centre ه; diameter ج ا drawn on to the left to ك; diameter د ب; chord د ز parallel to ج ا; perpendicular ه ح on it; line د م ط ك from د through م on ه ح and ط on the circle to ك; radii ه ط and ه ع (ه ع parallel to د ك); chord ط ع, cut at right angles by ه ا near ا (the cutting point is ف, without letter); arc of a circle on centre د from ل on د ه through م to س on د ز. The chords ا ب, ب ز, ا ع, ج ع are not drawn		
+C245	P19l	ايضا ضعف	ب ف المساوى	ط ف المساوى	doubtful: the first letter is at the edge of a hole, a broad dark letter under the overline; ف is certain	geometry asks for ط ف (= ف ع); two lines before the manuscript has clearly ط ف
+C245	P19l	ثلث القوس	المغطاة	المعطاة	certain that no dot stands on the ع	the given arc
+C245	P19l	فه ف معلوم	(1) معلوم	hole, then ف ا under an overline, then معلوم : (و) ف ا معلوم	fairly certain for ا, the ف is half eaten by the hole	geometry asks for ا ف : it is the half diameter less ه ف, and is used at once: ج ا to ا ع as ا ع to ا ف
+C247	P19l	ينابيع الفطنة	وينجلى له	و نجلى له (one tooth before ج, a dot above it)	doubtful: a tooth fewer than وينجلى	same sense
+C247	P19l	افهام العوام	وتنحسم	ويحسم or وتحسم, no second tooth before ح	fairly certain that there is one letter less	same sense
+C249	P19l	تم الكتاب ولله الحمد	وفرغ ابو الريحان رحمه الله من تصنيفه فى رجب سنة ثمانى عشرة واربعمائة	in the middle: تم الكتاب ولله الحمد , under it وفرغت من كتابته بالموصل فى اخر ذى القعده سنه ٦٣١ هجريه ; the sentence on Abu l-Rayhan stands slantwise beside it at the left, in the same or a similar hand: وفرغ ابو الريحان رحمه الله من تصنيفه فى رجب سنه ثمان(ى) عشره واربع مايه	certain	the sentence of the copyist (I finished writing it in Mosul at the end of Dhu l-Qa'da 631 of the Hijra) is missing in the text
+MARGIN	P19l	far left below, beside the last lines	-	a later note, slantwise, under a long stroke: perhaps with the name احمد ; below it more strokes, perhaps figures	cannot be read safely	does not belong to the text (reader's or owner's note)
+NOTE	P17l	المتساويتين بقيت زاويه ج ب ه مساويه لزاويه ج ا ه	-	leaf 299 front: not our book. Another work on the equation of the centre, which says of two propositions on the broken chord that the writer has given a book to them (على انى كنت افردت للخواص التى ... منهما كتابا كافيا). No sentence of it is in the text. The leaves 299-325 therefore stand between the last two pages of our book (298 back and 326 front)		
+NOTE	P18l	same words	-	the same page as P17l (299 front), photographed a second time; not our book		
+NOTE	P19r	... التعديل فى الفلك الخارج المركز	-	page opposite leaf 326, so 325 back: not our book, a work on the equation of the centre (ends: وذلك ما اردنا الاخبار عنه); no sentence of it is in the text		
+NOTE	P20r	-	-	back of the last leaf: stamp of the library and, below right, a drawing without letters (two circles with the same centre line, a third one inside, three diameters, two long lines from a point far left touching or cutting the circles): no text, not joined to our book by anything written		
+NOTE	P20l	-	-	Persian page on the constellations with a picture of Cassiopeia (ذات الكرسى): another work		
+END	P17r	P17l (only to establish that it is another work)	P18r (= P17r)	P18l (= P17l)	P19r (only to establish that it is another work)	P19l

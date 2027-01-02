@@ -1,0 +1,46 @@
+passage	what is calculated (diameter 120)	by the rule	true	result	remark
+C186	chord of the sixth	60.000000	60.000000	right	
+C190	chord of the tenth	37.082039	37.082039	right	
+C193	chord of the supplement of 50	108.756934	108.756934	right	
+C195	chord of twice 50	91.925333	91.925333	right	
+C195	chord of half of 100	50.714191	50.714191	right	
+C199	chord of the eighth	45.922012	45.922012	right	
+C201	chord of the sum 72 + 40	99.484509	99.484509	right	
+C203	chord of half the sum	56.336588	56.336588	right	
+C205	chord of the difference, divided by half the diameter	33.076483	33.076483	right	the word half is missing in Patna
+C205	the same, divided by the diameter as Patna has it	23.503813	33.076483	not right	
+C209	chord of the sum	99.484509	99.484509	right	
+C209	chord of the difference	33.076483	33.076483	right	
+C212	chord of the sum	99.484509	99.484509	right	
+C212	chord of the difference	33.076483	33.076483	right	
+C215	chord of the difference	33.076483	33.076483	right	
+C216	chord of the sum	99.484509	99.484509	right	
+C216	chord of the difference	33.076483	33.076483	right	
+C219	the sum from the difference	99.484509	99.484509	right	
+C220	the difference from the sum	33.076483	33.076483	right	
+C222	the difference from the sum, as the words stand	66.408026	33.076483	not right	the square of the chord of the sum is left out
+C222	the same, with the square of the chord of the sum	33.076483	33.076483	right	
+C223	the sum from the difference	99.484509	99.484509	right	
+C226	the diameter from its sum with the chord of the supplement	120.000000	120.000000	right	
+C226	that chord	97.082039	97.082039	right	
+C226	the diameter, with the whole chord and the chord of the arc itself, as Patna has it	147.489518	120.000000	not right	
+C227	chord of the supplement of the smaller arc	112.763114	112.763114	right	
+C227	of the greater	97.082039	97.082039	right	
+C227	the diameter	120.000000	120.000000	right	
+C229	the longer of two chords from their sum	97.082039	97.082039	right	
+C243	chord of a third of 72, with HM multiplied by itself	24.949403	24.949403	right	
+C243	the same, with EM multiplied by itself, as the words stand	21.029400	24.949403	not right	
+C243	chord of a third of 40, with HM multiplied by itself	13.931150	13.931150	right	
+C243	the same, with EM multiplied by itself, as the words stand	13.447654	13.931150	not right	
+C243	chord of a third of 3, with HM multiplied by itself	1.047184	1.047184	right	
+C243	the same, with EM multiplied by itself, as the words stand	1.047025	1.047184	not right	
+C140	the longer part of the base 14 of the triangle 13 14 15	9.000000	9.000000	right	
+C146	area of the triangle 13 14 15	84.000000	84.000000	right	
+C149	area of a quadrilateral in the circle	6662.999364	6662.999364	right	
+C177	trunk of 32, its head 16 from the foot: what still stands	12.000000	12.000000	right	
+C180	palms of 30 and 20, river of 50: the fish from the short palm	30.000000	30.000000	right	
+C164	sine of the equation for the argument 50	1.864256	1.864256	right	
+C168	area of the eclipsed part, in the measure of the disks (22/7)	431.586724	431.586724	right	
+C169	the same with the whole disk as twelve, by the book (144)	60.691883	6.437018	not right	144 belongs to a diameter of twelve
+C169	with 15 3/11 in place of 144	6.437018	6.437018	right	
+C167	ED as a sine, by the book (times AL, divided by the whole sine)	10.630537	23.918708	not right	it must be the other way round

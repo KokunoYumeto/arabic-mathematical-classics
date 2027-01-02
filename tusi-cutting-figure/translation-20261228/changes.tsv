@@ -17,11 +17,38 @@ P0051	with sides [D] and [L], [K] the rectangle with	with sides [D] and [Z], [K]
 P0051	and the ratio of [T] to [K], that is, the ratio	and the ratio of [K] to [T], that is, the ratio
 P0051	ratios of [G] to [Z] and [E] to [D], it is also compounded	ratios of [G] to [D] and [E] to [Z], it is also compounded
 P0052	Proposition (9)	Proposition 9
+P0056	are called the first side; they lie on the	are called the first group; they lie on the
+P0056	are called the second side. [A] is called the	are called the second group. [A] is called the
+P0058	first method, find which side the unknown is on. Divide the solid of	first method, find which group the unknown is in. Divide the solid of
+P0058	solid of the other side by the rectangle of	solid of the other group by the rectangle of
+P0058	the other two magnitudes on the unknown’s side. The result is the	the other two magnitudes in the unknown’s group. The result is the
+P0058	divide one term by its partner, taking corresponding terms in	divide one term by the other, taking corresponding terms in
 P0060	magnitudes [B], [E], and [Z], find the magnitude [Z].	magnitudes [B], [E], and [W], find the magnitude [Z].
 P0068	Proposition (10)	Proposition 10
+P0069	ratio of each magnitude on either side to each magnitude on the other side is compounded of two	ratio of each magnitude in either group to each magnitude in the other group is compounded of two
+P0069	antecedents come from the side containing the consequent of	antecedents come from the group containing the consequent of
+P0069	two consequents from the side containing its antecedent. Let	two consequents from the group containing its antecedent. Let
+P0069	antecedents come from the side containing [G], namely the	antecedents come from the group containing [G], namely the
+P0069	consequents come from the side containing [A], namely [D]	consequents come from the group containing [A], namely [D]
+P0070	wanted. Now since each side contains three magnitudes, there	wanted. Now since each group contains three magnitudes, there
+P0070	nine ratios of magnitudes on one side to magnitudes on the other. Since each	nine ratios of magnitudes in one group to magnitudes in the other. Since each
+P0070	with antecedents from one side and consequents from the	with antecedents from one group and consequents from the
+P0070	the antecedents from each side in turn, the eighteen	the antecedents from each group in turn, the eighteen
 P0073	(Proposition (11))	Proposition 11
+P0074	ratios, two magnitudes from opposite sides are equal, the four	ratios, two magnitudes from the two groups are equal, the four
+P0074	in proportion, provided that each side supplies an antecedent and a	in proportion, provided that what is left of each group has an antecedent and a
+P0074	[W], and that [A] on the first side equals [G] on the second side. I say that the	[W], and that [A] in the first group equals [G] in the second group. I say that the
+P0074	magnitudes [B] and [E] on the second side, and its consequent is	magnitudes [B] and [E] in the second group, and its consequent is
+P0074	and its consequent is on the first side, then the other antecedent	and its consequent is in the first group, then the other antecedent
+P0074	magnitudes [D] and [W] on the first side, and its consequent is	magnitudes [D] and [W] in the first group, and its consequent is
+P0074	and its consequent is on the second side. Thus [B] is to	and its consequent is in the second group. Thus [B] is to
+P0075	another. Here the solids on the two sides are equal, and two	another. Here the solids of the two groups are equal, and two
+P0075	magnitudes from the two sides are equal. If we	magnitudes from the two groups are equal. If we
+P0075	from pairing each magnitude on one side with each on the other. We have	from pairing each magnitude in one group with each in the other. We have
 P0075	other. We have set both sides out in the following	other. We have set them out in the following
+P0077	No. | Equal pair on the two sides | Four in proportion	No. | Equal pair in the two groups | Four in proportion
 P0078	(Proposition (12))	Proposition 12
+P0079	two equal magnitudes are on the same side, the compound ratio does	two equal magnitudes are in the same group, the compound ratio does
 P0079	[Z] is equal to B. As for the ratio of [Z]	[Z] is equal to [B]. And the ratio of [Z]
 P0079	ratio of [Z] to [D], the ratio of [Z] to	ratio of [Z] to [D] ⟨is the ratio of [B] to [D]⟩. The ratio of [Z] to
 P0080	// T: [H] | [D] | [Z] //	// T: [H] | ⟨[G]⟩ [D] | [Z] //
@@ -38,6 +65,7 @@ P0146	line [KL] at point [H]. That gives four triangles,	line [KL] at point [G].
 P0151	section [GA] of line [KN], the fourth line must	section [GA] of line [KL], the fourth line must
 P0151	[D] lies in section [GB], we get four figures.	[D] lies in section [HB], we get four figures.
 P0161	lies in section [MG]; if instead in section [AL], point	lies in section [MG]; ⟨if in section [GA], point [Z] necessarily lies in section [BG];⟩ if in section [AL], point
+P0221	jumbled. The three lines on any one side of these ratios always	jumbled. The three lines in any one group of these ratios always
 P0221	as we shall show, inshallah, exalted is He.	as we shall show, inshallah—exalted is He.
 P0225	the first ratio, whose term comes from it. Pillar [AG],	the first ratio, whose two terms come from it. Pillar [AG],
 P0225	first ratio, start at the two points [DG] on the idle pillar	first ratio, start at ⟨point [B], the first angle, and end at the two points [D] and [Z] on the idle pillar. [DA] and [GA], the consequents of the compound ratio and the second ratio, start at⟩ the two points [D] and [G] on the idle pillar
@@ -52,6 +80,7 @@ P0274	of the ratios of [AD] to [EZ] and of [AB] to	of the ratios of [EZ] to [AD]
 P0286	of any others. In the eleventh kind of Book Two of	of any others. In section eleven of Book Two of
 P0286	and the ratio of [DB] to [AB]. And in	and the ratio of [DA] to [AB]. And in
 P0286	to [AB]. And in the sixth kind of Book Eight he	to [AB]. And in section six of Book Eight he
+P0290	terms, one from each side of the compound ratio,	terms, one from each group of the compound ratio,
 P0293	full use of the figure: three chapters	full use of the figure, in three chapters
 P0297	Clearly, they are the perpendiculars of the arcs. The	Clearly, they are the sines of the arcs. The
 P0297	each arc and the chord is the ratio of	each arc and the diameter is the ratio of
@@ -224,6 +253,7 @@ P0418	known as Ptolemy’s composition. A proof can be given on the same lines f
 P0420	—the first—in which the idle triangle	A proof can be given on the same lines for every mood of the first claim in which the idle triangle
 P0420	in the cutting figure [AGHE], the ratio of arc [HD] to the	in the cutting figure [DGHE], the ratio of ⟨the sine of⟩ arc [HD] to the
 P0423	Establishing the Ratios in the Remaining Moods of the Claims for the Spherical Cutting Figure	Establishing the ratios in the remaining moods of the claims for the spherical cutting figure
+P0424	belong to the first side, and the sines of	belong to the first group, and the sines of
 P0424	the sine of arc [DB] to that of arc	the sine of arc [DA] to that of arc
 P0424	the sine of arc [DA] to that of arc	the sine of arc [BD] to that of arc
 P0426	What This Figure Is For, and the Close of Our Discussion of It	What this figure is for, and the close of our discussion of it
@@ -327,9 +357,31 @@ P0622	shadow by a sine, dividing a shadow by a sine, or dividing a sine	shadow b
 P0623	smaller. The first case is the one we are dealing with here. In the second	smaller. The first case needs no discussion here. In the second
 P0625	are multiplying by is smaller than the radius, the	are multiplying by is ⟨smaller⟩ than the radius, the
 P0628	Chapter seven	Chapter Seven
+P0630	side. There are six moods. The rule for each	side. There are six cases. The rule for each
+P0632	First mood. Let the known quantities	First case. Let the known quantities
+P0633	Second mood. Let the two sides	Second case. Let the two sides
+P0633	as in the first mood.	as in the first case.
+P0634	Third mood. Let the known quantities	Third case. Let the known quantities
+P0634	as in the first mood.	as in the first case.
+P0635	Fourth mood. Let the known quantities	Fourth case. Let the known quantities
+P0635	as in the first mood.	as in the first case.
+P0636	Fifth mood. Let the known quantities	Fifth case. Let the known quantities
+P0636	as in the third mood.	as in the third case.
+P0637	Sixth mood. Let the two angles	Sixth case. Let the two angles
+P0637	as in the third mood.	as in the third case.
+P0639	First mood, in which two sides	First case, in which two sides
 P0639	The result is the side subtending the shadow of that angle. By the	The result is the shadow of the side subtending that angle. By the
 P0639	is the shadow of the remaining angle. Or,	is the shadow of ⟨the complement of⟩ the remaining angle. Or,
+P0640	Second mood, in which the two	Second case, in which the two
+P0641	Third mood, in which an angle	Third case, in which an angle
+P0641	as in the second mood.	as in the second case.
+P0642	Fourth mood, in which an angle	Fourth case, in which an angle
+P0642	as in the first mood.	as in the first case.
+P0643	Fifth mood, in which an angle	Fifth case, in which an angle
+P0643	the second or third mood.	the second or third case.
+P0644	Sixth mood, in which all the	Sixth case, in which all the
 P0644	is the sine of the side subtending the	is the sine of ⟨the complement of⟩ the side subtending the
+P0644	as in the fourth mood.	as in the fourth case.
 P0647	[A]; dividing one by the quotient gives the same result.	[A]; dividing one by what comes out gives the same result.
 P0647	of the complement of [AB] gives the sine	of the complement of ⟨[AG] by the shadow of the complement of⟩ [AB] gives the sine
 P0647	the shadow of [AG], multiplying [AB] by the shadow	the shadow of [AG], or multiplying ⟨the shadow of⟩ [AB] by the shadow
@@ -338,21 +390,42 @@ P0647	complement of [AB], or dividing the shadow of [AG]	complement of [AB], or 
 P0647	by the shadow of [AB]—[AG] by the shadow of	by the shadow of [AB] ⟨or the shadow of the complement of [AB]⟩ by the shadow of
 P0647	the shadow of the complement—and dividing one by the quotient. By the second branch,	the shadow of the complement of [AG], and divide one by what comes out. By the second branch,
 P0647	the shadow of angle [A]. So we see that	the shadow of angle [G]. So we see that
+P0649	angles. Those are four moods, but the first and	angles. Those are four cases, but the first and
 P0649	by one of them. So there are six	by one of them. ⟨In the second, the known side is either between the two known angles or subtends one of them.⟩ So there are six
+P0649	So there are six moods for these triangles too.	So there are six cases for these triangles too.
+P0649	these triangles too. First mood. Let the known quantities	these triangles too. First case. Let the known quantities
+P0649	as in the fourth mood for right triangles. Then	as in the fourth case for right triangles. Then
+P0649	as in the second mood for right triangles. Thus	as in the second case for right triangles. Thus
 P0654	[DE] until it meets [BD] at [Z], completing the	[DE] until it meets [BA] at [Z], completing the
+P0654	the fifth of the moods given above. In triangle	the fifth of the cases given above. In triangle
+P0654	as in the fourth mood.	as in the fourth case.
 P0655	of the sine of the arc from [Z] to [A] to the sine of	of the sine of [ZA] to the sine of
 P0656	complete the cutting figure [EZ] [AB]. Since [BD] and [GE],	complete the cutting figure [EZAB]. Since [BD] and [GE],
+P0658	Second mood. Let the known quantities	Second case. Let the known quantities
+P0658	as in the fourth mood. In triangle [BDG], sides	as in the fourth case. In triangle [BDG], sides
 P0658	[BDG], sides [BD] and [BD] become known, and from	[BDG], sides [BD] and [BG] become known, and from
+P0658	the first of the moods given above. So in	the first of the cases given above. So in
 P0662	until the two quarters [BE] and [BD] are complete, and then	until the two quarters [BD] and [BE] are complete, and then
-P0662	found as in the fourth mood. Since [AD] and	found as in the fifth mood. Since [AD] and
+P0662	found as in the fourth mood. Since [AD] and [GE]	found as in the fifth case. Since [AD] and [GE]
 P0662	away the known amount [A], and angle [B], which	away the known amount [ZA], and angle [B], which
-P0664	known, as in the fifth mood. In triangle [ABG],	known, as in the fourth mood. In triangle [ABG],
+P0664	Third mood. Let the known quantities	Third case. Let the known quantities
+P0664	known, as in the fifth mood. In triangle [ABG], angle	known, as in the fourth case. In triangle [ABG], angle
+P0664	in the two preceding moods.	in the two preceding cases.
 P0665	In triangle [ABG], angle [D], side [AB], and side	In triangle [ABG], angle [A], side [AB], and side
 P0667	triangle [ABD], from sides [AB] and [BD], and in	triangle [ABD], from sides [AD] and [BD], and in
+P0668	Fourth mood. Let the known quantities	Fourth case. Let the known quantities
 P0668	side [BG] is to side [AG], so side	side [BG] is to ⟨the sine of⟩ side [AG], so side
+P0668	as explained in the moods above, and in triangle	as explained in the cases above, and in triangle
+P0668	explained in the third mood. Thus we get the	explained in the third case. Thus we get the
+P0675	the second of these moods. We will not draw	the second of these cases. We will not draw
+P0677	Fifth mood. Let all the sides	Fifth case. Let all the sides
 P0677	at the two points [DE], extend [DE], and complete	at the two points [D] and [E], extend [DE], and complete
 P0677	draw arc [DG]. Since [AD] is known and [AB] is a quarter, [BD]	draw arc [DG]. Since [AB] is known and [AD] is a quarter, [BD]
+P0683	Sixth mood. Let all the angles	Sixth case. Let all the angles
 P0683	[GA] and [GB] until [GK] and [GT] are each a quarter.	[GA] and [GB] until [GT] and [GK] are each a quarter.
+P0683	the fifth of these moods, its angles are then	the fifth of these cases, its angles are then
+P0687	quantities in these two moods, I mean the fifth	quantities in these two cases, I mean the fifth
+P0687	in the last six moods, for fear of going	in the last six cases, for fear of going
 P0687	the surface of the circle. We have also shown	the surface of the sphere. We have also shown
 P0687	to get from the unknown quantities to the known ones in all triangles	to get from the known quantities to the unknown ones in all triangles
 P0687	here, praising God for his blessings and asking him to bless the Seal	here, praising God for His blessings and asking Him to bless the Seal

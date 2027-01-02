@@ -1,13 +1,13 @@
 group	Arabic	transliteration	English	remark	page of the print where it first stands
-The book	الشكل القطاع	al-shakl al-qaṭṭāʿ	the cutting figure	Four straight lines, or four arcs of great circles, of which every two cut each other. Today: the complete quadrilateral.	2
+The book	الشكل القطاع	al-shakl al-qaṭṭāʿ	the cutting figure	Four straight lines, or four arcs of great circles, of which every two cut each other. Today: the complete quadrilateral. The word stands without vowel signs in the text; only in the heading of Book Two the print of 1891 gives them, quṭāʿ. Today it is mostly read qaṭṭāʿ, that which cuts.	2
 The book	القطاع السطحى؛ القطاع الكرى	al-qaṭṭāʿ al-saṭḥī; al-qaṭṭāʿ al-kurī	the plane cutting figure; the spherical cutting figure		2
 The book	مقالة؛ فصل؛ شكل	maqāla; faṣl; shakl	book; chapter; proposition	With a number, shakl is a proposition; otherwise it is a figure.	2
 The book	قاعدة؛ تذكرة؛ مقدمة؛ خاتمة	qāʿida; tadhkira; muqaddima; khātima	foundation; reminder; lemma; conclusion		3
 The book	صورة؛ نوع	ṣūra; nawʿ	form; kind	Ṣūra is also the drawing.	18
 The book	دعوى؛ اصل؛ فرع؛ لواحق	daʿwā; aṣl; farʿ; lawāḥiq	claim; root; branch; what follows from it	We would call a branch a corollary.	2
-The book	ضرب	ḍarb	mood	As in logic, where every figure of the syllogism has its moods. With numbers it is multiplication.	29
+The book	ضرب	ḍarb	mood; case	A sort, a case. “Mood” is the old English word for the varieties of a figure of the syllogism, with which he compares them; it has nothing to do with feelings. Where the comparison is absent the book says “case.” With numbers ḍarb is multiplication.	29
 The book	برهانه؛ اقول؛ وذلك ما اردناه	burhānuh; aqūl; wa-dhālika mā aradnāh	proof; I say that; and that is what we wanted		4
-The book	هذا خلف	hādhā khalf	which is absurd		69
+The book	هذا خلف	hādhā khalf	which is absurd	It says that what has come out contradicts what was assumed.	69
 The book	مؤامرة	muʾāmara	procedure	The steps of a calculation, without the proof.	58
 The book	قانون	qānūn	rule		51
 The book	اهل هذا العلم؛ اهل الصناعة؛ القدماء؛ المتأخرون	ahl hādhā l-ʿilm; ahl al-ṣināʿa; al-qudamāʾ; al-mutaʾakhkhirūn	the people of this science; the people of the craft; the ancients; the moderns		18
@@ -17,21 +17,21 @@ Ratios	النسبة المؤلفة؛ النسبة البسيطة	al-nisba al-mu�
 Ratios	تجزية	tajziya	splitting	The opposite of compounding: one ratio is divided by another.	3
 Ratios	مقدم؛ تالى	muqaddam; tālī	antecedent; consequent		8
 Ratios	حد	ḥadd	term; end	The term of a ratio, the end of a line or an arc.	4
-Ratios	مقدار النسبة	miqdār al-nisba	the size of the ratio	The number that gives it.	4
+Ratios	مقدار النسبة	miqdār al-nisba	the size of the ratio	The number that gives it, the second term divided by the first: the size of the ratio of 2 to 6 is 3, the reverse of today’s value.	4
 Ratios	الواحد	al-wāḥid	the unit; one		3
-Ratios	لوح؛ حيز	lawḥ; ḥayyiz	tablet; side	The six magnitudes of a compound ratio stand on a tablet, three on each side. Three multiplied together are as much as the other three.	9
+Ratios	لوح؛ حيز	lawḥ; ḥayyiz	tablet; group	The six magnitudes of a compound ratio stand on a tablet and make two groups of three. The three of one group multiplied together are as much as the three of the other.	9
 Ratios	مسطح؛ مجسم	musaṭṭaḥ; mujassam	rectangle; solid	The product of two magnitudes, and of three.	8
-Ratios	مثناة، مثلثة، مربعة بالتكرير	muthannāt, muthallatha, murabbaʿa bi-l-takrīr	taken twice, three times, four times		4
+Ratios	مثناة، مثلثة، مربعة بالتكرير	muthannāt, muthallatha, murabbaʿa bi-l-takrīr	taken twice, three times, four times	The ratio is compounded with itself: “taken twice” is today the square of the ratio and not its double.	4
 Ratios	بالمساواة المنتظمة؛ بالمساواة المضطربة	bi-l-musāwāt al-muntaẓima; bi-l-musāwāt al-muḍṭariba	by equality in order; by disturbed equality	Euclid, Elements V.22 and V.23.	4
 Ratios	بالخلاف؛ بالابدال؛ عكس؛ قلب	bi-l-khilāf; bi-l-ibdāl; ʿaks; qalb	inversely; alternately; converse; conversion		4
 Ratios	بالتكافى	bi-l-takāfī	reciprocally		13
-Ratios	تركيب؛ تفصيل	tarkīb; tafṣīl	composition; separation	The two claims that Ptolemy proves. In the first, one term of the compound ratio lies upon the other; in the second they lie side by side.	32
+Ratios	تركيب؛ تفصيل	tarkīb; tafṣīl	composition; separation	The two claims that Ptolemy proves. In the first, one term of the compound ratio lies upon the other; in the second they lie side by side. This “composition” is not the compounding of ratios: the ratio is a compound one in both claims.	32
 Ratios	لوازم؛ متلازمة	lawāzim; mutalāzima	what it brings with it; that go together		3
 Ratios	مرتبة؛ مشوشة؛ منعكسة	murattaba; mushawwasha; munʿakisa	in order; jumbled; reversed	Of the ratios in a claim.	29
 The figure	خط	khaṭṭ	line	Also where we would say segment.	
-The figure	ركن	rukn	pillar	Each of the four lines of the figure.	28
+The figure	ركن	rukn	pillar	Each of the four long lines that hold the figure up. Three points and three segments lie on each.	28
 The figure	الركن المعطل؛ المثلث المعطل	al-rukn al-muʿaṭṭal; al-muthallath al-muʿaṭṭal	the idle pillar; the idle triangle	The pillar and the triangle whose lines take no part in the compound ratio.	29
-The figure	مشاركة؛ مباينة	mushāraka; mubāyana	partnership; having nothing to do with each other	Two of the twelve lines are partners when they lie on one pillar, enclose an angle of a triangle, or lie between the same two pillars. Only partners stand together in a ratio.	28
+The figure	مشاركة؛ مباينة	mushāraka; mubāyana	partnership; having nothing to do with each other	Two of the twelve lines are partners when they lie on one pillar, enclose an angle of a triangle, or lie between the same two pillars. Only partners stand together in a ratio. The Arabic words are a pair, to share and to part: every line has five partners and is parted from the other six.	28
 The figure	متسامت	mutasāmit	in one straight line		28
 The figure	الزاوية المشتركة؛ زاوية المقدم؛ زاوية التالى	al-zāwiya al-mushtaraka; zāwiyat al-muqaddam; zāwiyat al-tālī	the shared angle; the angle of the antecedent; the angle of the consequent		31
 The figure	الموازى؛ المتمم	al-muwāzī; al-mutammim	the parallel; the completing line	What he draws for the proofs of Book Two. With the completing line one ratio is made into two.	21
@@ -40,27 +40,27 @@ The figure	موقع العمود	mawqiʿ al-ʿamūd	the foot of the perpendicula
 The figure	جهة	jiha	side, direction		22
 The figure	على استقامة	ʿalā istiqāma	straight on		30
 Arcs, sines, and shadows	قوس؛ وتر	qaws; watar	arc; chord		2
-Arcs, sines, and shadows	وتر الزاوية؛ وتر القائمة	watar al-zāwiya; watar al-qāʾima	the side that subtends the angle; the side that subtends the right angle	The second is the hypotenuse.	32
+Arcs, sines, and shadows	وتر الزاوية؛ وتر القائمة	watar al-zāwiya; watar al-qāʾima	the side that subtends the angle; the side that subtends the right angle	The side opposite the angle. It is called a chord because it is one in the circle around the triangle. The second is the hypotenuse.	32
 Arcs, sines, and shadows	جيب	jayb	sine	Half the chord of twice the arc: a line, not a number.	48
 Arcs, sines, and shadows	الجيب الاعظم؛ الجيب كله	al-jayb al-aʿẓam; al-jayb kulluh	the greatest sine; the whole sine	The sine of a quarter circle, that is, the radius.	109
 Arcs, sines, and shadows	جيب التمام	jayb al-tamām	the sine of the complement	Today the cosine.	55
-Arcs, sines, and shadows	تمام؛ تمام من نصف الدور	tamām; tamām min niṣf al-dawr	complement; complement to the half circle		49
+Arcs, sines, and shadows	تمام؛ تمام من نصف الدور	tamām; tamām min niṣf al-dawr	complement; complement to the half circle	The second is today the supplement. The Arabic has one word for both.	49
 Arcs, sines, and shadows	ظل	ẓill	shadow	Today the tangent.	126
-Arcs, sines, and shadows	قطر الظل	quṭr al-ẓill	the hypotenuse of the shadow	Today the secant.	126
-Arcs, sines, and shadows	الظل الاول، المعكوس؛ الظل الثانى، المستوى	al-ẓill al-awwal, al-maʿkūs; al-ẓill al-thānī, al-mustawī	the first, reversed shadow; the second, level shadow	Today tangent and cotangent.	126
+Arcs, sines, and shadows	قطر الظل	quṭr al-ẓill	the hypotenuse of the shadow	Quṭr is a diameter and a diagonal, here the slanting line across the triangle of the gnomon and its shadow. Today the secant.	126
+Arcs, sines, and shadows	الظل الاول، المعكوس؛ الظل الثانى، المستوى	al-ẓill al-awwal, al-maʿkūs; al-ẓill al-thānī, al-mustawī	the first, reversed shadow; the second, level shadow	Today tangent and cotangent. In Europe they were called umbra versa and umbra recta.	126
 Arcs, sines, and shadows	اصابع؛ اقدام	aṣābiʿ; aqdām	fingers; feet	Parts in which the astronomers measure the second shadow.	127
-Arcs, sines, and shadows	الشكل المغنى	al-shakl al-mughnī	the figure that suffices	The sine theorem. With it one no longer needs the cutting figure.	107
+Arcs, sines, and shadows	الشكل المغنى	al-shakl al-mughnī	the figure that suffices	The sine theorem. It makes the cutting figure, and with it the compound ratio, unnecessary.	107
 Arcs, sines, and shadows	الشكل الظلى	al-shakl al-ẓillī	the shadow figure	The rule of tangents.	107
 Arcs, sines, and shadows	نقوّسه فى جدول الجيب	nuqawwisuh fī jadwal al-jayb	look up its arc in the table of sines		58
 Arcs, sines, and shadows	المحفوظ	al-maḥfūẓ	the number kept	It is set aside for a later step.	58
-Arcs, sines, and shadows	ميل؛ ميل ثانى؛ عرض	mayl; mayl thānī; ʿarḍ	declination; second declination; latitude		111
+Arcs, sines, and shadows	ميل؛ ميل ثانى؛ عرض	mayl; mayl thānī; ʿarḍ	declination; second declination; latitude	The words hold here for any two great circles: they say how far a point of the one has moved away from the other. Mayl is a leaning, ʿarḍ a breadth. No equator and no place on the Earth is meant.	111
 Arcs, sines, and shadows	الدور؛ ثمن الدور	al-dawr; thumn al-dawr	the full circle; an eighth of the circle		49
 Arcs, sines, and shadows	جزء؛ دقيقة	juzʾ; daqīqa	part; minute	The circle has 360 parts, the diameter 120.	51
 The sphere	الدوائر العظام؛ القسى العظام	al-dawāʾir al-ʿiẓām; al-qisī al-ʿiẓām	great circles; arcs of great circles		2
 The sphere	قطب؛ منطقة؛ مدار	quṭb; minṭaqa; madār	pole; belt; parallel circle	The belt of a pole is the great circle halfway between it and the opposite pole.	89
 The sphere	ربع	rubʿ	quarter	Of a great circle.	55
 The sphere	سطح الكرة؛ بسيط الكرة	saṭḥ al-kura; basīṭ al-kura	the surface of the sphere		63
-The sphere	ببعد ضلع المربع	bi-buʿd ḍilʿ al-murabbaʿ	at the distance of the side of the square	The side of the square in a great circle is the chord of a quarter.	90
+The sphere	ببعد ضلع المربع	bi-buʿd ḍilʿ al-murabbaʿ	at the distance of the side of the square	The side of the square in a great circle is the chord of a quarter. It is the opening of the compasses with which one draws a great circle around its pole. Murabbaʿ is any figure with four sides; here the square is meant.	90
 The sphere	حادة؛ قائمة؛ منفرجة	ḥādda; qāʾima; munfarija	acute; right; obtuse		89
 The sphere	نصف قطر الكرة	niṣf quṭr al-kura	the radius of the sphere		66
 Books he names	كتاب الاصول	Kitāb al-uṣūl	Elements	Euclid	3

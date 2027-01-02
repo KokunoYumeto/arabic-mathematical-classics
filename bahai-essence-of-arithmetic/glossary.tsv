@@ -1,0 +1,105 @@
+group	Arabic	in Latin letters	English	explanation
+Numbers	حساب	ḥisāb	arithmetic, reckoning	The title has this word, and so has the Day of Reckoning (2). Strictly, the science by which unknown numbers are found from known ones (3).
+Numbers	عدد	ʿadad	number	In chapter 8 also the known number in an equation, beside things and squares.
+Numbers	واحد	wāḥid	one	For the author not a number (3).
+Numbers	آحاد، عشرات، ميآت، الوف	āḥād, ʿasharāt, miʾāt, ulūf	ones, tens, hundreds, thousands	The first three are the “roots” of all places (5).
+Numbers	مرتبة	martaba	place	Of a figure in a number, and of a power in the row of powers (96).
+Numbers	رقم، صورة	raqm, ṣūra	figure	*Ṣūra*, “form, picture,” is the figure without regard to its place, and also the number of a fraction without its denominator.
+Numbers	صفر	ṣifr	zero	“Empty.” Our words zero and cipher come from it.
+Numbers	صحيح	ṣaḥīḥ	whole	“Sound, unbroken.”
+Numbers	كسر	kasr	fraction	“Breaking.”
+Numbers	مفرد	mufrad	simple; single	A simple number has one figure and zeros: 3, 40, 500 (18). Single is a fraction like a third (46) and an equation between two kinds (102).
+Numbers	مركّب	murakkab	compound	A number of two figures or more.
+Numbers	منطق	munṭiq	speaking	A number with one of the nine fractions or with a root; a fraction with a name of its own. In other books: rational.
+Numbers	اصمّ	aṣamm	mute	“Deaf, hard.” The opposite. In other books: irrational, surd.
+Numbers	تامّ	tāmm	perfect; whole	Perfect is a number equal to the sum of its parts (4, 116). Whole is a cone that is not cut off.
+Numbers	زائد	zāʾid	abundant; in excess; more	Said of a number whose parts exceed it, of an error (64), and of what is added in an equation (99).
+Numbers	ناقص	nāqiṣ	deficient; in defect; less; truncated	The opposite in each case; also the truncated cone.
+Numbers	حاشية	ḥāshiya	neighbor	“Margin.” Two numbers at equal distance on both sides.
+Operations	جمع	jamʿ	addition	
+Operations	تضعيف	taḍʿīf	doubling	
+Operations	تنصيف	tanṣīf	halving	
+Operations	تفريق	tafrīq	subtraction	“Separating.”
+Operations	ضرب	ḍarb	multiplication	
+Operations	مضروب	maḍrūb	factor; product	“The multiplied.” *Maḍrūb fīhi* is the other factor.
+Operations	مسطّح	musaṭṭaḥ	product	“Made into a surface,” of two numbers, as in Euclid.
+Operations	حاصل	ḥāṣil	result	Above all of a multiplication.
+Operations	مجتمع، مجموع	mujtamaʿ, majmūʿ	sum	
+Operations	فضل، تفاضل	faḍl, tafāḍul	difference	*Faḍl* is also what one number has more than another.
+Operations	قسمة	qisma	division	The dividend is *maqsūm*, the divisor *maqsūm ʿalayhi*.
+Operations	خارج	khārij	quotient	“What comes out.”
+Operations	باقى	bāqī	what is left, remainder	
+Operations	جدول	jadwal	table	“Brook.” The lines and columns in which one divides and takes roots.
+Operations	بسط	basaṭa	to count as	“To spread out”: to count 12 as tens is to make 120 of it (22).
+Operations	حفظ	ḥafiẓa	to keep	To carry in the mind. The number kept is *maḥfūẓ* (64).
+Operations	ميزان	mīzān	balance	“Scales.” What is left of a number when nines are cast out (11).
+Operations	امتحان	imtiḥān	test	
+Operations	شبكة	shabaka	net	The lattice for multiplying (36).
+Operations	توشيح، محاذاة	tawshīḥ, muḥādhāt	sash, facing	Two other ways of multiplying, explained by the pupil.
+Fractions	مخرج	makhraj	denominator	“The place of coming out.”
+Fractions	نسبة، نسب	nisba, nasaba	ratio; to find what part, to take as a part of	The same word for the ratio of two numbers and for saying what part the smaller is of the larger.
+Fractions	متماثل	mutamāthil	alike	Equal (45).
+Fractions	متداخل	mutadākhil	nested	One number divides the other.
+Fractions	متوافق، وفق	mutawāfiq, wafq	in agreement; agreement (part)	With a common measure greater than one. The agreement part is the number divided by it.
+Fractions	متباين	mutabāyin	apart	Without a common measure but one.
+Fractions	مكرّر	mukarrar	repeated	Like two thirds.
+Fractions	مضاف	muḍāf	related	A fraction of a fraction. Also every fraction, since it is related to something taken as one (4).
+Fractions	معطوف	maʿṭūf	joined	Fractions joined by “and.”
+Fractions	تجنيس	tajnīs	making of one kind	Turning a whole number into fractions (51).
+Fractions	رفع	rafʿ	raising	Turning fractions into wholes (52).
+Fractions	تحويل	taḥwīl	changing	From one denominator to another.
+Roots and powers	جذر، مجذور	jadhr, majdhūr	root, the rooted number	In reckoning. We also write “square” for *majdhūr*.
+Roots and powers	ضلع، مربّع	ḍilʿ, murabbaʿ	side, square	In measuring. *Murabbaʿ* is also the square of a number.
+Roots and powers	شئ	shayʾ	thing	The unknown.
+Roots and powers	مال	māl	square; wealth; a sum of money	The square of the unknown. In 105 and 129 it has its first meaning, a sum of money.
+Roots and powers	كعب	kaʿb	cube	The third power of the unknown.
+Roots and powers	جزء	juzʾ	part	“Part of a thing” is one divided by the thing. Also the unnamed fractions: a part of eleven.
+Ways to the unknown	مجهول	majhūl	unknown	
+Ways to the unknown	الاربعة المتناسبة	al-arbaʿa al-mutanāsiba	the four numbers in proportion	In 1 said of four persons.
+Ways to the unknown	طرف، وسط	ṭaraf, wasaṭ	outer number, middle number	Of a proportion. *Ṭaraf* is also a side of an equation and an end of a row.
+Ways to the unknown	ماخذ، واسطة	maʾkhadh, wāsiṭa	starting number, middle number	What one takes first, and where it leads (62).
+Ways to the unknown	مسعّر، سعر	musaʿʿar, siʿr	goods that have a rate, rate	
+Ways to the unknown	مثمن، ثمن	muthman, thaman	goods that are sold, price	
+Ways to the unknown	الخطأان، مفروض	al-khaṭaʾān, mafrūḍ	the two errors, assumed number	
+Ways to the unknown	تحليل، تعاكس	taḥlīl, taʿākus	working backward	“Untying” and “turning around.”
+Ways to the unknown	سيّالة	sayyāla	flowing	A problem with endlessly many answers (145).
+Algebra	الجبر	al-jabr	restoring	What is taken away on one side is made whole, and as much is added to the other. Algebra has its name from it. “By restoring” (*bi-l-jabr*) also means: by algebra.
+Algebra	المقابلة	al-muqābala	balancing	“Setting face to face.” What is equal on both sides is dropped.
+Algebra	استثناء	istithnāʾ	except	The author’s word for taking away in an equation.
+Algebra	معادلة	muʿādala	equation	
+Algebra	حدس	ḥads	insight	The quick step of the mind from what is given to what is sought (101).
+Algebra	المفردات، المقترنات	al-mufradāt, al-muqtarināt	the single problems, the paired problems	Equations between two kinds, and between one kind and two.
+Algebra	تكميل، ردّ	takmīl, radd	making whole, bringing back	Until there is just one square.
+Algebra	جنس	jins	kind	Numbers, things, squares, cubes, and so on.
+Lines, surfaces, bodies	مساحة	misāḥa	measuring; area; volume	
+Lines, surfaces, bodies	خطّ، سطح، جسم	khaṭṭ, saṭḥ, jism	line, surface, body	
+Lines, surfaces, bodies	فرجارى	firjārī	of the compass	Said of circles and arcs.
+Lines, surfaces, bodies	عمود	ʿamūd	perpendicular	
+Lines, surfaces, bodies	مسقط الحجر	masqaṭ al-ḥajar	where a stone would fall	The foot of the perpendicular from a high place (87).
+Lines, surfaces, bodies	قطر	quṭr	diameter; diagonal	
+Lines, surfaces, bodies	وتر	watar	chord; the side facing an angle	“Bowstring.”
+Lines, surfaces, bodies	سهم	sahm	arrow	The axis of a cylinder or a cone.
+Lines, surfaces, bodies	قاعدة	qāʿida	base; rule	
+Lines, surfaces, bodies	دائرة، قطعة، قطاع	dāʾira, qiṭʿa, qaṭṭāʿ	circle, segment, sector	
+Lines, surfaces, bodies	هلالى، نعلى، اهليلجى، شلجمى	hilālī, naʿlī, ihlīlajī, shaljamī	crescent, horseshoe, myrobalan, turnip	Figures of two arcs (72).
+Lines, surfaces, bodies	قائم الزاوية، منفرجها، حادّ الزوايا	qāʾim, munfarij, ḥādd	right-angled, obtuse-angled, acute-angled	
+Lines, surfaces, bodies	مربّع، معيّن، مستطيل، شبيه المعيّن	murabbaʿ, muʿayyan, mustaṭīl, shabīh al-muʿayyan	square, rhombus, oblong, rhomboid	
+Lines, surfaces, bodies	منحرف	munḥarif	trapezoid	Every other four-sided figure.
+Lines, surfaces, bodies	ذو الزنقة، قثّاء	dhū l-zanaqa, qiththāʾ	the one with a slant, the cucumber	Two kinds of trapezoids.
+Lines, surfaces, bodies	مدرّج، مطبّل، ذو الشرف	mudarraj, muṭabbal, dhū l-shuraf	the stepped one, the drum-shaped one, the one with battlements	
+Lines, surfaces, bodies	كرة، عظيمة	kura, ʿaẓīma	sphere, great circle	
+Lines, surfaces, bodies	مكعّب، اسطوانة، مخروط	mukaʿʿab, usṭuwāna, makhrūṭ	cube, cylinder, cone	
+Lines, surfaces, bodies	شكل العروس	shakl al-ʿarūs	the figure of the bride	The theorem of Pythagoras (152).
+Land, water, and instruments	وزن الارض	wazn al-arḍ	leveling the land	“Weighing the land.”
+Land, water, and instruments	قناة	qanāt	canal	Above all the underground canal.
+Land, water, and instruments	صفيحة، عروة	ṣafīḥa, ʿurwa	plate, loop	
+Land, water, and instruments	شاقول، ثقالة، جلاجل	shāqūl, thaqqāla, jalājil	plumb line, plummet, small bells	
+Land, water, and instruments	انبوبة	unbūba	tube, pipe	
+Land, water, and instruments	شاخص	shākhiṣ	rod	Also the gauge that throws a shadow.
+Land, water, and instruments	اسطرلاب، عضادة، شظيّة	asṭurlāb, ʿiḍāda, shaẓiyya	astrolabe, alidade, pointer	The alidade is the turning rule with two sighting holes; its end is the pointer.
+Land, water, and instruments	ظلّ، قدم، اصبع	ẓill, qadam, iṣbaʿ	shadow, foot, digit	Seven feet or twelve digits are the length of the rod.
+Land, water, and instruments	قامة	qāma	height (of a person)	
+Measures and money	ذراع، شبر	dhirāʿ, shibr	cubit, span	
+Measures and money	رطل	raṭl	raṭl	A pound, different from place to place.
+Measures and money	درهم، دينار	dirham, dīnār	dirham, dinar	Coins of silver and of gold.
+Measures and money	سكنجبين	sakanjabīn	sakanjabīn	A drink of vinegar and honey (146).

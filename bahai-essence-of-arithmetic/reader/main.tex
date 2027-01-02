@@ -1,0 +1,19 @@
+% One of the short works: the English with the original, notes and glossary at the back. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=22mm,headheight=16pt,headsep=13pt,footskip=27pt]{geometry}
+\input{preamble}
+\renewcommand{\ENtitle}{al-ʿĀmilī, \emph{The Essence of Arithmetic}}
+\begin{document}
+\pagestyle{nila}
+\input{front}
+\input{contents}
+\clearpage
+\input{body}
+\WideText
+\input{notes}
+\input{words}
+\clearpage\gdef\ArRun{بهاء الدين العاملى، خلاصة الحساب}\pagestyle{arab}\Drop{original}{0}{The Arabic text}\ArHead{\fontsize{20}{30}\selectfont\color{Ink}}{النصّ العربى}\vskip 1pt\Rule\vskip 9pt\Or{}{}{الأرقام في الهامش هي أرقام الفقرات، وبالنقر على الرقم يُنتقل إلى الترجمة الإنكليزية. احتفظنا برسم طبعة برلين سنة \AN{1843} )ثلثة، شئ، فى(، ووضعنا النقاط حيث فيها نجوم. والعناوين بالحمرة كما هي في المخطوطات. ومواضع مخالفتنا لتلك الطبعة مذكورة في قائمة القراءات بعد النصّ.}\vskip 6pt\input{original}\clearpage\pagestyle{nila}
+\input{readings}
+\input{backmatter}
+\end{document}

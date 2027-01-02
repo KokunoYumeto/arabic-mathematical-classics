@@ -52,6 +52,9 @@
 \newcommand{\FigWith}[7]{\par\setbox\FigBox=\hbox{#5}\ifdim\wd\FigBox>84mm \Figure{#7}{\box\FigBox}{#6}\par{#1\noindent\strut\Beam{#3}#2#4\strut\par}\vskip\RowGap\else\ifdim\wd\FigBox<46mm\SideW=46mm\else\SideW=\wd\FigBox\fi
  \PrWith{#1}{#2}{#3}{#4}{\SideW}{\vtop{\hsize=\SideW\vskip0pt\hbox to\hsize{\hss\box\FigBox\hss}\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#6\par}\vskip 4pt}}\fi}
 \newdimen\SideW
+% two small figures side by side: {height in mm}{drawing}{caption}{width}{drawing}{caption}{width}
+\newcommand{\FigOne}[3]{\vtop{\hsize=#3\linewidth=\hsize\vskip0pt\hbox to\hsize{\hss#1\hss}\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#2\par}}}
+\newcommand{\FigPair}[7]{\par\vskip 4pt\needspace{#1mm}\noindent\hbox to\hsize{\hfil\FigOne{#2}{#3}{#4}\hfil\hfil\FigOne{#5}{#6}{#7}\hfil}\par\vskip 12pt}
 % an empty square for a character that is missing in the old copies
 \newcommand{\ZhBox}{\leavevmode\kern.06em\hbox{\vrule\vbox to .82em{\hrule width .82em\vfill\hrule}\vrule}\kern.06em}
 \def\UrlBreaks{\do\/\do\-\do\.\do\_}\def\UrlBigBreaks{\do\/}\def\UrlNoBreaks{\do\:\do\/}
@@ -64,7 +67,11 @@
 \renewcommand{\SA}[1]{\leavevmode{\ScaleText{1.14}\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
 \renewcommand{\SAset}{\normalfont\fontsize{13}{20.4}\selectfont\parindent=0pt\parskip=0pt\emergencystretch=2.5em\tolerance=2500\relax}
 \renewcommand{\SAhead}[1]{{\SAset\interlinepenalty=10000\raggedright\noindent\strut\SA{#1}\strut\par}}
-\renewcommand{\Or}[3]{\par{\SAset\noindent\strut\hbox to 0pt{\hskip\hsize\hskip 3mm\normalfont\sffamily\fontsize{9}{11}\selectfont\color{Ochre}#2\hss}#1\beginR\GlyphFace{AR}\GS@rtltrue#3\GS@flush\endR\strut\par}\vskip\RowGap}
+\newcommand{\ArHead}[2]{\par{\SAset\leftskip=0pt plus 1fil\rightskip=0pt\parfillskip=0pt\relax#1\noindent\strut\SA{#2}\strut\par}}\newcommand{\ArRun}{}
+\def\ps@arab{\def\@oddhead{\vbox{\hbox to\textwidth{\hfil{\normalfont\fontsize{10}{12}\selectfont\color{Ink}\Go{contents}{\SA{\ArRun}}}}\kern4pt\Rule}}\let\@evenhead\@oddhead\def\@oddfoot{\hbox to\textwidth{\hfil\normalfont\fontsize{12}{14}\selectfont\color{Ink}\AN{\thepage}\hfil}}\let\@evenfoot\@oddfoot}
+\newif\ifOrHead\newbox\OrNumBox\newcommand{\OrHeadMark}{\global\OrHeadtrue}
+% the last line of an Arabic paragraph stands at the right; a heading stays with the words that follow it; the number hangs in the right margin of the first line
+\renewcommand{\Or}[3]{\par{\SAset\leftskip=0pt plus 1fil\rightskip=0pt plus -1fil\parfillskip=0pt plus 1fil\relax\ifx\relax#2\relax\else\setbox\OrNumBox=\hbox to\hsize{\strut\hfil\rlap{\hskip3mm\color@begingroup\normalfont\sffamily\fontsize{9}{11}\selectfont\color{Ochre}#2\color@endgroup}}\dp\OrNumBox=0pt\box\OrNumBox\nobreak\kern-\ht\strutbox\nobreak\nointerlineskip\fi\noindent\strut#1\beginR\GlyphFace{AR}\GS@rtltrue#3\GS@flush\endR\strut\par}\ifOrHead\global\OrHeadfalse\nobreak\vskip 2pt\else\vskip\RowGap\fi}
 \makeatother
 \renewcommand{\GwA}{.17}\renewcommand{\GwB}{.19}\renewcommand{\GwC}{.21}\renewcommand{\GwD}{.39}
 \renewcommand{\FZ}[1]{{\fontsize{10}{10}\selectfont\SA{#1}}}
